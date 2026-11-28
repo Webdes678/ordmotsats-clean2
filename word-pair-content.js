@@ -1,6 +1,48 @@
 // Individual definitions and examples for both words in existing pairs.
 export const wordPairContent = [
   {
+    "a": "abiotisk",
+    "b": "biotisk",
+    "descriptionA": "Abiotisk beskriver sådant i en miljö som inte är levande, till exempel temperatur, ljus eller vatten.",
+    "examplesA": [
+      "Temperaturen är en abiotisk faktor som påverkar växterna.",
+      "Vi jämförde markens abiotiska förhållanden, bland annat fukt och ljus."
+    ],
+    "descriptionB": "Biotisk beskriver sådant i en miljö som hör till levande organismer och deras påverkan.",
+    "examplesB": [
+      "Betande djur är en biotisk faktor som kan påverka vegetationen.",
+      "Konkurrensen mellan växter var en del av skogens biotiska förhållanden."
+    ]
+  },
+  {
+    "a": "acceleration",
+    "b": "retardation",
+    "descriptionA": "Acceleration är en förändring av hastighet över tid. I vardagligt språk används ordet ofta om att farten ökar.",
+    "examplesA": [
+      "Bilens acceleration gjorde att vi snabbt kom upp i motorvägens fart.",
+      "Vi mätte vagnens acceleration när den rullade nerför backen."
+    ],
+    "descriptionB": "Retardation är en minskning av farten över tid, till exempel vid inbromsning.",
+    "examplesB": [
+      "Bilens retardation blev kraftig när föraren bromsade.",
+      "Vi jämförde tågets retardation vid två olika inbromsningar."
+    ]
+  },
+  {
+    "a": "aerob",
+    "b": "anaerob",
+    "descriptionA": "Aerob beskriver en organism som behöver syre eller en biologisk process där syre används.",
+    "examplesA": [
+      "I en aerob nedbrytningsprocess används syre när organiskt material bryts ner.",
+      "De aeroba bakterierna behövde tillgång till syre för att växa."
+    ],
+    "descriptionB": "Anaerob beskriver en organism eller biologisk process som inte behöver syre.",
+    "examplesB": [
+      "I biogasanläggningen sker anaerob nedbrytning i en syrefri tank.",
+      "Forskarna odlade anaeroba bakterier utan tillgång till syre."
+    ]
+  },
+  {
     "a": "aktiv",
     "b": "passiv",
     "descriptionA": "Aktiv beskriver någon som deltar, handlar eller arbetar med något.",
@@ -12,6 +54,20 @@ export const wordPairContent = [
     "examplesB": [
       "Han satt passiv medan de andra städade lokalen.",
       "En passiv lyssnare kan behöva en fråga för att komma in i samtalet."
+    ]
+  },
+  {
+    "a": "aktning",
+    "b": "förakt",
+    "descriptionA": "Aktning är respekt eller uppskattning för någon, ofta grundad på personens egenskaper eller handlingar.",
+    "examplesA": [
+      "Hon kände stor aktning för lärarens tålamod.",
+      "Hans ärlighet väckte aktning hos kollegorna."
+    ],
+    "descriptionB": "Förakt är en starkt nedvärderande känsla där någon ser ner på en person, handling eller företeelse.",
+    "examplesB": [
+      "Hon mötte hans lögn med öppet förakt.",
+      "Hans förakt för reglerna gjorde de andra upprörda."
     ]
   },
   {
@@ -43,6 +99,34 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "altruism",
+    "b": "egoism",
+    "descriptionA": "Altruism är en inställning eller handling där omtanke om andra väger tungt, även utan egen vinning.",
+    "examplesA": [
+      "Hennes vilja att hjälpa främlingar utan ersättning beskrevs som altruism.",
+      "Gruppen diskuterade om frivilligt hjälparbete alltid bygger på altruism."
+    ],
+    "descriptionB": "Egoism är en inställning där den egna nyttan sätts framför andras behov.",
+    "examplesB": [
+      "Han anklagades för egoism när han tog hela vinsten själv.",
+      "Hennes beslut byggde på egoism och lämnade de andra utan stöd."
+    ]
+  },
+  {
+    "a": "altruistisk",
+    "b": "egoistisk",
+    "descriptionA": "Altruistisk beskriver en inställning eller handling där andras behov sätts i centrum utan att egen nytta är det viktigaste.",
+    "examplesA": [
+      "Hennes altruistiska handling gav en främmande familj tak över huvudet.",
+      "Han ägnade sig åt altruistiskt arbete utan att ta betalt."
+    ],
+    "descriptionB": "Egoistisk beskriver en inställning eller handling där den egna nyttan sätts främst på andras bekostnad.",
+    "examplesB": [
+      "Det var egoistiskt att ta det enda paraplyet och lämna de andra i regnet.",
+      "Hans egoistiska beslut gjorde att laget fick klara sig utan utrustning."
+    ]
+  },
+  {
     "a": "ambitiös",
     "b": "oambitiös",
     "descriptionA": "En ambitiös person sätter höga mål och är villig att anstränga sig för att nå dem.",
@@ -57,6 +141,90 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "anjon",
+    "b": "katjon",
+    "descriptionA": "En anjon är en jon med negativ elektrisk laddning, vilket innebär att den har fler elektroner än protoner.",
+    "examplesA": [
+      "Kloridjonen är en anjon med en negativ laddning.",
+      "I modellen markerade vi varje anjon med ett minustecken."
+    ],
+    "descriptionB": "En katjon är en jon med positiv elektrisk laddning, vilket innebär att den har färre elektroner än protoner.",
+    "examplesB": [
+      "Natriumjonen är en katjon med en positiv laddning.",
+      "I modellen markerade vi varje katjon med ett plustecken."
+    ]
+  },
+  {
+    "a": "ankomst",
+    "b": "avfärd",
+    "descriptionA": "Ankomst är det att komma fram till en plats eller den tidpunkt då det sker.",
+    "examplesA": [
+      "Tågets ankomst meddelades i högtalarna.",
+      "Vid vår ankomst stod middagen redan på bordet."
+    ],
+    "descriptionB": "Avfärd är det att lämna en plats för en resa eller den tidpunkt då det sker.",
+    "examplesB": [
+      "Vi packade bilen före avfärden.",
+      "Bussens avfärd flyttades fram en kvart."
+    ]
+  },
+  {
+    "a": "anspänd",
+    "b": "avspänd",
+    "descriptionA": "Anspänd beskriver någon som spänner sig eller känner stark press, oro eller nervositet.",
+    "examplesA": [
+      "Hon satt anspänd och väntade på beskedet.",
+      "Hans axlar var anspända efter den långa arbetsdagen."
+    ],
+    "descriptionB": "Avspänd beskriver någon som har slappnat av och känner sig lugn eller otvungen.",
+    "examplesB": [
+      "Efter promenaden kände hon sig avspänd.",
+      "Mötet hade en avspänd stämning där alla vågade fråga."
+    ]
+  },
+  {
+    "a": "ansvarsfull",
+    "b": "ansvarslös",
+    "descriptionA": "Ansvarsfull beskriver någon som tänker på följderna av sina handlingar och sköter sina skyldigheter.",
+    "examplesA": [
+      "Hon var ansvarsfull och kontrollerade att alla hade hjälm.",
+      "Vi behövde en ansvarsfull person som kunde ta hand om nycklarna."
+    ],
+    "descriptionB": "Ansvarslös beskriver någon som bortser från sina skyldigheter eller de risker handlingarna medför.",
+    "examplesB": [
+      "Det var ansvarslöst att lämna den heta grillen utan uppsikt.",
+      "Hans ansvarslösa körning utsatte andra för fara."
+    ]
+  },
+  {
+    "a": "antimateria",
+    "b": "materia",
+    "descriptionA": "Antimateria består av antipartiklar. De har samma massa som motsvarande vanliga partiklar men motsatta värden för vissa egenskaper, till exempel elektrisk laddning.",
+    "examplesA": [
+      "I försöket bildades små mängder antimateria.",
+      "Fysikerna studerade antimateria genom att jämföra antiväte med väte."
+    ],
+    "descriptionB": "Materia är det som föremål och ämnen består av, till exempel atomer och deras partiklar.",
+    "examplesB": [
+      "Sten, vatten och luft är olika former av materia.",
+      "Vi studerade hur materia ändrar form när is smälter till vatten."
+    ]
+  },
+  {
+    "a": "antonym",
+    "b": "synonym",
+    "descriptionA": "En antonym är ett ord med motsatt betydelse i förhållande till ett annat ord.",
+    "examplesA": [
+      "Kall är en antonym till varm.",
+      "Läraren bad oss hitta en antonym till ordet glad."
+    ],
+    "descriptionB": "En synonym är ett ord med samma eller liknande betydelse som ett annat ord i ett visst sammanhang.",
+    "examplesB": [
+      "Glad kan vara en synonym till lycklig.",
+      "Vi bytte ut ett upprepat ord mot en passande synonym."
+    ]
+  },
+  {
     "a": "användbar",
     "b": "oanvändbar",
     "descriptionA": "Användbar beskriver något som går att använda och är till nytta för en viss uppgift.",
@@ -68,6 +236,48 @@ export const wordPairContent = [
     "examplesB": [
       "Telefonen blev oanvändbar när skärmen gick sönder.",
       "Den trasiga nyckeln var oanvändbar och fick ersättas."
+    ]
+  },
+  {
+    "a": "aphelium",
+    "b": "perihelium",
+    "descriptionA": "Aphelium är den punkt i en himlakropps bana runt solen där avståndet till solen är som störst.",
+    "examplesA": [
+      "I figuren markerades kometens aphelium längst från solen.",
+      "Vid aphelium är jorden längre från solen än vid andra delar av sin bana."
+    ],
+    "descriptionB": "Perihelium är den punkt i en himlakropps bana runt solen där avståndet till solen är som minst.",
+    "examplesB": [
+      "Kometen blev hetare när den närmade sig perihelium.",
+      "Vi markerade perihelium vid banans punkt närmast solen."
+    ]
+  },
+  {
+    "a": "apogeum",
+    "b": "perigeum",
+    "descriptionA": "Apogeum är den punkt i en bana runt jorden där avståndet till jorden är som störst.",
+    "examplesA": [
+      "Månen befann sig vid apogeum och var längre bort än vanligt.",
+      "I skissen markerade vi satellitens apogeum längst från jorden."
+    ],
+    "descriptionB": "Perigeum är den punkt i en bana runt jorden där avståndet till jorden är som minst.",
+    "examplesB": [
+      "Satelliten passerade perigeum vid banans lägsta punkt över jorden.",
+      "Månen var vid perigeum och syntes något större än när den var längre bort."
+    ]
+  },
+  {
+    "a": "apolitisk",
+    "b": "politisk",
+    "descriptionA": "Apolitisk beskriver något som hålls utanför politiska ställningstaganden eller någon som inte engagerar sig politiskt.",
+    "examplesA": [
+      "Föreningen ville vara apolitisk och stödde inget parti.",
+      "Hon beskrev sig som apolitisk och deltog sällan i politiska diskussioner."
+    ],
+    "descriptionB": "Politisk beskriver något som rör hur ett samhälle styrs, hur makt används eller hur gemensamma beslut fattas.",
+    "examplesB": [
+      "De diskuterade en politisk fråga om kommunens skolor.",
+      "Hans politiska engagemang började i en lokal förening."
     ]
   },
   {
@@ -99,6 +309,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "automatisk",
+    "b": "manuell",
+    "descriptionA": "Automatisk beskriver något som sker genom en mekanism eller ett program utan att någon styr varje moment för hand.",
+    "examplesA": [
+      "Dörren har automatisk öppning när någon närmar sig.",
+      "Den automatiska bevattningen startar varje morgon."
+    ],
+    "descriptionB": "Manuell beskriver något som någon gör eller styr för hand.",
+    "examplesB": [
+      "Vi använde en manuell pump för att fylla däcken.",
+      "Manuell sortering tog längre tid än arbetet med maskinen."
+    ]
+  },
+  {
     "a": "avsiktlig",
     "b": "oavsiktlig",
     "descriptionA": "Avsiktlig beskriver något som någon har gjort med vilja eller efter ett medvetet beslut.",
@@ -110,6 +334,104 @@ export const wordPairContent = [
     "examplesB": [
       "Det var en oavsiktlig krock när båda böjde sig efter bollen.",
       "Han bad om ursäkt för det oavsiktliga felet i listan."
+    ]
+  },
+  {
+    "a": "avstigning",
+    "b": "påstigning",
+    "descriptionA": "Avstigning är det att lämna ett färdmedel vid en hållplats eller station.",
+    "examplesA": [
+      "Avstigning sker genom bussens bakre dörr.",
+      "Vi gjorde oss redo för avstigning när tåget närmade sig stationen."
+    ],
+    "descriptionB": "Påstigning är det att gå ombord på ett färdmedel.",
+    "examplesB": [
+      "Påstigning sker genom den främre dörren.",
+      "Bussens påstigning tog längre tid än vanligt eftersom många hade stora väskor."
+    ]
+  },
+  {
+    "a": "avta",
+    "b": "tillta",
+    "descriptionA": "Att avta är att bli mindre i styrka, omfattning eller intensitet.",
+    "examplesA": [
+      "Vinden avtog när kvällen kom.",
+      "Efter pausen började bullret från gården avta."
+    ],
+    "descriptionB": "Att tillta är att bli större i styrka, omfattning eller intensitet.",
+    "examplesB": [
+      "Regnet tilltog under natten.",
+      "Oron började tillta när båten inte kom tillbaka."
+    ]
+  },
+  {
+    "a": "bakficka",
+    "b": "framficka",
+    "descriptionA": "En bakficka är en ficka som sitter på baksidan av ett plagg, ofta ett par byxor.",
+    "examplesA": [
+      "Han stoppade kvittot i byxornas bakficka.",
+      "Den ena bakfickan hade ett hål som behövde lagas."
+    ],
+    "descriptionB": "En framficka är en ficka som sitter på framsidan av ett plagg.",
+    "examplesB": [
+      "Hon lade nyckeln i jeansens framficka.",
+      "Jackans framficka var stor nog för kartan."
+    ]
+  },
+  {
+    "a": "bakgrund",
+    "b": "förgrund",
+    "descriptionA": "Bakgrund betyder här den del av en bild eller scen som ligger bakom huvudmotivet och längre bort från betraktaren.",
+    "examplesA": [
+      "I bildens bakgrund syns ett högt berg.",
+      "Vi målade himlen i bakgrunden innan vi lade till träden."
+    ],
+    "descriptionB": "Förgrund betyder här den del av en bild eller scen som ligger närmast betraktaren.",
+    "examplesB": [
+      "En röd cykel stod i förgrunden på fotografiet.",
+      "Konstnären målade stora blommor i bildens förgrund."
+    ]
+  },
+  {
+    "a": "baklänges",
+    "b": "framåt",
+    "descriptionA": "Baklänges betyder här i riktning bakåt eller med baksidan först.",
+    "examplesA": [
+      "Han gick baklänges för att kunna prata med oss.",
+      "Bilen rullade baklänges nerför den lilla backen."
+    ],
+    "descriptionB": "Framåt betyder här i riktning mot framsidan eller vidare i färdriktningen.",
+    "examplesB": [
+      "Ta två steg framåt mot bordet.",
+      "Tåget rörde sig långsamt framåt längs spåret."
+    ]
+  },
+  {
+    "a": "bakom",
+    "b": "framför",
+    "descriptionA": "Bakom anger en plats på baksidan av något eller längre bak i förhållande till en viss riktning.",
+    "examplesA": [
+      "Cykeln står bakom garaget.",
+      "Hon satte sig bakom mig på bussen."
+    ],
+    "descriptionB": "Framför anger en plats på framsidan av något eller längre fram i förhållande till en viss riktning.",
+    "examplesB": [
+      "Vi väntade framför bibliotekets entré.",
+      "Lägg kartan framför dig på bordet."
+    ]
+  },
+  {
+    "a": "baksida",
+    "b": "framsida",
+    "descriptionA": "En baksida är den sida av något som är vänd bakåt eller bort från det som räknas som framsidan.",
+    "examplesA": [
+      "På tavlans baksida stod konstnärens namn.",
+      "Husets baksida vetter mot skogen."
+    ],
+    "descriptionB": "En framsida är den sida av något som är vänd framåt eller normalt visas först.",
+    "examplesB": [
+      "Bokens framsida hade en bild av en röd båt.",
+      "Vi målade husets framsida innan vi började med gavlarna."
     ]
   },
   {
@@ -138,6 +460,34 @@ export const wordPairContent = [
     "examplesB": [
       "I berättelsen styr en obarmhärtig kung som straffar även små misstag hårt.",
       "Rånarna var obarmhärtiga och tog till och med barnens sparpengar."
+    ]
+  },
+  {
+    "a": "barn",
+    "b": "vuxen",
+    "descriptionA": "Ett barn är en människa i livets tidiga skede, före vuxen ålder. Åldersgränsen kan bero på sammanhanget.",
+    "examplesA": [
+      "Barnen lekte på gården medan föräldrarna lagade mat.",
+      "Som barn brukade hon besöka sin mormor varje helg."
+    ],
+    "descriptionB": "En vuxen är en person som har lämnat barndomen och uppnått vuxen ålder.",
+    "examplesB": [
+      "Ett barn ska ha en vuxen med sig i bassängen.",
+      "Nu som vuxen bor han i en annan stad än där han växte upp."
+    ]
+  },
+  {
+    "a": "basisk",
+    "b": "sur",
+    "descriptionA": "Basisk beskriver här en vattenlösning som har högre pH än en neutral lösning vid samma temperatur.",
+    "examplesA": [
+      "Tvållösningen var basisk och ändrade färgen på indikatorn.",
+      "Vi tillsatte en bas tills lösningen blev svagt basisk."
+    ],
+    "descriptionB": "Sur beskriver här en vattenlösning som har lägre pH än en neutral lösning vid samma temperatur.",
+    "examplesB": [
+      "Citronsaften var sur och hade lågt pH.",
+      "Indikatorn visade att provet var surt."
     ]
   },
   {
@@ -211,6 +561,90 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "bekräfta",
+    "b": "dementera",
+    "descriptionA": "Att bekräfta är att tala om att en uppgift stämmer eller att något är bestämt.",
+    "examplesA": [
+      "Hotellet bekräftade att vårt rum var bokat.",
+      "Hon bekräftade att tiden för mötet fortfarande gällde."
+    ],
+    "descriptionB": "Att dementera är att offentligt säga att en uppgift eller ett rykte är felaktigt.",
+    "examplesB": [
+      "Företaget dementerade ryktet om att fabriken skulle stänga.",
+      "Klubben dementerade uppgiften om att tränaren hade slutat."
+    ]
+  },
+  {
+    "a": "belägga",
+    "b": "vederlägga",
+    "descriptionA": "Att belägga betyder här att stödja ett påstående med uppgifter eller bevis.",
+    "examplesA": [
+      "Hon kunde belägga sin uppgift med ett daterat brev.",
+      "Forskaren försökte belägga sambandet med flera oberoende mätningar."
+    ],
+    "descriptionB": "Att vederlägga är att visa med argument eller bevis att ett påstående är felaktigt.",
+    "examplesB": [
+      "Tidsstämpeln på filmen vederlade påståendet att han var där vid midnatt.",
+      "Hon vederlade argumentet genom att visa att beräkningen var fel."
+    ]
+  },
+  {
+    "a": "benign",
+    "b": "malign",
+    "descriptionA": "Benign betyder godartad i medicinskt språk. En benign tumör växer inte in i omgivande vävnad eller sprider sig till andra delar av kroppen på det sätt en malign tumör kan göra.",
+    "examplesA": [
+      "I läkarens besked beskrevs tumören som benign.",
+      "Rapporten använde ordet benign för den godartade förändringen."
+    ],
+    "descriptionB": "Malign betyder elakartad i medicinskt språk. En malign tumör kan växa in i omgivande vävnad och sprida sig till andra delar av kroppen.",
+    "examplesB": [
+      "I utlåtandet beskrevs tumören som malign.",
+      "Läkaren förklarade att malign betydde elakartad i det aktuella svaret."
+    ]
+  },
+  {
+    "a": "berg",
+    "b": "dal",
+    "descriptionA": "Ett berg är en tydlig höjning i landskapet med en topp och sluttande sidor.",
+    "examplesA": [
+      "Vi vandrade upp på berget för att se över sjön.",
+      "Ett högt berg reste sig bakom byn."
+    ],
+    "descriptionB": "En dal är ett lägre område mellan höjder eller berg.",
+    "examplesB": [
+      "Bäcken rann genom en grön dal.",
+      "Vi såg gårdarna nere i dalen från utsiktsplatsen."
+    ]
+  },
+  {
+    "a": "betydelsefull",
+    "b": "betydelselös",
+    "descriptionA": "Betydelsefull beskriver något som har stor vikt eller påverkan i ett visst sammanhang.",
+    "examplesA": [
+      "Lärarens uppmuntran blev betydelsefull för hans fortsatta studier.",
+      "Vi tog ett betydelsefullt beslut om föreningens framtid."
+    ],
+    "descriptionB": "Betydelselös beskriver något som saknar betydelse eller påverkan i det sammanhang som avses.",
+    "examplesB": [
+      "Den lilla färgskillnaden var betydelselös för hur stolen fungerade.",
+      "Vi strök en betydelselös detalj ur rapporten."
+    ]
+  },
+  {
+    "a": "betydlig",
+    "b": "obetydlig",
+    "descriptionA": "Betydlig beskriver en mängd eller grad som är stor nog att märkas tydligt.",
+    "examplesA": [
+      "Vi gjorde en betydlig besparing när vi delade på transporten.",
+      "En betydlig del av skörden förstördes av regnet."
+    ],
+    "descriptionB": "Obetydlig beskriver en mängd, grad eller påverkan som är mycket liten.",
+    "examplesB": [
+      "Skadan var obetydlig och syntes knappt.",
+      "Prisskillnaden var obetydlig när vi jämförde hela beställningen."
+    ]
+  },
+  {
     "a": "beväpnad",
     "b": "obeväpnad",
     "descriptionA": "Beväpnad beskriver någon som bär eller har tillgång till ett vapen.",
@@ -225,6 +659,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "bildlig",
+    "b": "bokstavlig",
+    "descriptionA": "Bildlig beskriver ett uttryck där orden används överfört och får en annan betydelse än den konkreta.",
+    "examplesA": [
+      "Uttrycket ”ha ett hjärta av guld” är bildligt och beskriver en mycket god person.",
+      "Hon använde ordet berg bildligt för att beskriva mängden disk."
+    ],
+    "descriptionB": "Bokstavlig beskriver en tolkning som följer ordens direkta betydelse.",
+    "examplesB": [
+      "I bokstavlig mening betyder ”bränna pengar” att sätta eld på sedlar.",
+      "Han tog uppmaningen ”sitt still” bokstavligt och rörde sig inte alls."
+    ]
+  },
+  {
     "a": "billig",
     "b": "dyr",
     "descriptionA": "Billig beskriver något som kostar lite jämfört med liknande saker eller vad man väntar sig.",
@@ -236,6 +684,20 @@ export const wordPairContent = [
     "examplesB": [
       "Den nya datorn var för dyr för min budget.",
       "Hotellet blev dyrt eftersom vi bokade så sent."
+    ]
+  },
+  {
+    "a": "borta",
+    "b": "hemma",
+    "descriptionA": "Borta betyder här att någon befinner sig på en annan plats än i hemmet eller på den plats där personen brukar vara.",
+    "examplesA": [
+      "Hon är borta hela helgen och kommer hem på söndag.",
+      "Jag var borta från kontoret när paketet kom."
+    ],
+    "descriptionB": "Hemma betyder här i det egna hemmet.",
+    "examplesB": [
+      "Vi är hemma i kväll om du vill hälsa på.",
+      "Han glömde nycklarna hemma och fick vända tillbaka."
     ]
   },
   {
@@ -264,6 +726,20 @@ export const wordPairContent = [
     "examplesB": [
       "En smal stig leder ner till sjön.",
       "Bokhyllan är smal nog att få plats mellan fönstren."
+    ]
+  },
+  {
+    "a": "bruttolön",
+    "b": "nettolön",
+    "descriptionA": "Bruttolön är lönen före avdrag för skatt och andra eventuella avdrag.",
+    "examplesA": [
+      "På lönespecifikationen stod hennes bruttolön överst.",
+      "Vi jämförde de två jobbens bruttolön innan vi tog hänsyn till skatten."
+    ],
+    "descriptionB": "Nettolön är den lön som återstår efter att skatt och andra eventuella avdrag har dragits av.",
+    "examplesB": [
+      "Nettolönen betalades in på hans konto.",
+      "Hon använde nettolönen när hon räknade på sin månadsbudget."
     ]
   },
   {
@@ -323,6 +799,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "centralisering",
+    "b": "decentralisering",
+    "descriptionA": "Centralisering är det att samla beslut, resurser eller verksamhet till färre platser eller en gemensam ledning.",
+    "examplesA": [
+      "Centraliseringen gjorde att alla beställningar sköttes från ett enda kontor.",
+      "Efter centraliseringen fattades fler beslut på huvudkontoret."
+    ],
+    "descriptionB": "Decentralisering är det att fördela beslut, resurser eller verksamhet på fler delar eller platser.",
+    "examplesB": [
+      "Decentraliseringen gav de lokala kontoren större ansvar.",
+      "Kommunen ville genomföra en decentralisering så att skolorna kunde fatta fler egna beslut."
+    ]
+  },
+  {
     "a": "dag",
     "b": "natt",
     "descriptionA": "Dag betyder här den ljusa delen av dygnet, mellan morgon och kväll.",
@@ -334,6 +824,34 @@ export const wordPairContent = [
     "examplesB": [
       "Jag hörde en uggla under natten.",
       "Hon arbetade hela natten och sov på förmiddagen."
+    ]
+  },
+  {
+    "a": "defensiv",
+    "b": "offensiv",
+    "descriptionA": "Defensiv beskriver här ett sätt att agera som främst går ut på att skydda eller försvara en ställning.",
+    "examplesA": [
+      "Laget spelade defensivt för att behålla ledningen.",
+      "Företaget valde en defensiv strategi och försökte behålla sina befintliga kunder."
+    ],
+    "descriptionB": "Offensiv beskriver här ett sätt att agera som går ut på att anfalla, ta initiativ eller vinna mark.",
+    "examplesB": [
+      "Tränaren bytte till en offensiv taktik när laget behövde göra mål.",
+      "Butiken gjorde en offensiv satsning för att nå nya kunder."
+    ]
+  },
+  {
+    "a": "delbar",
+    "b": "odelbar",
+    "descriptionA": "Delbar betyder att något kan delas i mindre delar. Om heltal används ordet om att divisionen ger ett heltal utan rest.",
+    "examplesA": [
+      "Tolv är delbart med tre eftersom tolv delat med tre är fyra.",
+      "Leksaken var delbar i två delar som gick att sätta ihop igen."
+    ],
+    "descriptionB": "Odelbar beskriver något som inte kan eller inte ska delas upp i det aktuella sammanhanget.",
+    "examplesB": [
+      "Vi behandlade frågan som en odelbar helhet.",
+      "I avtalet såldes samlingen som en odelbar enhet."
     ]
   },
   {
@@ -351,6 +869,34 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "deltidsanställd",
+    "b": "heltidsanställd",
+    "descriptionA": "Deltidsanställd beskriver någon som är anställd för färre timmar än en hel tjänst omfattar på arbetsplatsen.",
+    "examplesA": [
+      "Hon är deltidsanställd och arbetar tre dagar i veckan.",
+      "Den deltidsanställde receptionisten studerade vid sidan av jobbet."
+    ],
+    "descriptionB": "Heltidsanställd beskriver någon som är anställd för det antal timmar som en hel tjänst omfattar på arbetsplatsen.",
+    "examplesB": [
+      "Efter examen blev hon heltidsanställd på biblioteket.",
+      "Den heltidsanställda vaktmästaren arbetade varje vardag."
+    ]
+  },
+  {
+    "a": "demokrati",
+    "b": "diktatur",
+    "descriptionA": "Demokrati är ett sätt att styra där folket har inflytande, bland annat genom fria val och möjlighet att uttrycka olika åsikter.",
+    "examplesA": [
+      "I en demokrati ska väljarna kunna byta ut de styrande genom fria val.",
+      "Klassen diskuterade varför yttrandefrihet är viktig i en demokrati."
+    ],
+    "descriptionB": "Diktatur är ett styrelsesätt där makten är samlad hos en person eller grupp och folket har starkt begränsat politiskt inflytande.",
+    "examplesB": [
+      "I berättelsens diktatur förbjöds tidningar att kritisera ledaren.",
+      "Invånarna i diktaturen saknade möjlighet att rösta bort de styrande."
+    ]
+  },
+  {
     "a": "destruktiv",
     "b": "konstruktiv",
     "descriptionA": "Något som är destruktivt skadar eller bryter ner, till exempel en relation eller ett samarbete.",
@@ -365,6 +911,90 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "dividera",
+    "b": "multiplicera",
+    "descriptionA": "Att dividera är att dela ett tal med ett annat och beräkna hur stor kvoten blir.",
+    "examplesA": [
+      "Om vi dividerar tolv med tre får vi fyra.",
+      "Hon dividerade kostnaden med antalet deltagare."
+    ],
+    "descriptionB": "Att multiplicera är att beräkna produkten av två eller flera tal.",
+    "examplesB": [
+      "Om du multiplicerar tre med fyra får du tolv.",
+      "Vi multiplicerade priset per stol med antalet stolar."
+    ]
+  },
+  {
+    "a": "dominant",
+    "b": "recessiv",
+    "descriptionA": "Dominant beskriver här en genvariant som kan påverka en egenskap även när den finns i bara en av två kopior. Ordet används inom ärftlighetslära.",
+    "examplesA": [
+      "I korsningsschemat markeras den dominanta allelen med ett stort A.",
+      "Den dominanta varianten påverkade blommans färg trots att växten också hade en annan variant."
+    ],
+    "descriptionB": "Recessiv beskriver här en genvariant vars effekt på en egenskap kan döljas av en dominant variant. För enkla egenskaper med två genkopior syns effekten först när båda är recessiva.",
+    "examplesB": [
+      "I korsningsschemat betecknas den recessiva allelen med ett litet a.",
+      "Växten fick två recessiva anlag och blommorna blev vita i stället för lila."
+    ]
+  },
+  {
+    "a": "dubbelsäng",
+    "b": "enkelsäng",
+    "descriptionA": "En dubbelsäng är en säng med plats för två personer.",
+    "examplesA": [
+      "Vi bokade ett rum med dubbelsäng.",
+      "Den breda dubbelsängen tog upp nästan hela sovrummet."
+    ],
+    "descriptionB": "En enkelsäng är en säng avsedd för en person.",
+    "examplesB": [
+      "I gästrummet stod en enkelsäng vid fönstret.",
+      "Barnet fick en egen enkelsäng när spjälsängen blev för liten."
+    ]
+  },
+  {
+    "a": "dynamisk",
+    "b": "statisk",
+    "descriptionA": "Dynamisk beskriver här något som förändras, utvecklas eller anpassas över tid.",
+    "examplesA": [
+      "Kartan var dynamisk och uppdaterades när bussen flyttade sig.",
+      "Den dynamiska arbetsgruppen ändrade snabbt planen när nya idéer kom."
+    ],
+    "descriptionB": "Statisk beskriver här något som förblir oförändrat eller stilla.",
+    "examplesB": [
+      "Bilden var statisk och visade samma läge hela tiden.",
+      "Den statiska kartan på väggen kunde inte visa de nya vägarna."
+    ]
+  },
+  {
+    "a": "dysfemism",
+    "b": "eufemism",
+    "descriptionA": "En dysfemism är en avsiktligt grov eller nedsättande benämning som gör något mer stötande i språket.",
+    "examplesA": [
+      "Att kalla en läkare för kvacksalvare kan fungera som en dysfemism.",
+      "I debatten användes en dysfemism när talaren kallade måltiden för slafs."
+    ],
+    "descriptionB": "En eufemism är en mildare eller förskönande omskrivning för något som kan kännas svårt eller obehagligt att säga direkt.",
+    "examplesB": [
+      "Uttrycket ”gå bort” kan användas som eufemism för att dö.",
+      "I texten användes ”mellan jobb” som en eufemism för arbetslös."
+    ]
+  },
+  {
+    "a": "dystopi",
+    "b": "utopi",
+    "descriptionA": "En dystopi är en skildring av ett tänkt samhälle med svåra och skrämmande förhållanden, ofta i framtiden.",
+    "examplesA": [
+      "Romanen är en dystopi där staten övervakar varje samtal.",
+      "Klassen diskuterade hur bristen på frihet skildras i filmens dystopi."
+    ],
+    "descriptionB": "En utopi är en föreställning om ett fulländat eller mycket gott samhälle, ofta svårt att förverkliga.",
+    "examplesB": [
+      "I hennes utopi hade alla tillgång till mat, bostad och utbildning.",
+      "Författaren beskrev en utopi där människor levde utan krig."
+    ]
+  },
+  {
     "a": "dödlig",
     "b": "odödlig",
     "descriptionA": "Dödlig beskriver här en levande varelse som någon gång kommer att dö.",
@@ -376,6 +1006,76 @@ export const wordPairContent = [
     "examplesB": [
       "I sagan drack hon ur källan och blev odödlig.",
       "Den odödliga guden såg århundradena passera."
+    ]
+  },
+  {
+    "a": "ebb",
+    "b": "flod",
+    "descriptionA": "Ebb är den del av tidvattnets rörelse då vattennivån sjunker och vattnet drar sig tillbaka.",
+    "examplesA": [
+      "Vid ebb blev den breda sandstranden synlig.",
+      "Båten blev liggande på botten när det blev ebb."
+    ],
+    "descriptionB": "Flod betyder här den del av tidvattnets rörelse då vattennivån stiger.",
+    "examplesB": [
+      "Vid flod täcktes stenarna av vatten igen.",
+      "Vi väntade på floden för att kunna lämna den grunda hamnen."
+    ]
+  },
+  {
+    "a": "efterled",
+    "b": "förled",
+    "descriptionA": "En efterled är den sista delen av ett sammansatt ord.",
+    "examplesA": [
+      "I ordet skolkök är kök efterled.",
+      "Efterleden i cykelhjul talar om att ordet handlar om ett hjul."
+    ],
+    "descriptionB": "En förled är den första delen av ett sammansatt ord.",
+    "examplesB": [
+      "I ordet skolkök är skol förled.",
+      "Förleden cykel i cykelhjul anger vilket slags hjul som avses."
+    ]
+  },
+  {
+    "a": "emigrera",
+    "b": "immigrera",
+    "descriptionA": "Att emigrera är att flytta från ett land för att bosätta sig i ett annat, sett från landet man lämnar.",
+    "examplesA": [
+      "Hennes farfar emigrerade från Sverige för att söka arbete i Kanada.",
+      "Familjen bestämde sig för att emigrera när de fått bostad i det nya landet."
+    ],
+    "descriptionB": "Att immigrera är att flytta till ett land för att bosätta sig där, sett från landet man kommer till.",
+    "examplesB": [
+      "Han immigrerade till Sverige och bosatte sig i Uppsala.",
+      "Familjen immigrerade till Kanada där släktingarna redan bodde."
+    ]
+  },
+  {
+    "a": "encellig",
+    "b": "flercellig",
+    "descriptionA": "Encellig beskriver en organism som består av en enda cell.",
+    "examplesA": [
+      "En amöba är en encellig organism.",
+      "Vi såg encelliga organismer i en droppe dammvatten."
+    ],
+    "descriptionB": "Flercellig beskriver en organism som består av flera celler.",
+    "examplesB": [
+      "Människan är en flercellig organism med många olika slags celler.",
+      "Vi jämförde en encellig alg med en flercellig växt."
+    ]
+  },
+  {
+    "a": "enfärgad",
+    "b": "flerfärgad",
+    "descriptionA": "Enfärgad beskriver något som har en enda färg.",
+    "examplesA": [
+      "Han valde en enfärgad blå skjorta.",
+      "Vi målade lådan enfärgad så att etiketten skulle synas tydligt."
+    ],
+    "descriptionB": "Flerfärgad beskriver något som har flera färger.",
+    "examplesB": [
+      "Den flerfärgade halsduken hade röda, gula och gröna ränder.",
+      "Barnen målade en flerfärgad skylt till festen."
     ]
   },
   {
@@ -407,6 +1107,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "entydig",
+    "b": "tvetydig",
+    "descriptionA": "Entydig beskriver något som har en klar innebörd och inte lämnar utrymme för flera olika tolkningar.",
+    "examplesA": [
+      "Skyltens budskap var entydigt och alla gick till samma ingång.",
+      "Vi fick ett entydigt svar om att mötet var inställt."
+    ],
+    "descriptionB": "Tvetydig beskriver något som kan förstås på mer än ett sätt.",
+    "examplesB": [
+      "Det tvetydiga svaret gjorde oss osäkra på om hon skulle komma.",
+      "Meningen var tvetydig eftersom det inte framgick vem som hade nyckeln."
+    ]
+  },
+  {
     "a": "epilog",
     "b": "prolog",
     "descriptionA": "En epilog är ett avslutande avsnitt efter huvudberättelsen. Där kan läsaren till exempel få veta vad som hände senare.",
@@ -418,6 +1132,20 @@ export const wordPairContent = [
     "examplesB": [
       "Bokens prolog utspelar sig långt innan huvudpersonen föds.",
       "Filmen inleds med en prolog som visar hur familjen kom till ön."
+    ]
+  },
+  {
+    "a": "excentrisk",
+    "b": "koncentrisk",
+    "descriptionA": "Excentrisk beskriver här något vars centrum inte sammanfaller med ett annat centrum. Betydelsen används inom teknik och geometri.",
+    "examplesA": [
+      "De excentriska cirklarna hade sina mittpunkter på olika ställen.",
+      "En excentrisk skiva på axeln fick mekanismen att röra sig fram och tillbaka."
+    ],
+    "descriptionB": "Koncentrisk beskriver figurer eller delar som har samma centrum.",
+    "examplesB": [
+      "Tavlan hade flera koncentriska cirklar runt samma mittpunkt.",
+      "Vattenringarna bredde ut sig som koncentriska cirklar efter stenen."
     ]
   },
   {
@@ -435,6 +1163,132 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "explicit",
+    "b": "implicit",
+    "descriptionA": "Explicit beskriver något som uttrycks tydligt och direkt i ord eller på annat klart sätt.",
+    "examplesA": [
+      "Instruktionen sa explicit att båda sidor av papperet skulle användas.",
+      "Hon gav ett explicit löfte om att lämna tillbaka boken på fredag."
+    ],
+    "descriptionB": "Implicit beskriver något som är underförstått och går att uppfatta utan att sägas direkt.",
+    "examplesB": [
+      "I erbjudandet fanns ett implicit krav på att vi skulle hjälpa till nästa gång.",
+      "Hans blick gav ett implicit svar utan att han sa något."
+    ]
+  },
+  {
+    "a": "explodera",
+    "b": "implodera",
+    "descriptionA": "Att explodera är att mycket snabbt utvidgas eller sprängas så att tryck och material kan röra sig utåt.",
+    "examplesA": [
+      "Ballongen exploderade med en smäll när trycket blev för stort.",
+      "I filmen exploderade den överhettade behållaren."
+    ],
+    "descriptionB": "Att implodera är att hastigt kollapsa eller pressas ihop inåt.",
+    "examplesB": [
+      "Burken imploderade när trycket utanför blev större än trycket inuti.",
+      "Den skadade tanken imploderade och väggarna vek sig inåt."
+    ]
+  },
+  {
+    "a": "explosion",
+    "b": "implosion",
+    "descriptionA": "En explosion är en mycket snabb utvidgning som kan ge en kraftig tryckvåg och slunga material utåt.",
+    "examplesA": [
+      "En explosion i lagret krossade fönstren i närheten.",
+      "Filmen visade en explosion där damm och delar kastades åt alla håll."
+    ],
+    "descriptionB": "En implosion är ett hastigt sammanfall inåt, till exempel när trycket utanför en behållare är mycket större än inuti.",
+    "examplesB": [
+      "I försöket fick det yttre lufttrycket burken att kollapsa i en implosion.",
+      "Den skadade behållaren trycktes ihop vid en implosion."
+    ]
+  },
+  {
+    "a": "exponentiera",
+    "b": "logaritmera",
+    "descriptionA": "Att exponentiera är att beräkna en potens genom att upphöja en bas till en exponent.",
+    "examplesA": [
+      "När vi exponentierar med basen två och exponenten tre får vi åtta.",
+      "Programmet exponentierade basen tio med exponenten två och gav hundra."
+    ],
+    "descriptionB": "Att logaritmera är att beräkna vilken exponent som behövs för att en bestämd bas ska ge ett visst tal.",
+    "examplesB": [
+      "Om vi logaritmerar hundra med basen tio får vi två.",
+      "Hon logaritmerade åtta med basen två och fick tre."
+    ]
+  },
+  {
+    "a": "export",
+    "b": "import",
+    "descriptionA": "Export är försäljning eller leverans av varor och tjänster från ett land till andra länder.",
+    "examplesA": [
+      "Företagets export av möbler till grannländerna ökade.",
+      "Hamnen används för export av trävaror."
+    ],
+    "descriptionB": "Import är inköp eller införsel av varor och tjänster till ett land från andra länder.",
+    "examplesB": [
+      "Butiken arbetar med import av kaffe från flera länder.",
+      "Landets import av reservdelar blev dyrare."
+    ]
+  },
+  {
+    "a": "exteriör",
+    "b": "interiör",
+    "descriptionA": "En exteriör är det yttre utseendet hos till exempel en byggnad.",
+    "examplesA": [
+      "Husets exteriör förändrades när fasaden målades gul.",
+      "Fotografen tog bilder av kyrkans exteriör i kvällsljuset."
+    ],
+    "descriptionB": "En interiör är insidan eller den inre miljön i till exempel en byggnad.",
+    "examplesB": [
+      "Hotellets interiör bestod av ljusa rum med trämöbler.",
+      "Vi fick se bilder av slottets interiör med stora salar och målade tak."
+    ]
+  },
+  {
+    "a": "extern",
+    "b": "intern",
+    "descriptionA": "Extern beskriver något som finns utanför eller kommer från utsidan av en viss organisation eller enhet.",
+    "examplesA": [
+      "Vi anlitade en extern fotograf till festen.",
+      "Datorn kopplades till en extern skärm."
+    ],
+    "descriptionB": "Intern beskriver något som finns eller sker inom en viss organisation eller enhet.",
+    "examplesB": [
+      "Vi höll ett internt möte för personalen.",
+      "Datorns interna högtalare fungerade igen efter reparationen."
+    ]
+  },
+  {
+    "a": "extrovert",
+    "b": "introvert",
+    "descriptionA": "Extrovert beskriver en person som är utåtriktad och gärna söker kontakt med andra.",
+    "examplesA": [
+      "Min extroverta kusin började genast prata med de nya grannarna.",
+      "Hon är extrovert och trivs med att lära känna nya människor."
+    ],
+    "descriptionB": "Introvert beskriver en person som är mer inåtriktad och ofta uppskattar tid för egna tankar och återhämtning.",
+    "examplesB": [
+      "Han är introvert och tycker om att arbeta ostört.",
+      "Min introverta vän tar gärna en lugn kväll hemma efter en stor fest."
+    ]
+  },
+  {
+    "a": "fantasifull",
+    "b": "fantasilös",
+    "descriptionA": "Fantasifull beskriver någon som hittar på nya idéer eller något som präglas av rik fantasi.",
+    "examplesA": [
+      "Barnen byggde en fantasifull stad av kartong.",
+      "Hennes fantasifulla berättelse handlade om en skog som kunde flytta sig."
+    ],
+    "descriptionB": "Fantasilös beskriver någon som har svårt att hitta på nya idéer eller något som saknar uppfinningsrikedom.",
+    "examplesB": [
+      "Förslaget kändes fantasilöst eftersom det bara upprepade förra årets plan.",
+      "Han tyckte att den enfärgade inbjudan var fantasilös och ritade dit några bilder."
+    ]
+  },
+  {
     "a": "farlig",
     "b": "ofarlig",
     "descriptionA": "Farlig beskriver något som kan orsaka skada eller innebära en risk.",
@@ -449,6 +1303,62 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "felaktig",
+    "b": "korrekt",
+    "descriptionA": "Felaktig beskriver en uppgift eller handling som inte stämmer med fakta eller med det som krävs.",
+    "examplesA": [
+      "Brevet skickades tillbaka eftersom adressen var felaktig.",
+      "En felaktig inställning gjorde att klockan visade fel tid."
+    ],
+    "descriptionB": "Korrekt beskriver en uppgift eller handling som stämmer med fakta eller följer de krav som gäller.",
+    "examplesB": [
+      "Hon kontrollerade att alla namn var korrekt stavade.",
+      "Vi fick en korrekt beskrivning av hur låset skulle öppnas."
+    ]
+  },
+  {
+    "a": "feminin",
+    "b": "maskulin",
+    "descriptionA": "Feminin beskriver drag, stil eller uttryck som i ett visst sammanhang förknippas med kvinnlighet.",
+    "examplesA": [
+      "Hon valde en stil som hon själv beskrev som feminin.",
+      "Recensenten beskrev rollfigurens röst som mjuk och feminin."
+    ],
+    "descriptionB": "Maskulin beskriver drag, stil eller uttryck som i ett visst sammanhang förknippas med manlighet.",
+    "examplesB": [
+      "Han beskrev klädernas stil som maskulin.",
+      "I filmen hade rollfiguren ett uttryck som uppfattades som maskulint."
+    ]
+  },
+  {
+    "a": "femininum",
+    "b": "maskulinum",
+    "descriptionA": "Femininum är ett grammatiskt genus som traditionellt kallas kvinnligt genus och finns i flera språk.",
+    "examplesA": [
+      "I franskan är table ett substantiv i femininum.",
+      "Läraren bad oss markera de tyska substantiv som stod i femininum."
+    ],
+    "descriptionB": "Maskulinum är ett grammatiskt genus som traditionellt kallas manligt genus och finns i flera språk.",
+    "examplesB": [
+      "I tyskan är Tisch ett substantiv i maskulinum.",
+      "Vi slog upp ordets genus och såg att det var maskulinum."
+    ]
+  },
+  {
+    "a": "filantrop",
+    "b": "misantrop",
+    "descriptionA": "En filantrop är en människovän som verkar för att förbättra andras liv, ofta genom att ge pengar eller annat stöd.",
+    "examplesA": [
+      "Filantropen finansierade ett bibliotek som alla fick använda.",
+      "Hon blev känd som filantrop genom sitt stöd till skolor och sjukhus."
+    ],
+    "descriptionB": "En misantrop är en person som känner stark motvilja mot människor i allmänhet.",
+    "examplesB": [
+      "Romanens misantrop drog sig undan och klagade på alla han mötte.",
+      "Han beskrev sig som misantrop eftersom han hade tappat tron på människors godhet."
+    ]
+  },
+  {
     "a": "flexibilitet",
     "b": "rigiditet",
     "descriptionA": "Flexibilitet är förmågan eller möjligheten att anpassa sig när förutsättningarna ändras.",
@@ -460,6 +1370,20 @@ export const wordPairContent = [
     "examplesB": [
       "Reglernas rigiditet gjorde det svårt att hjälpa nya elever med särskilda behov.",
       "Systemets rigiditet märktes när en enkel ändring tog flera veckor."
+    ]
+  },
+  {
+    "a": "flyta",
+    "b": "sjunka",
+    "descriptionA": "Att flyta betyder här att hållas uppe på ytan av en vätska.",
+    "examplesA": [
+      "Träbiten flöt på vattnet hela vägen till stranden.",
+      "En tom plastflaska kan flyta i badkaret."
+    ],
+    "descriptionB": "Att sjunka betyder här att röra sig ner genom en vätska mot botten.",
+    "examplesB": [
+      "Stenen sjönk så fort den hamnade i vattnet.",
+      "Den läckande båten började sjunka nära bryggan."
     ]
   },
   {
@@ -491,6 +1415,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "frånvaro",
+    "b": "närvaro",
+    "descriptionA": "Frånvaro betyder att någon saknas på en plats eller vid ett tillfälle där personen annars brukar eller förväntas vara.",
+    "examplesA": [
+      "Läraren antecknade elevernas frånvaro.",
+      "Under chefens frånvaro skötte kollegan mötena."
+    ],
+    "descriptionB": "Närvaro betyder att någon finns på plats eller deltar vid ett visst tillfälle.",
+    "examplesB": [
+      "Alla deltagare bekräftade sin närvaro före kursstarten.",
+      "Barnet blev lugnare av mammans närvaro i rummet."
+    ]
+  },
+  {
     "a": "full",
     "b": "tom",
     "descriptionA": "Full betyder här att det inte finns plats för mer i en behållare eller ett utrymme.",
@@ -502,6 +1440,48 @@ export const wordPairContent = [
     "examplesB": [
       "Mjölkkartongen var tom när jag skulle göra frukost.",
       "Salen blev tom efter att gästerna gått hem."
+    ]
+  },
+  {
+    "a": "fullkomlig",
+    "b": "ofullkomlig",
+    "descriptionA": "Fullkomlig beskriver här något som uppfattas som helt felfritt eller som har nått högsta möjliga kvalitet.",
+    "examplesA": [
+      "I berättelsen sökte uppfinnaren efter en fullkomlig maskin utan några brister.",
+      "Hon beskrev målningen som fullkomlig och ville inte ändra en enda detalj."
+    ],
+    "descriptionB": "Ofullkomlig beskriver något som har brister eller ännu inte har nått en tänkt fulländning.",
+    "examplesB": [
+      "Den första modellen var ofullkomlig och behövde flera förbättringar.",
+      "Vi godtog den ofullkomliga lösningen eftersom den ändå hjälpte oss vidare."
+    ]
+  },
+  {
+    "a": "funktionell",
+    "b": "dysfunktionell",
+    "descriptionA": "Funktionell beskriver något som fungerar väl för sin uppgift eller är praktiskt utformat.",
+    "examplesA": [
+      "Köket är litet men funktionellt med gott om arbetsyta.",
+      "Vi byggde en funktionell modell som faktiskt kunde pumpa vatten."
+    ],
+    "descriptionB": "Dysfunktionell beskriver något som fungerar dåligt och därför inte fyller sin uppgift som avsett.",
+    "examplesB": [
+      "Det dysfunktionella bokningssystemet gav flera personer samma plats.",
+      "Den dysfunktionella organisationen fastnade i bråk i stället för att fatta beslut."
+    ]
+  },
+  {
+    "a": "fysisk",
+    "b": "psykisk",
+    "descriptionA": "Fysisk beskriver här något som gäller kroppen eller kroppens funktioner.",
+    "examplesA": [
+      "Det tunga arbetet krävde stor fysisk styrka.",
+      "Hon valde en fysisk aktivitet som passade hennes ork."
+    ],
+    "descriptionB": "Psykisk beskriver något som gäller tankar, känslor eller andra mentala processer.",
+    "examplesB": [
+      "Det svåra beskedet innebar en stor psykisk påfrestning.",
+      "Han behövde psykisk återhämtning efter den oroliga veckan."
     ]
   },
   {
@@ -519,6 +1499,118 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "födelseår",
+    "b": "dödsår",
+    "descriptionA": "Födelseår är det år då en person eller ett djur föddes.",
+    "examplesA": [
+      "På blanketten skulle vi ange namn och födelseår.",
+      "I registret hittade hon sin farfars födelseår."
+    ],
+    "descriptionB": "Dödsår är det år då en person eller ett djur dog.",
+    "examplesB": [
+      "Minnesstenen visade både födelseår och dödsår.",
+      "Forskarna jämförde författarens dödsår med datumet på brevet."
+    ]
+  },
+  {
+    "a": "förbättra",
+    "b": "försämra",
+    "descriptionA": "Att förbättra är att göra något bättre i ett visst avseende.",
+    "examplesA": [
+      "Vi förbättrade belysningen genom att sätta upp en extra lampa.",
+      "Hon övade varje dag för att förbättra sitt uttal."
+    ],
+    "descriptionB": "Att försämra är att göra något sämre eller minska dess kvalitet.",
+    "examplesB": [
+      "Den repiga skivan försämrade ljudet.",
+      "För lite sömn kan försämra koncentrationen."
+    ]
+  },
+  {
+    "a": "förbättring",
+    "b": "försämring",
+    "descriptionA": "Förbättring är en förändring som gör något bättre i ett visst avseende.",
+    "examplesA": [
+      "Den nya lampan gav en tydlig förbättring av arbetsljuset.",
+      "Efter flera veckors övning märktes en förbättring i hennes uttal."
+    ],
+    "descriptionB": "Försämring är en förändring som gör något sämre i ett visst avseende.",
+    "examplesB": [
+      "Vi märkte en försämring av ljudet när kabeln skadades.",
+      "Färre bussavgångar innebar en försämring för pendlarna."
+    ]
+  },
+  {
+    "a": "fördel",
+    "b": "nackdel",
+    "descriptionA": "En fördel är något som är till nytta eller gör ett alternativ bättre i ett visst avseende.",
+    "examplesA": [
+      "En fördel med lägenheten är närheten till tåget.",
+      "Det är en fördel att kunna flera språk när man reser."
+    ],
+    "descriptionB": "En nackdel är något som ställer till problem eller gör ett alternativ sämre i ett visst avseende.",
+    "examplesB": [
+      "En nackdel med stugan är att den saknar rinnande vatten.",
+      "Det höga priset var den största nackdelen med bilen."
+    ]
+  },
+  {
+    "a": "före",
+    "b": "efter",
+    "descriptionA": "Före anger att något kommer tidigare i tiden eller längre fram i en ordning.",
+    "examplesA": [
+      "Vi äter frukost före promenaden.",
+      "Mitt namn står före ditt i listan."
+    ],
+    "descriptionB": "Efter anger att något kommer senare i tiden eller längre bak i en ordning.",
+    "examplesB": [
+      "Vi diskade efter middagen.",
+      "I kön stod jag efter en man med en röd väska."
+    ]
+  },
+  {
+    "a": "föregående",
+    "b": "nästa",
+    "descriptionA": "Föregående anger den som kom närmast före i en tidsföljd eller ordning.",
+    "examplesA": [
+      "På föregående sida finns en karta över området.",
+      "Vi jämförde resultatet med föregående års siffror."
+    ],
+    "descriptionB": "Nästa anger den som kommer närmast efter i en tidsföljd eller ordning.",
+    "examplesB": [
+      "Vi kliver av vid nästa hållplats.",
+      "Nästa vecka börjar den nya kursen."
+    ]
+  },
+  {
+    "a": "förenkla",
+    "b": "försvåra",
+    "descriptionA": "Att förenkla är att göra något lättare att förstå eller genomföra, ofta genom att minska antalet delar eller steg.",
+    "examplesA": [
+      "Vi förenklade receptet genom att använda färre ingredienser.",
+      "En tydlig karta förenklar planeringen av resan."
+    ],
+    "descriptionB": "Att försvåra är att göra något svårare att förstå eller genomföra.",
+    "examplesB": [
+      "Dimman försvårade sökandet efter stigen.",
+      "De låsta dörrarna försvårade arbetet med flytten."
+    ]
+  },
+  {
+    "a": "förindustriell",
+    "b": "postindustriell",
+    "descriptionA": "Förindustriell beskriver ett samhälle eller en tid före industrialiseringens stora genomslag.",
+    "examplesA": [
+      "I det förindustriella samhället tillverkades många varor för hand.",
+      "Museet visade redskap från den förindustriella tiden."
+    ],
+    "descriptionB": "Postindustriell beskriver ett samhälle där tjänster och kunskapsarbete fått större betydelse efter en period dominerad av industri.",
+    "examplesB": [
+      "Den postindustriella staden fyllde gamla fabriker med kontor och utbildningar.",
+      "Boken beskrev övergången till en postindustriell ekonomi med fler tjänsteföretag."
+    ]
+  },
+  {
     "a": "förklarlig",
     "b": "oförklarlig",
     "descriptionA": "Något är förklarligt när det går att förstå varför det hände eller varför det ser ut på ett visst sätt.",
@@ -533,6 +1625,34 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "förminska",
+    "b": "förstora",
+    "descriptionA": "Att förminska betyder här att göra något mindre till storlek eller återge det i mindre skala.",
+    "examplesA": [
+      "Vi förminskade bilden så att den fick plats på kortet.",
+      "Kopieringsmaskinen kan förminska dokumentet till halva storleken."
+    ],
+    "descriptionB": "Att förstora betyder här att göra något större till storlek eller återge det i större skala.",
+    "examplesB": [
+      "Hon förstorade texten på skärmen för att kunna läsa den.",
+      "Vi förstorade fotot och såg detaljerna i bakgrunden."
+    ]
+  },
+  {
+    "a": "förstärka",
+    "b": "försvaga",
+    "descriptionA": "Att förstärka är att göra något starkare, tydligare eller mer kraftfullt.",
+    "examplesA": [
+      "Vi förstärkte hyllan med ett extra stöd.",
+      "Mikrofonen förstärkte rösten så att alla kunde höra."
+    ],
+    "descriptionB": "Att försvaga är att göra något svagare, mindre hållbart eller mindre kraftfullt.",
+    "examplesB": [
+      "Rosten hade försvagat fästet i räcket.",
+      "De motstridiga uppgifterna försvagade hans argument."
+    ]
+  },
+  {
     "a": "förutsägbar",
     "b": "oförutsägbar",
     "descriptionA": "Förutsägbar beskriver något vars utveckling eller resultat går att ana i förväg.",
@@ -544,6 +1664,62 @@ export const wordPairContent = [
     "examplesB": [
       "Vädret i bergen var oförutsägbart och ändrades snabbt.",
       "Den oförutsägbara trafiken gjorde det svårt att planera restiden."
+    ]
+  },
+  {
+    "a": "gemen",
+    "b": "versal",
+    "descriptionA": "En gemen är en liten bokstav, till exempel a eller b.",
+    "examplesA": [
+      "Skriv resten av namnet med gemener efter den stora begynnelsebokstaven.",
+      "Bokstaven a är en gemen."
+    ],
+    "descriptionB": "En versal är en stor bokstav, till exempel A eller B.",
+    "examplesB": [
+      "En mening börjar normalt med en versal.",
+      "Rubriken var skriven med versaler för att synas tydligt."
+    ]
+  },
+  {
+    "a": "generalisera",
+    "b": "specialisera",
+    "descriptionA": "Att generalisera är att dra en mer allmän slutsats från enskilda exempel eller behandla något utan alla detaljer.",
+    "examplesA": [
+      "Vi kan inte generalisera om hela klassen utifrån två elevers svar.",
+      "Hon varnade för att generalisera från ett enda försök."
+    ],
+    "descriptionB": "Att specialisera är att inrikta någon eller något på ett begränsat område eller en särskild uppgift.",
+    "examplesB": [
+      "Han ville specialisera sig på översättning av barnböcker.",
+      "Företaget specialiserade sin verkstad på reparation av elcyklar."
+    ]
+  },
+  {
+    "a": "generell",
+    "b": "specifik",
+    "descriptionA": "Generell beskriver något som gäller övergripande eller för många fall utan att gå in på varje detalj.",
+    "examplesA": [
+      "Vi fick en generell beskrivning av hur systemet fungerar.",
+      "Boken gav generella råd om att planera en resa."
+    ],
+    "descriptionB": "Specifik beskriver något som gäller ett bestämt fall eller är tydligt avgränsat.",
+    "examplesB": [
+      "Har du en specifik tid som passar för mötet?",
+      "Hon ställde en specifik fråga om den trasiga delen."
+    ]
+  },
+  {
+    "a": "genväg",
+    "b": "omväg",
+    "descriptionA": "En genväg är en väg som gör sträckan eller arbetet kortare än den vanliga vägen.",
+    "examplesA": [
+      "Vi tog en genväg genom parken till stationen.",
+      "Hon visade mig en genväg som sparade tio minuter."
+    ],
+    "descriptionB": "En omväg är en väg som blir längre än den vanliga eller mest direkta vägen.",
+    "examplesB": [
+      "Bron var stängd så vi fick ta en omväg.",
+      "Han gick en omväg för att lämna tillbaka boken."
     ]
   },
   {
@@ -589,6 +1765,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "gles",
+    "b": "tät",
+    "descriptionA": "Gles beskriver något där det är stort mellanrum mellan delarna.",
+    "examplesA": [
+      "Den glesa skogen släppte in mycket solljus.",
+      "Publiken satt glest på den stora läktaren."
+    ],
+    "descriptionB": "Tät beskriver här något där delarna ligger eller står nära varandra.",
+    "examplesB": [
+      "En tät häck skärmade av trädgården.",
+      "Skogen var så tät att vi knappt kunde ta oss fram."
+    ]
+  },
+  {
     "a": "global",
     "b": "lokal",
     "descriptionA": "Något som är globalt gäller hela världen eller sträcker sig över stora delar av den.",
@@ -600,6 +1790,34 @@ export const wordPairContent = [
     "examplesB": [
       "Den lokala tidningen skrev om den nya lekparken i byn.",
       "Ett lokalt strömavbrott drabbade bara vårt kvarter."
+    ]
+  },
+  {
+    "a": "godkänd",
+    "b": "underkänd",
+    "descriptionA": "Godkänd beskriver något eller någon som har bedömts uppfylla de krav som gäller.",
+    "examplesA": [
+      "Hon blev godkänd på körprovet.",
+      "Den godkända planen kunde användas när arbetet började."
+    ],
+    "descriptionB": "Underkänd beskriver något eller någon som har bedömts sakna det som krävs för att bli godkänd.",
+    "examplesB": [
+      "Han blev underkänd på provet och behövde göra om det.",
+      "Den underkända reparationen fick göras om innan cykeln lämnades tillbaka."
+    ]
+  },
+  {
+    "a": "grumlig",
+    "b": "klar",
+    "descriptionA": "Grumlig beskriver här en vätska som är svår att se igenom eftersom små partiklar gör den oklar.",
+    "examplesA": [
+      "Vattnet blev grumligt när vi rörde upp sanden på botten.",
+      "Den grumliga saften innehöll små bitar av fruktkött."
+    ],
+    "descriptionB": "Klar beskriver här en vätska som går att se igenom utan att grumlas av partiklar.",
+    "examplesB": [
+      "Vattnet i bäcken var så klart att vi såg stenarna på botten.",
+      "Efter filtreringen blev vätskan klar."
     ]
   },
   {
@@ -617,6 +1835,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "hane",
+    "b": "hona",
+    "descriptionA": "En hane är ett djur av hankön, det kön som producerar spermier vid könlig fortplantning.",
+    "examplesA": [
+      "Påfågelns hane bredde ut sina långa stjärtfjädrar.",
+      "Vi fick veta att den lilla kaninen var en hane."
+    ],
+    "descriptionB": "En hona är ett djur av honkön, det kön som producerar ägg vid könlig fortplantning.",
+    "examplesB": [
+      "Fågelns hona låg på äggen i boet.",
+      "Honan höll sig nära sina ungar."
+    ]
+  },
+  {
     "a": "hata",
     "b": "älska",
     "descriptionA": "Att hata någon eller något är att känna mycket stark motvilja.",
@@ -628,6 +1860,48 @@ export const wordPairContent = [
     "examplesB": [
       "Hon älskar sin son precis som han är.",
       "Farfar älskar att sjunga och är med i två körer."
+    ]
+  },
+  {
+    "a": "heterodox",
+    "b": "ortodox",
+    "descriptionA": "Heterodox beskriver en uppfattning som avviker från en vedertagen eller officiellt accepterad lära.",
+    "examplesA": [
+      "Hans heterodoxa tolkning väckte debatt inom samfundet.",
+      "Forskaren presenterade en heterodox teori som bröt med skolans vanliga förklaringar."
+    ],
+    "descriptionB": "Ortodox beskriver här något som följer en vedertagen eller officiellt accepterad lära strikt. Ordet används också som namn på religiösa traditioner.",
+    "examplesB": [
+      "Han försvarade en ortodox tolkning av läran utan att godta ändringar.",
+      "Förslaget följde en ortodox ekonomisk modell som gruppen länge hade använt."
+    ]
+  },
+  {
+    "a": "horisontell",
+    "b": "vertikal",
+    "descriptionA": "Horisontell beskriver något som ligger eller sträcker sig vågrätt, parallellt med horisonten.",
+    "examplesA": [
+      "Rita en horisontell linje tvärs över papperet.",
+      "Vi kontrollerade att hyllan var horisontell med ett vattenpass."
+    ],
+    "descriptionB": "Vertikal beskriver något som står eller sträcker sig lodrätt, rakt upp och ner.",
+    "examplesB": [
+      "Stolpen måste vara vertikal för att grinden ska fungera.",
+      "Hon ritade en vertikal linje från taket till golvet."
+    ]
+  },
+  {
+    "a": "human",
+    "b": "inhuman",
+    "descriptionA": "Human beskriver ett sätt att behandla människor med medkänsla och respekt.",
+    "examplesA": [
+      "De krävde en human behandling av fångarna.",
+      "Hon försökte hitta en human lösning som tog hänsyn till familjernas behov."
+    ],
+    "descriptionB": "Inhuman beskriver en behandling eller handling som saknar medkänsla och utsätter människor för lidande.",
+    "examplesB": [
+      "De inhumana förhållandena i lägret väckte starka protester.",
+      "I berättelsen straffades arbetarna på ett inhumant sätt."
     ]
   },
   {
@@ -673,6 +1947,160 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "högertrafik",
+    "b": "vänstertrafik",
+    "descriptionA": "Högertrafik innebär att fordon normalt kör på vägens högra sida i färdriktningen.",
+    "examplesA": [
+      "Sverige har högertrafik.",
+      "Föraren behövde vänja sig vid högertrafik efter flytten."
+    ],
+    "descriptionB": "Vänstertrafik innebär att fordon normalt kör på vägens vänstra sida i färdriktningen.",
+    "examplesB": [
+      "I Storbritannien gäller vänstertrafik.",
+      "Vi tog det försiktigt första dagen med vänstertrafik."
+    ]
+  },
+  {
+    "a": "högintensiv",
+    "b": "lågintensiv",
+    "descriptionA": "Högintensiv beskriver något som utförs med stor kraft, hög ansträngning eller hög aktivitet under tiden det pågår.",
+    "examplesA": [
+      "Matchen blev högintensiv med snabbt spel och få pauser.",
+      "Vid den högintensiva träningen sprang gruppen korta, snabba intervaller."
+    ],
+    "descriptionB": "Lågintensiv beskriver något som utförs med liten kraft, låg ansträngning eller låg aktivitet.",
+    "examplesB": [
+      "Vi tog en lågintensiv promenad i lugnt tempo.",
+      "Arbetet fortsatte lågintensivt med ett kort möte varje vecka."
+    ]
+  },
+  {
+    "a": "högkonjunktur",
+    "b": "lågkonjunktur",
+    "descriptionA": "Högkonjunktur är en period med hög aktivitet i ekonomin, då efterfrågan och produktionen ofta är starka.",
+    "examplesA": [
+      "Under högkonjunkturen behövde verkstaden anställa fler.",
+      "Efterfrågan på varor ökade när ekonomin gick in i högkonjunktur."
+    ],
+    "descriptionB": "Lågkonjunktur är en period med låg aktivitet i ekonomin, då efterfrågan och produktionen ofta är svaga.",
+    "examplesB": [
+      "Under lågkonjunkturen fick fabriken färre beställningar.",
+      "Företaget sköt upp investeringen när lågkonjunkturen fördjupades."
+    ]
+  },
+  {
+    "a": "höglänt",
+    "b": "låglänt",
+    "descriptionA": "Höglänt beskriver ett område som ligger högt i förhållande till havet eller omgivande mark.",
+    "examplesA": [
+      "Det höglänta området fick snö före dalen.",
+      "Vi gick från stranden till en höglänt del av ön."
+    ],
+    "descriptionB": "Låglänt beskriver ett område som ligger lågt i förhållande till havet eller omgivande mark.",
+    "examplesB": [
+      "Den låglänta åkern översvämmades när ån steg.",
+      "Dimman låg kvar över de låglänta delarna av landskapet."
+    ]
+  },
+  {
+    "a": "högtryck",
+    "b": "lågtryck",
+    "descriptionA": "Högtryck är här ett väderområde där lufttrycket är högre än i omgivningen.",
+    "examplesA": [
+      "Ett högtryck låg över landet och gav flera lugna dagar.",
+      "På väderkartan markerades högtrycket med bokstaven H."
+    ],
+    "descriptionB": "Lågtryck är här ett väderområde där lufttrycket är lägre än i omgivningen.",
+    "examplesB": [
+      "Ett lågtryck drog in från havet med regn och vind.",
+      "Vi följde lågtryckets rörelse på väderkartan."
+    ]
+  },
+  {
+    "a": "höstdagjämning",
+    "b": "vårdagjämning",
+    "descriptionA": "Höstdagjämning är det tillfälle då solen passerar himmelsekvatorn söderut. På norra halvklotet inträffar det i september, när dag och natt är ungefär lika långa.",
+    "examplesA": [
+      "Vid höstdagjämningen noterade klassen hur dagarna blivit kortare.",
+      "Almanackan markerade höstdagjämningen i september."
+    ],
+    "descriptionB": "Vårdagjämning är det tillfälle då solen passerar himmelsekvatorn norrut. På norra halvklotet inträffar det i mars, när dag och natt är ungefär lika långa.",
+    "examplesB": [
+      "Vid vårdagjämningen började vi följa hur dagsljuset ökade.",
+      "Almanackan markerade vårdagjämningen i mars."
+    ]
+  },
+  {
+    "a": "hövlig",
+    "b": "ohövlig",
+    "descriptionA": "Hövlig beskriver någon som visar andra respekt och följer vanliga regler för ett vänligt bemötande.",
+    "examplesA": [
+      "Han hälsade hövligt och höll upp dörren.",
+      "Hon skrev ett hövligt brev där hon bad om ett nytt möte."
+    ],
+    "descriptionB": "Ohövlig beskriver någon som visar brist på respekt eller bryter mot vanliga regler för ett vänligt bemötande.",
+    "examplesB": [
+      "Det var ohövligt att skratta medan gästen försökte tala.",
+      "Han fick ett ohövligt svar när han frågade om vägen."
+    ]
+  },
+  {
+    "a": "icke-metall",
+    "b": "metall",
+    "descriptionA": "En icke-metall är ett grundämne som saknar de typiska metalliska egenskaperna. Gruppen omfattar till exempel syre, svavel och kol.",
+    "examplesA": [
+      "Svavel är en icke-metall som är gul i fast form.",
+      "Eleverna sorterade syre som en icke-metall."
+    ],
+    "descriptionB": "En metall är ett grundämne eller material med typiska egenskaper som god elektrisk ledningsförmåga och ofta metallglans.",
+    "examplesB": [
+      "Koppar är en metall som används i elektriska ledningar.",
+      "Vi valde metall till fästet eftersom det behövde tåla stor belastning."
+    ]
+  },
+  {
+    "a": "ihop",
+    "b": "isär",
+    "descriptionA": "Ihop anger att delar eller personer förenas eller hålls tillsammans.",
+    "examplesA": [
+      "Vi satte ihop stolen med de medföljande skruvarna.",
+      "Barnen höll ihop när de gick genom folkmassan."
+    ],
+    "descriptionB": "Isär anger att delar eller personer skiljs från varandra.",
+    "examplesB": [
+      "Vi tog isär lådan för att lättare kunna bära den.",
+      "Hon drog gardinerna isär så att ljuset kom in."
+    ]
+  },
+  {
+    "a": "illegal",
+    "b": "legal",
+    "descriptionA": "Illegal beskriver något som strider mot lagen.",
+    "examplesA": [
+      "Polisen upptäckte illegal handel med stulna varor.",
+      "Den illegala avfallstippningen skadade marken vid skogen."
+    ],
+    "descriptionB": "Legal beskriver något som är tillåtet enligt lagen.",
+    "examplesB": [
+      "De sökte en legal väg att sälja produkten.",
+      "Verksamheten var legal och hade de tillstånd som krävdes."
+    ]
+  },
+  {
+    "a": "impopularitet",
+    "b": "popularitet",
+    "descriptionA": "Impopularitet är det att vara illa omtyckt eller ha svagt stöd hos en grupp.",
+    "examplesA": [
+      "Beslutets impopularitet märktes i de många protesterna.",
+      "Han försökte förstå sin impopularitet bland grannarna efter bråket."
+    ],
+    "descriptionB": "Popularitet är det att vara omtyckt eller efterfrågad av många.",
+    "examplesB": [
+      "Bokens popularitet gjorde att biblioteket köpte fler exemplar.",
+      "Lekplatsens popularitet syntes på alla barn som kom dit."
+    ]
+  },
+  {
     "a": "in",
     "b": "ut",
     "descriptionA": "In anger en rörelse från utsidan till insidan av något.",
@@ -684,6 +2112,48 @@ export const wordPairContent = [
     "examplesB": [
       "Vi gick ut ur huset när regnet hade slutat.",
       "Hunden sprang ut genom den öppna dörren."
+    ]
+  },
+  {
+    "a": "inandning",
+    "b": "utandning",
+    "descriptionA": "Inandning är den del av andningen då luft dras in i lungorna.",
+    "examplesA": [
+      "Ta en lugn inandning genom näsan.",
+      "Hon märkte hur bröstkorgen höjdes vid varje inandning."
+    ],
+    "descriptionB": "Utandning är den del av andningen då luft lämnar lungorna.",
+    "examplesB": [
+      "Vid utandningen sjönk bröstkorgen tillbaka.",
+      "Han gjorde en lång utandning och slappnade av i axlarna."
+    ]
+  },
+  {
+    "a": "inbetalning",
+    "b": "utbetalning",
+    "descriptionA": "En inbetalning är pengar som betalas in till ett konto eller en mottagare, sett från den som tar emot dem.",
+    "examplesA": [
+      "Föreningen registrerade min inbetalning av medlemsavgiften.",
+      "När inbetalningen kom fram skickade butiken varan."
+    ],
+    "descriptionB": "En utbetalning är pengar som betalas ut från ett konto eller av en verksamhet, sett från den som lämnar dem.",
+    "examplesB": [
+      "Företaget gjorde en utbetalning av lön den sista fredagen i månaden.",
+      "Utbetalningen till leverantören försenades när kontonumret var fel."
+    ]
+  },
+  {
+    "a": "indata",
+    "b": "utdata",
+    "descriptionA": "Indata är information som matas in i ett program eller system för att behandlas.",
+    "examplesA": [
+      "Programmet använder temperaturen som indata för att räkna ut medelvärdet.",
+      "Felaktiga indata gjorde att beräkningen gav fel resultat."
+    ],
+    "descriptionB": "Utdata är information eller resultat som kommer ut från ett program eller system efter behandlingen.",
+    "examplesB": [
+      "Programmets utdata bestod av en tabell med medelvärden.",
+      "Vi sparade systemets utdata i en textfil."
     ]
   },
   {
@@ -701,6 +2171,188 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "inflöde",
+    "b": "utflöde",
+    "descriptionA": "Inflöde är en ström eller mängd som kommer in i ett område eller system.",
+    "examplesA": [
+      "Ett stort inflöde av vatten fick dammens nivå att stiga.",
+      "Butiken märkte ett ökat inflöde av kunder efter reklamen."
+    ],
+    "descriptionB": "Utflöde är en ström eller mängd som lämnar ett område eller system.",
+    "examplesB": [
+      "Vi mätte sjöns utflöde vid bäcken.",
+      "Ventilen reglerade tankens utflöde av vatten."
+    ]
+  },
+  {
+    "a": "ingång",
+    "b": "utgång",
+    "descriptionA": "En ingång är en plats eller öppning som används för att komma in någonstans.",
+    "examplesA": [
+      "Ingången till museet ligger på gårdssidan.",
+      "Vi väntade vid ingången tills dörrarna öppnades."
+    ],
+    "descriptionB": "En utgång är en plats eller öppning som används för att lämna ett utrymme.",
+    "examplesB": [
+      "Följ skyltarna till närmaste utgång.",
+      "En vakt visade oss utgången efter konserten."
+    ]
+  },
+  {
+    "a": "inifrån",
+    "b": "utifrån",
+    "descriptionA": "Inifrån anger att något kommer från eller ses från insidan.",
+    "examplesA": [
+      "Dörren var låst inifrån.",
+      "Vi hörde musik inifrån huset."
+    ],
+    "descriptionB": "Utifrån anger att något kommer från eller ses från utsidan.",
+    "examplesB": [
+      "Huset såg litet ut utifrån men var rymligt inuti.",
+      "Någon knackade på fönstret utifrån."
+    ]
+  },
+  {
+    "a": "inkomplett",
+    "b": "komplett",
+    "descriptionA": "Inkomplett beskriver något som saknar en eller flera delar som hör till helheten.",
+    "examplesA": [
+      "Pusslet var inkomplett eftersom tre bitar saknades.",
+      "Vi fick en inkomplett leverans utan de två sista lådorna."
+    ],
+    "descriptionB": "Komplett beskriver något där alla delar som behövs eller hör till finns med.",
+    "examplesB": [
+      "Kartongen innehöll en komplett verktygssats.",
+      "Vi lämnade in en komplett ansökan med alla bilagor."
+    ]
+  },
+  {
+    "a": "inkomst",
+    "b": "utgift",
+    "descriptionA": "En inkomst är pengar som en person eller verksamhet får, till exempel genom arbete eller försäljning.",
+    "examplesA": [
+      "Hennes inkomst ökade när hon började arbeta fler timmar.",
+      "Föreningen fick en extra inkomst genom att sälja fika."
+    ],
+    "descriptionB": "En utgift är pengar som betalas för något man köper eller behöver.",
+    "examplesB": [
+      "Hyran är vår största utgift varje månad.",
+      "Den trasiga tvättmaskinen ledde till en oväntad utgift."
+    ]
+  },
+  {
+    "a": "inledning",
+    "b": "avslutning",
+    "descriptionA": "En inledning är den första delen av en text, ett tal eller en annan aktivitet.",
+    "examplesA": [
+      "I uppsatsens inledning berättade hon vad hon skulle undersöka.",
+      "Mötet fick en kort inledning där alla presenterade sig."
+    ],
+    "descriptionB": "En avslutning är den sista delen av en text, ett tal eller en annan aktivitet.",
+    "examplesB": [
+      "Talets avslutning innehöll ett tack till alla som hjälpt till.",
+      "Terminen fick en fin avslutning med sång på gården."
+    ]
+  },
+  {
+    "a": "inländsk",
+    "b": "utländsk",
+    "descriptionA": "Inländsk beskriver något som hör till, kommer från eller sker inom det egna landet eller det land som avses.",
+    "examplesA": [
+      "Butiken sålde både inländska och importerade äpplen.",
+      "Rapporten jämförde den inländska handeln med exporten."
+    ],
+    "descriptionB": "Utländsk beskriver något som kommer från eller hör till ett annat land.",
+    "examplesB": [
+      "Biblioteket köpte fler böcker på utländska språk.",
+      "Den utländska gästen ville gärna prova svensk mat."
+    ]
+  },
+  {
+    "a": "inmatning",
+    "b": "utmatning",
+    "descriptionA": "Inmatning är det att föra in information eller material i ett system eller en maskin.",
+    "examplesA": [
+      "Inmatningen av namn och adresser tog hela förmiddagen.",
+      "Maskinens inmatning av papper stannade när två ark fastnade."
+    ],
+    "descriptionB": "Utmatning är det att ett system eller en maskin lämnar ifrån sig information eller material.",
+    "examplesB": [
+      "Skrivarens utmatning av papper fungerade igen efter rengöringen.",
+      "Vi valde utmatning till en fil i stället för till skärmen."
+    ]
+  },
+  {
+    "a": "innerkant",
+    "b": "ytterkant",
+    "descriptionA": "En innerkant är den kant som vetter mot insidan eller mitten av något.",
+    "examplesA": [
+      "Vi sydde fast fodret längs väskans innerkant.",
+      "Hjulets innerkant tog emot i ramen."
+    ],
+    "descriptionB": "En ytterkant är den kant som vetter utåt eller ligger längst från mitten.",
+    "examplesB": [
+      "Hon målade en röd linje längs skivans ytterkant.",
+      "Vi gick försiktigt längs torgets ytterkant."
+    ]
+  },
+  {
+    "a": "inom",
+    "b": "utom",
+    "descriptionA": "Inom anger här att något finns eller sker innanför en gräns eller under en viss tidsram.",
+    "examplesA": [
+      "Vi får spela boll inom det markerade området.",
+      "Du får svar inom tre dagar."
+    ],
+    "descriptionB": "Utom anger här att något finns utanför en gräns eller räckvidd.",
+    "examplesB": [
+      "Bollen hamnade utom räckhåll på taket.",
+      "Huset ligger utom synhåll från vägen."
+    ]
+  },
+  {
+    "a": "inomhus",
+    "b": "utomhus",
+    "descriptionA": "Inomhus betyder inne i en byggnad.",
+    "examplesA": [
+      "Vi åt inomhus eftersom det regnade.",
+      "Skorna ska tas av när ni kommer inomhus."
+    ],
+    "descriptionB": "Utomhus betyder ute i det fria, utanför byggnader.",
+    "examplesB": [
+      "Barnen lekte utomhus hela eftermiddagen.",
+      "Vi målade stolarna utomhus så att färglukten inte skulle stanna i huset."
+    ]
+  },
+  {
+    "a": "inomlands",
+    "b": "utomlands",
+    "descriptionA": "Inomlands betyder inom det egna landet eller det land som avses.",
+    "examplesA": [
+      "Paketet skickades inomlands och kom fram nästa dag.",
+      "Vi valde att resa inomlands under semestern."
+    ],
+    "descriptionB": "Utomlands betyder i eller till ett annat land än det egna eller det land som avses.",
+    "examplesB": [
+      "Hon studerade utomlands under en termin.",
+      "Vi skickade ett vykort till våra vänner utomlands."
+    ]
+  },
+  {
+    "a": "insida",
+    "b": "utsida",
+    "descriptionA": "Insida är den sida av något som är vänd in mot dess inre.",
+    "examplesA": [
+      "Skriv ditt namn på pärmens insida.",
+      "Väskans insida hade flera små fickor."
+    ],
+    "descriptionB": "Utsida är den sida av något som är vänd utåt och möter omgivningen.",
+    "examplesB": [
+      "Husets utsida behövde målas om.",
+      "Lådans utsida var torr men innehållet hade blivit vått."
+    ]
+  },
+  {
     "a": "intresserad",
     "b": "ointresserad",
     "descriptionA": "Den som är intresserad vill veta mer om något eller gärna ägna sig åt det.",
@@ -712,6 +2364,62 @@ export const wordPairContent = [
     "examplesB": [
       "Han verkade ointresserad av filmen och tittade på klockan.",
       "Jag är ointresserad av att köpa något just nu."
+    ]
+  },
+  {
+    "a": "invandring",
+    "b": "utvandring",
+    "descriptionA": "Invandring är det att människor flyttar till ett land för att bosätta sig där.",
+    "examplesA": [
+      "Boken handlar om invandring till Sverige under olika tidsperioder.",
+      "Kommunen planerade fler språkkurser efter flera år med ökad invandring."
+    ],
+    "descriptionB": "Utvandring är det att människor flyttar från ett land för att bosätta sig i ett annat.",
+    "examplesB": [
+      "Museet har en utställning om utvandringen från Sverige till Amerika.",
+      "Byn blev mindre efter flera år av utvandring."
+    ]
+  },
+  {
+    "a": "invärtes",
+    "b": "utvärtes",
+    "descriptionA": "Invärtes betyder inne i kroppen eller avsett att användas inne i kroppen.",
+    "examplesA": [
+      "På förpackningen stod att medlet var avsett för invärtes bruk.",
+      "Rapporten beskrev vilka organ som hade undersökts invärtes."
+    ],
+    "descriptionB": "Utvärtes betyder på kroppens utsida eller avsett att användas på hud eller andra yttre delar.",
+    "examplesB": [
+      "Krämen var märkt för utvärtes bruk.",
+      "Såret tvättades utvärtes innan bandaget sattes på."
+    ]
+  },
+  {
+    "a": "inåt",
+    "b": "utåt",
+    "descriptionA": "Inåt anger en riktning mot insidan eller mitten av något.",
+    "examplesA": [
+      "Dörren öppnas inåt mot hallen.",
+      "Vik papperskanterna inåt mot mitten."
+    ],
+    "descriptionB": "Utåt anger en riktning mot utsidan eller bort från mitten.",
+    "examplesB": [
+      "Fönstret öppnas utåt mot trädgården.",
+      "Vrid fötterna lite utåt så att du står stadigt."
+    ]
+  },
+  {
+    "a": "irrationell",
+    "b": "rationell",
+    "descriptionA": "Irrationell beskriver här något som inte grundas på förnuft eller en rimlig bedömning. Inom matematik används ordet också om tal som inte kan skrivas som en kvot av två heltal.",
+    "examplesA": [
+      "Hans irrationella beslut att kasta bort kartan gjorde resan svårare.",
+      "Rädslan kändes irrationell eftersom hon visste att situationen var trygg."
+    ],
+    "descriptionB": "Rationell beskriver här något som grundas på förnuft och genomtänkta skäl. Inom matematik är ett rationellt tal en kvot av två heltal med nämnaren skild från noll.",
+    "examplesB": [
+      "Vi försökte fatta ett rationellt beslut genom att jämföra kostnaderna.",
+      "Hon gav en rationell förklaring till varför vi borde vänta."
     ]
   },
   {
@@ -729,6 +2437,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "ja",
+    "b": "nej",
+    "descriptionA": "Ja är ett svar som bekräftar en fråga eller visar att man går med på något.",
+    "examplesA": [
+      "Hon svarade ja när vi frågade om hon ville följa med.",
+      "Alla sa ja till förslaget om en gemensam utflykt."
+    ],
+    "descriptionB": "Nej är ett svar som avvisar en fråga, ett påstående eller ett förslag.",
+    "examplesB": [
+      "Jag sa nej till mer kaffe eftersom jag redan hade druckit två koppar.",
+      "På frågan om butiken var öppen fick vi svaret nej."
+    ]
+  },
+  {
     "a": "jaka",
     "b": "negera",
     "descriptionA": "Jaka betyder att svara ja eller uttrycka att man håller med. När det handlar om ett påstående uttrycker den som jakar att påståendet stämmer.",
@@ -740,6 +2462,20 @@ export const wordPairContent = [
     "examplesB": [
       "Om du negerar ”Bussen har kommit” får du ”Bussen har inte kommit”.",
       "I logikövningen negerade vi ”Minst ett fönster är öppet” och fick ”Inget fönster är öppet”."
+    ]
+  },
+  {
+    "a": "jakande",
+    "b": "nekande",
+    "descriptionA": "Jakande beskriver ett svar eller uttryck som bekräftar något eller betyder ja.",
+    "examplesA": [
+      "Hon svarade jakande när vi frågade om tiden passade.",
+      "Vi fick ett jakande besked och kunde boka resan."
+    ],
+    "descriptionB": "Nekande beskriver ett svar eller uttryck som avvisar något eller betyder nej.",
+    "examplesB": [
+      "Han skakade nekande på huvudet när mer kaffe erbjöds.",
+      "Svaret på frågan om vi fick låna lokalen blev nekande."
     ]
   },
   {
@@ -757,6 +2493,34 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "kalluft",
+    "b": "varmluft",
+    "descriptionA": "Kalluft är luft med låg temperatur, särskilt jämfört med luften omkring den.",
+    "examplesA": [
+      "Kalluft drog in genom den trasiga fönsterlisten.",
+      "Fläkten kunde blåsa kalluft under varma dagar."
+    ],
+    "descriptionB": "Varmluft är luft med hög temperatur, särskilt jämfört med luften omkring den.",
+    "examplesB": [
+      "Varmluft strömmade ut ur ugnen när luckan öppnades.",
+      "Torkskåpet använde varmluft för att torka kläderna."
+    ]
+  },
+  {
+    "a": "konkav",
+    "b": "konvex",
+    "descriptionA": "Konkav beskriver här en yta som buktar inåt, som insidan av en skål.",
+    "examplesA": [
+      "Skålens konkava insida samlade upp vattnet.",
+      "Spegeln var konkav och böjde sig inåt i mitten."
+    ],
+    "descriptionB": "Konvex beskriver här en yta som buktar utåt, som utsidan av en boll.",
+    "examplesB": [
+      "Den konvexa spegeln vid utfarten gav en bredare bild av vägen.",
+      "Glasets yta var konvex och höjde sig i mitten."
+    ]
+  },
+  {
     "a": "konsekvent",
     "b": "inkonsekvent",
     "descriptionA": "Konsekvent beskriver någon som följer samma princip eller något som görs på ett enhetligt sätt.",
@@ -771,6 +2535,174 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "konstgjord",
+    "b": "naturlig",
+    "descriptionA": "Konstgjord beskriver något som människor har framställt för att efterlikna eller ersätta något som finns i naturen.",
+    "examplesA": [
+      "Den konstgjorda blomman behövde aldrig vattnas.",
+      "Skridskobanan hade konstgjord is även under milda dagar."
+    ],
+    "descriptionB": "Naturlig beskriver här något som finns eller har uppstått i naturen utan att människor har tillverkat det.",
+    "examplesB": [
+      "Vi badade i en naturlig sjö mellan bergen.",
+      "Grottan hade bildats på naturlig väg av vatten som löst upp berget."
+    ]
+  },
+  {
+    "a": "konsumtion",
+    "b": "produktion",
+    "descriptionA": "Konsumtion är användning av varor och tjänster för att tillgodose behov eller önskemål.",
+    "examplesA": [
+      "Hushållets konsumtion av el minskade när lamporna byttes.",
+      "Vi diskuterade hur vår konsumtion av kläder påverkar mängden avfall."
+    ],
+    "descriptionB": "Produktion är framställning av varor eller tjänster.",
+    "examplesB": [
+      "Fabriken ökade sin produktion av cyklar inför våren.",
+      "Bageriets produktion börjar tidigt varje morgon."
+    ]
+  },
+  {
+    "a": "kort",
+    "b": "lång",
+    "descriptionA": "Kort beskriver något som har liten längd eller varar en liten tid.",
+    "examplesA": [
+      "Vi tog en kort promenad runt huset.",
+      "Han klippte av en kort bit snöre."
+    ],
+    "descriptionB": "Lång beskriver något som har stor längd eller varar en stor del av tiden.",
+    "examplesB": [
+      "En lång bro leder över viken.",
+      "Efter en lång väntan kom äntligen bussen."
+    ]
+  },
+  {
+    "a": "kortfristig",
+    "b": "långfristig",
+    "descriptionA": "Kortfristig beskriver något som gäller under kort tid eller ska betalas tillbaka inom en nära framtid. I redovisning avses vanligen högst ett år.",
+    "examplesA": [
+      "Företaget tog ett kortfristigt lån som skulle betalas tillbaka efter tre månader.",
+      "Den kortfristiga skulden skulle regleras före årsskiftet."
+    ],
+    "descriptionB": "Långfristig beskriver något som gäller över lång tid eller ska betalas tillbaka långt fram i tiden. I redovisning avses vanligen mer än ett år.",
+    "examplesB": [
+      "Ett långfristigt lån gjorde det möjligt att betala av investeringen under flera år.",
+      "Bolaget planerade hur den långfristiga skulden skulle minska över tid."
+    ]
+  },
+  {
+    "a": "kortlivad",
+    "b": "långlivad",
+    "descriptionA": "Kortlivad beskriver något som bara lever, består eller har verkan under en kort tid.",
+    "examplesA": [
+      "Den kortlivade blomman slog ut på morgonen och vissnade före kvällen.",
+      "Glädjen blev kortlivad när vi upptäckte att biljetterna var slutsålda."
+    ],
+    "descriptionB": "Långlivad beskriver något som lever eller består under lång tid.",
+    "examplesB": [
+      "Eken är ett långlivat träd som kan stå kvar i flera hundra år.",
+      "Ryktet blev långlivat trots att det hade dementerats."
+    ]
+  },
+  {
+    "a": "kortsiktig",
+    "b": "långsiktig",
+    "descriptionA": "Kortsiktig beskriver ett beslut eller ett tänkande som främst gäller den nära framtiden.",
+    "examplesA": [
+      "Vi behövde en kortsiktig lösning medan taket lagades.",
+      "Beslutet gav en kortsiktig vinst men skapade problem året därpå."
+    ],
+    "descriptionB": "Långsiktig beskriver ett beslut eller ett tänkande som tar hänsyn till en längre tid framöver.",
+    "examplesB": [
+      "Kommunen gjorde en långsiktig plan för vattenförsörjningen.",
+      "Hon hade ett långsiktigt mål att lära sig spela piano."
+    ]
+  },
+  {
+    "a": "kortvarig",
+    "b": "långvarig",
+    "descriptionA": "Kortvarig beskriver något som pågår under en förhållandevis kort tid.",
+    "examplesA": [
+      "Regnskuren blev kortvarig och snart kom solen fram.",
+      "Strömavbrottet var kortvarigt och lamporna tändes igen efter en minut."
+    ],
+    "descriptionB": "Långvarig beskriver något som pågår under en förhållandevis lång tid.",
+    "examplesB": [
+      "Den långvariga torkan gjorde jorden hård.",
+      "Renoveringen blev långvarig när nya skador upptäcktes."
+    ]
+  },
+  {
+    "a": "krokig",
+    "b": "rak",
+    "descriptionA": "Krokig beskriver något som böjer sig eller ändrar riktning på flera ställen.",
+    "examplesA": [
+      "Den krokiga stigen följde bäckens svängar.",
+      "Vi sorterade bort den krokiga spiken."
+    ],
+    "descriptionB": "Rak beskriver något som inte böjer sig eller svänger i det avseende som avses.",
+    "examplesB": [
+      "Dra en rak linje med linjalen.",
+      "Vägen var rak hela vägen fram till byn."
+    ]
+  },
+  {
+    "a": "krympning",
+    "b": "svällning",
+    "descriptionA": "Krympning är en förändring där något blir mindre, till exempel när ett material torkar eller värms.",
+    "examplesA": [
+      "Tröjans krympning gjorde att ärmarna blev för korta.",
+      "Vi tog hänsyn till träets krympning när det skulle torka."
+    ],
+    "descriptionB": "Svällning är en förändring där något blir större eller tar mer plats, ofta genom att ta upp vätska.",
+    "examplesB": [
+      "Träets svällning gjorde dörren svår att öppna efter den fuktiga veckan.",
+      "Vi mätte svampens svällning efter att den legat i vatten."
+    ]
+  },
+  {
+    "a": "kryptering",
+    "b": "avkryptering",
+    "descriptionA": "Kryptering är en omvandling av information till en form som kräver rätt nyckel för att kunna läsas.",
+    "examplesA": [
+      "Kryptering skyddar meddelandet när det skickas över nätet.",
+      "Utan nyckeln kunde vi inte läsa filen efter krypteringen."
+    ],
+    "descriptionB": "Avkryptering är en omvandling av krypterad information tillbaka till läsbar form med hjälp av rätt nyckel.",
+    "examplesB": [
+      "Efter avkrypteringen kunde mottagaren läsa brevet.",
+      "Avkrypteringen misslyckades eftersom vi använde fel nyckel."
+    ]
+  },
+  {
+    "a": "kvinnlig",
+    "b": "manlig",
+    "descriptionA": "Kvinnlig beskriver här något som gäller eller hör till en kvinna eller kvinnor.",
+    "examplesA": [
+      "Hon blev företagets första kvinnliga chef.",
+      "Filmen följde tre kvinnliga forskare under en expedition."
+    ],
+    "descriptionB": "Manlig beskriver här något som gäller eller hör till en man eller män.",
+    "examplesB": [
+      "Vi intervjuade både en kvinnlig och en manlig lärare.",
+      "Laget fick en ny manlig tränare inför säsongen."
+    ]
+  },
+  {
+    "a": "köldvåg",
+    "b": "värmebölja",
+    "descriptionA": "En köldvåg är en period då det är ovanligt kallt för platsen och årstiden.",
+    "examplesA": [
+      "En köldvåg gjorde att sjön frös tidigare än vanligt.",
+      "Under köldvågen behövde vi elda oftare i kaminen."
+    ],
+    "descriptionB": "En värmebölja är en sammanhängande period då det är ovanligt varmt för platsen och årstiden.",
+    "examplesB": [
+      "Under värmeböljan höll vi fönstren täckta mitt på dagen.",
+      "Värmeböljan gjorde att många sökte sig till badplatsen."
+    ]
+  },
+  {
     "a": "köpa",
     "b": "sälja",
     "descriptionA": "Att köpa är att få en vara eller tjänst genom att betala för den.",
@@ -782,6 +2714,20 @@ export const wordPairContent = [
     "examplesB": [
       "Vi säljer vår gamla soffa eftersom den tar för mycket plats.",
       "Bageriet säljer färska bullar varje morgon."
+    ]
+  },
+  {
+    "a": "köpare",
+    "b": "säljare",
+    "descriptionA": "En köpare är en person eller verksamhet som betalar för att få en vara, tjänst eller egendom.",
+    "examplesA": [
+      "Köparen provkörde bilen innan avtalet skrevs.",
+      "Vi söker en köpare till vårt gamla piano."
+    ],
+    "descriptionB": "En säljare är en person eller verksamhet som erbjuder något mot betalning.",
+    "examplesB": [
+      "Säljaren visade hur kameran fungerade.",
+      "Både säljaren och köparen skrev under avtalet."
     ]
   },
   {
@@ -810,6 +2756,76 @@ export const wordPairContent = [
     "examplesB": [
       "Dumpningen av avfall var olaglig.",
       "Polisen undersökte den olagliga handeln med stulna cyklar."
+    ]
+  },
+  {
+    "a": "lastning",
+    "b": "lossning",
+    "descriptionA": "Lastning är det att lägga eller föra gods på ett fordon eller annat transportmedel.",
+    "examplesA": [
+      "Lastningen av flyttbilen började tidigt på morgonen.",
+      "Under lastningen kontrollerade vi att lådorna stod stadigt."
+    ],
+    "descriptionB": "Lossning är det att ta av gods från ett fordon eller annat transportmedel.",
+    "examplesB": [
+      "Lossningen gick snabbt när alla hjälptes åt att bära.",
+      "Lastbilen ställdes vid lagrets port för lossning."
+    ]
+  },
+  {
+    "a": "liggande",
+    "b": "stående",
+    "descriptionA": "Liggande beskriver här en placering där något vilar längs sin längsta sida eller en kropp vilar horisontellt.",
+    "examplesA": [
+      "Vi tog ett liggande foto för att få med hela landskapet.",
+      "Han blev kvar liggande på soffan medan de andra dukade."
+    ],
+    "descriptionB": "Stående beskriver här en upprätt placering eller en kropp som vilar på fötterna.",
+    "examplesB": [
+      "Hon ville ha ett stående porträtt som passade den smala ramen.",
+      "Vi fick resa stående eftersom alla sittplatser var upptagna."
+    ]
+  },
+  {
+    "a": "lik",
+    "b": "olik",
+    "descriptionA": "Lik beskriver något som har samma eller liknande egenskaper som något annat.",
+    "examplesA": [
+      "Den nya stolen är lik den vi redan har.",
+      "Hon är lik sin far både till utseendet och rösten."
+    ],
+    "descriptionB": "Olik beskriver något som skiljer sig från något annat.",
+    "examplesB": [
+      "Den nya kartan är olik den gamla eftersom vägarna har ändrats.",
+      "De två bröderna är mycket olika till sättet."
+    ]
+  },
+  {
+    "a": "lika",
+    "b": "olika",
+    "descriptionA": "Lika betyder här att flera saker har samma egenskaper, värde eller utseende i ett visst avseende.",
+    "examplesA": [
+      "Bitarna måste vara lika stora för att räcka rättvist till alla.",
+      "De två nycklarna såg lika ut men passade olika lås."
+    ],
+    "descriptionB": "Olika betyder att flera saker skiljer sig åt eller är skilda från varandra.",
+    "examplesB": [
+      "Vi hade olika åsikter om vilken väg vi skulle ta.",
+      "Barnen valde tre olika färger till skylten."
+    ]
+  },
+  {
+    "a": "likformig",
+    "b": "olikformig",
+    "descriptionA": "Likformig beskriver här något som följer samma form eller mönster. I geometri har likformiga figurer samma form men kan vara olika stora.",
+    "examplesA": [
+      "De två trianglarna var likformiga trots att den ena var större.",
+      "Tapeten hade ett likformigt mönster över hela väggen."
+    ],
+    "descriptionB": "Olikformig beskriver här något som varierar i form eller saknar ett enhetligt mönster.",
+    "examplesB": [
+      "De handgjorda skålarna blev olikformiga och hade olika breda kanter.",
+      "De olikformiga stenarna passade inte i det jämna mönstret."
     ]
   },
   {
@@ -869,6 +2885,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "längsgående",
+    "b": "tvärgående",
+    "descriptionA": "Längsgående beskriver något som följer längdriktningen hos ett föremål eller område.",
+    "examplesA": [
+      "Bordsskivan hade en längsgående spricka.",
+      "Vi sydde en längsgående söm från plaggets överkant till nederkanten."
+    ],
+    "descriptionB": "Tvärgående beskriver något som går tvärs över längdriktningen hos ett föremål eller område.",
+    "examplesB": [
+      "En tvärgående balk höll ihop de två sidoväggarna.",
+      "Vägen fick tvärgående sprickor efter tjälen."
+    ]
+  },
+  {
     "a": "lätt",
     "b": "svår",
     "descriptionA": "Lätt betyder här att något går att förstå eller göra utan stor ansträngning.",
@@ -894,6 +2924,48 @@ export const wordPairContent = [
     "examplesB": [
       "Hon berättade sanningen om den trasiga vasen.",
       "Vi ville få veta sanningen innan vi drog några slutsatser."
+    ]
+  },
+  {
+    "a": "majoritet",
+    "b": "minoritet",
+    "descriptionA": "En majoritet är mer än hälften av en grupp eller av de röster som räknas.",
+    "examplesA": [
+      "En majoritet av deltagarna ville träffas på lördagen.",
+      "Förslaget fick majoritet när sju av tio röstade ja."
+    ],
+    "descriptionB": "En minoritet är en mindre del av en grupp, färre än hälften i den jämförelse som görs.",
+    "examplesB": [
+      "Bara en minoritet av besökarna hade kommit med bil.",
+      "De som ville skjuta upp mötet var i minoritet."
+    ]
+  },
+  {
+    "a": "makroskopisk",
+    "b": "mikroskopisk",
+    "descriptionA": "Makroskopisk beskriver något som kan ses med blotta ögat utan mikroskop.",
+    "examplesA": [
+      "Svampen undersöktes först på makroskopisk nivå genom att hatten och foten studerades.",
+      "Den makroskopiska sprickan gick att se direkt på stenens yta."
+    ],
+    "descriptionB": "Mikroskopisk beskriver något som är så litet att det behöver förstoras för att kunna studeras tydligt.",
+    "examplesB": [
+      "Forskaren upptäckte mikroskopiska sprickor i materialet.",
+      "De mikroskopiska organismerna blev synliga när vi tittade genom mikroskopet."
+    ]
+  },
+  {
+    "a": "medlut",
+    "b": "motlut",
+    "descriptionA": "Medlut är en lutning som går nedåt i den riktning man rör sig.",
+    "examplesA": [
+      "Cyklisten rullade utan att trampa i medlutet.",
+      "Den sista kilometern gick i medlut mot stranden."
+    ],
+    "descriptionB": "Motlut är en lutning som går uppåt i den riktning man rör sig.",
+    "examplesB": [
+      "Vi fick leda cyklarna i det branta motlutet.",
+      "Efter bron började ett långt motlut."
     ]
   },
   {
@@ -925,6 +2997,34 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "minskning",
+    "b": "ökning",
+    "descriptionA": "Minskning är en förändring där en mängd, ett antal eller en omfattning blir mindre.",
+    "examplesA": [
+      "Skolan märkte en minskning av matsvinnet.",
+      "En minskning av trafiken gjorde gatan lugnare."
+    ],
+    "descriptionB": "Ökning är en förändring där en mängd, ett antal eller en omfattning blir större.",
+    "examplesB": [
+      "Museet fick en tydlig ökning av antalet besökare.",
+      "En ökning av kostnaderna gjorde att vi fick ändra budgeten."
+    ]
+  },
+  {
+    "a": "misstro",
+    "b": "tilltro",
+    "descriptionA": "Misstro är en känsla av att någon eller något inte går att lita på.",
+    "examplesA": [
+      "De motsägelsefulla beskeden väckte misstro hos personalen.",
+      "Hon mötte löftet med misstro eftersom det hade brutits tidigare."
+    ],
+    "descriptionB": "Tilltro är förtroende för att någon eller något har förmåga att lyckas eller går att lita på.",
+    "examplesB": [
+      "Tränaren visade tilltro till lagets förmåga.",
+      "Jag har stor tilltro till att du klarar uppgiften."
+    ]
+  },
+  {
     "a": "modern",
     "b": "omodern",
     "descriptionA": "Modern beskriver något som hör till nutiden eller följer dagens teknik, stil eller sätt att tänka.",
@@ -953,6 +3053,34 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "molnfri",
+    "b": "molnig",
+    "descriptionA": "Molnfri beskriver en himmel där inga moln syns.",
+    "examplesA": [
+      "Kvällen var molnfri och vi såg många stjärnor.",
+      "Vi vaknade till en molnfri himmel efter nattens regn."
+    ],
+    "descriptionB": "Molnig beskriver en himmel som helt eller delvis är täckt av moln.",
+    "examplesB": [
+      "Det var molnigt men uppehåll hela eftermiddagen.",
+      "Den molniga himlen skymde solen under promenaden."
+    ]
+  },
+  {
+    "a": "monogam",
+    "b": "polygam",
+    "descriptionA": "Monogam beskriver någon som har en partner åt gången. Om djur kan ordet beskriva ett parförhållande under en viss period eller längre tid.",
+    "examplesA": [
+      "De hade valt att leva i en monogam relation.",
+      "Texten beskrev fågelarten som monogam eftersom paren höll ihop under häckningen."
+    ],
+    "descriptionB": "Polygam beskriver någon som har flera partner samtidigt. Ordet kan också avse ett äktenskap med flera makar eller ett parningssystem hos djur.",
+    "examplesB": [
+      "I berättelsen levde familjen i ett polygamt äktenskap.",
+      "Forskarna beskrev arten som polygam eftersom en hane parade sig med flera honor."
+    ]
+  },
+  {
     "a": "moralisk",
     "b": "omoralisk",
     "descriptionA": "Moralisk beskriver här en handling som bedöms som rätt utifrån uppfattningar om gott och ont.",
@@ -964,6 +3092,20 @@ export const wordPairContent = [
     "examplesB": [
       "Han ansåg att det var omoraliskt att utnyttja människors rädsla för att tjäna pengar.",
       "I berättelsen avslöjas en omoralisk affär där kunderna medvetet luras."
+    ]
+  },
+  {
+    "a": "mottagare",
+    "b": "sändare",
+    "descriptionA": "En mottagare är en person eller apparat som tar emot något, till exempel ett brev eller en signal.",
+    "examplesA": [
+      "Skriv mottagarens adress tydligt på kuvertet.",
+      "Radions mottagare fångade upp signalen från stationen."
+    ],
+    "descriptionB": "En sändare är en person eller apparat som skickar något vidare, till exempel ett meddelande eller en signal.",
+    "examplesB": [
+      "Sändaren måste ange vem meddelandet kommer från.",
+      "En liten sändare i mikrofonen skickade ljudet till högtalaren."
     ]
   },
   {
@@ -1009,6 +3151,118 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "nadir",
+    "b": "zenit",
+    "descriptionA": "Nadir är inom astronomi punkten rakt under en observatör, i motsatt riktning mot punkten rakt ovanför.",
+    "examplesA": [
+      "I figuren markerades nadir under observatörens fötter.",
+      "Läraren drog en tänkt linje genom jorden mot nadir."
+    ],
+    "descriptionB": "Zenit är inom astronomi punkten på himlen rakt ovanför en observatör.",
+    "examplesB": [
+      "Hon pekade mot zenit, rakt över sitt huvud.",
+      "På stjärnkartan markerade vi zenit för den plats där vi stod."
+    ]
+  },
+  {
+    "a": "nedanstående",
+    "b": "ovanstående",
+    "descriptionA": "Nedanstående hänvisar till något som står längre ner i en text.",
+    "examplesA": [
+      "Besvara nedanstående frågor innan du lämnar in blanketten.",
+      "I nedanstående tabell visas resultaten för varje lag."
+    ],
+    "descriptionB": "Ovanstående hänvisar till något som står tidigare eller längre upp i en text.",
+    "examplesB": [
+      "Ovanstående exempel visar hur uppgiften ska lösas.",
+      "Kontrollera de ovanstående uppgifterna innan du skriver under."
+    ]
+  },
+  {
+    "a": "nederlag",
+    "b": "seger",
+    "descriptionA": "Ett nederlag är en förlust i en tävling, strid eller annan kraftmätning.",
+    "examplesA": [
+      "Laget åkte hem efter ett tungt nederlag i finalen.",
+      "Omröstningen blev ett nederlag för dem som ville stänga biblioteket."
+    ],
+    "descriptionB": "En seger är en vinst i en tävling, strid eller annan kraftmätning.",
+    "examplesB": [
+      "Publiken firade lagets första seger för säsongen.",
+      "Beslutet att bevara parken blev en seger för föreningen."
+    ]
+  },
+  {
+    "a": "nedtill",
+    "b": "upptill",
+    "descriptionA": "Nedtill betyder på den nedre delen av något.",
+    "examplesA": [
+      "Gardinen hade en blå kant nedtill.",
+      "Skriv ditt namn nedtill på sidan."
+    ],
+    "descriptionB": "Upptill betyder på den övre delen av något.",
+    "examplesB": [
+      "Bilden hade en spricka upptill.",
+      "Tröjan var randig upptill och enfärgad längst ner."
+    ]
+  },
+  {
+    "a": "nedtrappning",
+    "b": "upptrappning",
+    "descriptionA": "Nedtrappning är en stegvis minskning av något, till exempel en verksamhet eller en konflikt.",
+    "examplesA": [
+      "Företaget planerade en nedtrappning av arbetet inför stängningen.",
+      "Samtalen ledde till en nedtrappning av konflikten."
+    ],
+    "descriptionB": "Upptrappning är en stegvis ökning av något, till exempel en verksamhet eller en konflikt.",
+    "examplesB": [
+      "En upptrappning av produktionen krävde fler anställda.",
+      "De nya hoten innebar en upptrappning av konflikten."
+    ]
+  },
+  {
+    "a": "nedåt",
+    "b": "uppåt",
+    "descriptionA": "Nedåt anger en riktning mot en lägre plats eller nivå.",
+    "examplesA": [
+      "Stigen fortsatte nedåt mot stranden.",
+      "Pilen på skylten pekade nedåt mot källaren."
+    ],
+    "descriptionB": "Uppåt anger en riktning mot en högre plats eller nivå.",
+    "examplesB": [
+      "Vi tittade uppåt och såg fåglarna över taket.",
+      "Vägen gick brant uppåt mot utsiktsplatsen."
+    ]
+  },
+  {
+    "a": "nerför",
+    "b": "uppför",
+    "descriptionA": "Nerför anger rörelse längs en yta eller sträcka från ett högre till ett lägre läge.",
+    "examplesA": [
+      "Bollen rullade nerför backen.",
+      "Vi gick försiktigt nerför den branta trappan."
+    ],
+    "descriptionB": "Uppför anger rörelse längs en yta eller sträcka från ett lägre till ett högre läge.",
+    "examplesB": [
+      "Han ledde cykeln uppför backen.",
+      "Barnen sprang uppför trappan till biblioteket."
+    ]
+  },
+  {
+    "a": "norr",
+    "b": "söder",
+    "descriptionA": "Norr är ett väderstreck som ligger åt det håll jordens nordpol finns.",
+    "examplesA": [
+      "Umeå ligger norr om Stockholm.",
+      "Vi körde norr längs kusten."
+    ],
+    "descriptionB": "Söder är ett väderstreck som ligger åt det håll jordens sydpol finns.",
+    "examplesB": [
+      "Malmö ligger söder om Göteborg.",
+      "Fåglarna flög söderut när hösten kom."
+    ]
+  },
+  {
     "a": "nära",
     "b": "långt",
     "descriptionA": "Nära betyder här på kort avstånd från en plats eller person.",
@@ -1051,6 +3305,48 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "obligatorisk",
+    "b": "valfri",
+    "descriptionA": "Obligatorisk beskriver något som man måste göra eller delta i enligt de regler som gäller.",
+    "examplesA": [
+      "Säkerhetsgenomgången är obligatorisk för alla deltagare.",
+      "Kursen innehåller tre obligatoriska uppgifter."
+    ],
+    "descriptionB": "Valfri beskriver något som man får välja att göra eller avstå från.",
+    "examplesB": [
+      "Utflykten är valfri och du får gärna stanna kvar på skolan.",
+      "Du kan lägga till en valfri bild på kortet."
+    ]
+  },
+  {
+    "a": "offentligägd",
+    "b": "privatägd",
+    "descriptionA": "Offentligägd beskriver något som ägs av staten, en kommun eller en annan del av den offentliga sektorn.",
+    "examplesA": [
+      "Den offentligägda lokalen användes för kommunens möten.",
+      "Bolaget var offentligägt och hade kommunen som ägare."
+    ],
+    "descriptionB": "Privatägd beskriver något som ägs av enskilda personer, företag eller andra privata ägare.",
+    "examplesB": [
+      "Den privatägda stugan hyrdes ut på sommaren.",
+      "Butiken var privatägd och drevs av två syskon."
+    ]
+  },
+  {
+    "a": "ofta",
+    "b": "sällan",
+    "descriptionA": "Ofta betyder att något händer många gånger eller med korta mellanrum.",
+    "examplesA": [
+      "Vi träffas ofta på biblioteket efter skolan.",
+      "Hon bakar ofta bröd på helgerna."
+    ],
+    "descriptionB": "Sällan betyder att något händer få gånger eller med långa mellanrum.",
+    "examplesB": [
+      "Jag åker sällan taxi eftersom jag brukar cykla.",
+      "Vi ses så sällan att vi alltid har mycket att berätta."
+    ]
+  },
+  {
     "a": "ofullständig",
     "b": "fullständig",
     "descriptionA": "Ofullständig beskriver något som saknar delar som behövs för att det ska vara helt.",
@@ -1065,6 +3361,48 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "optimism",
+    "b": "pessimism",
+    "descriptionA": "Optimism är en inställning där man hoppas på goda resultat och gärna ser möjligheter.",
+    "examplesA": [
+      "Den lyckade starten gav gruppen ny optimism.",
+      "Hon såg med optimism på arbetet som väntade."
+    ],
+    "descriptionB": "Pessimism är en inställning där man väntar sig svårigheter eller dåliga resultat.",
+    "examplesB": [
+      "Efter flera bakslag spred sig pessimism i laget.",
+      "Hans pessimism gjorde att han tvivlade på planen redan från början."
+    ]
+  },
+  {
+    "a": "optimist",
+    "b": "pessimist",
+    "descriptionA": "En optimist är en person som gärna ser möjligheter och hoppas på ett gott resultat.",
+    "examplesA": [
+      "Som optimist trodde hon att regnet skulle sluta före matchen.",
+      "Han var gruppens optimist och såg en lösning på varje problem."
+    ],
+    "descriptionB": "En pessimist är en person som ofta väntar sig problem eller ett dåligt resultat.",
+    "examplesB": [
+      "Pessimisten i laget trodde att allt skulle gå fel.",
+      "Han kallade sig pessimist och tog alltid med en reservplan."
+    ]
+  },
+  {
+    "a": "optimistisk",
+    "b": "pessimistisk",
+    "descriptionA": "Optimistisk beskriver någon som tror på ett gott resultat eller en bedömning som betonar möjligheter.",
+    "examplesA": [
+      "Hon var optimistisk inför provet efter flera veckors övning.",
+      "Den optimistiska planen räknade med att allt material skulle komma i tid."
+    ],
+    "descriptionB": "Pessimistisk beskriver någon som väntar sig problem eller en bedömning som betonar risken för ett dåligt resultat.",
+    "examplesB": [
+      "Han var pessimistisk om lagets chanser att vinna.",
+      "Den pessimistiska prognosen gjorde att vi tog med extra mat."
+    ]
+  },
+  {
     "a": "opålitlig",
     "b": "pålitlig",
     "descriptionA": "Opålitlig beskriver någon eller något som man inte kan lita på.",
@@ -1076,6 +3414,20 @@ export const wordPairContent = [
     "examplesB": [
       "Hon är pålitlig och kommer när hon har lovat.",
       "Vi behöver en pålitlig termometer för att följa temperaturen."
+    ]
+  },
+  {
+    "a": "ordfattig",
+    "b": "ordrik",
+    "descriptionA": "Ordfattig beskriver någon som uttrycker sig med få ord eller en text som innehåller få ord.",
+    "examplesA": [
+      "Han blev ordfattig av förvåning och fick bara fram ett tack.",
+      "Det ordfattiga svaret gav oss nästan ingen information."
+    ],
+    "descriptionB": "Ordrik beskriver någon som använder många ord eller en text med många formuleringar.",
+    "examplesB": [
+      "Hon gav en ordrik beskrivning av sin resa.",
+      "Den ordrika inledningen kortades så att huvudfrågan blev tydligare."
     ]
   },
   {
@@ -1121,6 +3473,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "osjälvständighet",
+    "b": "självständighet",
+    "descriptionA": "Osjälvständighet är det att vara beroende av andras beslut, stöd eller vägledning i stället för att kunna handla på egen hand.",
+    "examplesA": [
+      "Hans osjälvständighet märktes när han bad om godkännande för varje litet beslut.",
+      "Organisationens osjälvständighet gjorde att huvudkontoret styrde allt arbete."
+    ],
+    "descriptionB": "Självständighet är förmåga eller möjlighet att fatta egna beslut och handla utan att vara beroende av andras styrning.",
+    "examplesB": [
+      "Uppgiften gav eleverna större självständighet i planeringen.",
+      "Hon uppskattade den självständighet som det nya arbetet gav."
+    ]
+  },
+  {
     "a": "oskyldig",
     "b": "skyldig",
     "descriptionA": "Oskyldig beskriver här någon som inte har begått den handling som personen anklagas för.",
@@ -1132,6 +3498,20 @@ export const wordPairContent = [
     "examplesB": [
       "Hon erkände att hon var skyldig till att ha förstört fönstret.",
       "Den som är skyldig till skadan får hjälpa till att laga den."
+    ]
+  },
+  {
+    "a": "ost",
+    "b": "väst",
+    "descriptionA": "Ost betyder här väderstrecket öster. Det är ungefär den riktning där solen går upp.",
+    "examplesA": [
+      "Vinden kom från ost och blåste in över stranden.",
+      "På kartan låg hamnen rakt i ost från byn."
+    ],
+    "descriptionB": "Väst är väderstrecket väster, ungefär den riktning där solen går ner.",
+    "examplesB": [
+      "Vi seglade mot väst längs kusten.",
+      "Skogen låg i väst och skuggade gården på kvällen."
     ]
   },
   {
@@ -1205,6 +3585,34 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "oöversiktlig",
+    "b": "översiktlig",
+    "descriptionA": "Oöversiktlig beskriver något som är svårt att få överblick över, till exempel genom en rörig uppställning.",
+    "examplesA": [
+      "Listan var oöversiktlig och saknade tydliga rubriker.",
+      "Den oöversiktliga kartan gjorde det svårt att hitta rätt stig."
+    ],
+    "descriptionB": "Översiktlig beskriver något som ger en lättfattlig bild av de viktigaste delarna utan alla detaljer.",
+    "examplesB": [
+      "Vi fick en översiktlig karta över området.",
+      "Hon gav en översiktlig genomgång av projektets olika delar."
+    ]
+  },
+  {
+    "a": "permanent",
+    "b": "temporär",
+    "descriptionA": "Permanent beskriver något som är tänkt att bestå och inte bara gälla under en begränsad tid.",
+    "examplesA": [
+      "Efter försöksperioden fick hållplatsen en permanent plats vid torget.",
+      "Vi sökte en permanent lösning på läckan."
+    ],
+    "descriptionB": "Temporär beskriver något som bara gäller eller behövs under en begränsad tid.",
+    "examplesB": [
+      "En temporär bro lades över ån medan den gamla reparerades.",
+      "Vi flyttade till ett temporärt kontor under renoveringen."
+    ]
+  },
+  {
     "a": "pigg",
     "b": "trött",
     "descriptionA": "Den som är pigg känner sig vaken och har energi att göra saker.",
@@ -1216,6 +3624,48 @@ export const wordPairContent = [
     "examplesB": [
       "Jag var trött efter den långa vandringen.",
       "Det trötta barnet somnade i bilen."
+    ]
+  },
+  {
+    "a": "plural",
+    "b": "singular",
+    "descriptionA": "Plural är en grammatisk form som anger fler än en, till exempel katter i stället för katt.",
+    "examplesA": [
+      "I meningen ”Två hundar skäller” står hundar i plural.",
+      "Läraren bad oss skriva ordet bok i plural."
+    ],
+    "descriptionB": "Singular är en grammatisk form som anger en enda, till exempel katt.",
+    "examplesB": [
+      "Ordet stol står i singular i meningen ”En stol är ledig”.",
+      "Vi ändrade äpplen till singular och skrev äpple."
+    ]
+  },
+  {
+    "a": "pluralis",
+    "b": "singularis",
+    "descriptionA": "Pluralis är en annan benämning på plural, den grammatiska form som anger fler än en.",
+    "examplesA": [
+      "Ordet stolar står i pluralis.",
+      "Vi skrev flera exempel i pluralis, bland annat hundar och hus."
+    ],
+    "descriptionB": "Singularis är en annan benämning på singular, den grammatiska form som anger en enda.",
+    "examplesB": [
+      "Ordet bil står i singularis.",
+      "Uppgiften var att ändra formerna från plural till singularis."
+    ]
+  },
+  {
+    "a": "plus",
+    "b": "minus",
+    "descriptionA": "Plus är ett räknetecken som anger addition, alltså att tal eller mängder läggs ihop.",
+    "examplesA": [
+      "Tre plus två är fem.",
+      "I uttrycket sju plus ett lägger vi ett till sju."
+    ],
+    "descriptionB": "Minus är ett räknetecken som anger subtraktion, alltså att något dras bort.",
+    "examplesB": [
+      "Åtta minus tre är fem.",
+      "När vi räknar tio minus två tar vi bort två från tio."
     ]
   },
   {
@@ -1233,6 +3683,62 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "primärkälla",
+    "b": "sekundärkälla",
+    "descriptionA": "En primärkälla är ett ursprungligt material eller en direkt uppgift om det man undersöker, till exempel ett brev eller en intervju med ett vittne.",
+    "examplesA": [
+      "Dagboken var en primärkälla till hur författaren upplevde resan.",
+      "Vi intervjuade den som sett olyckan och använde intervjun som primärkälla."
+    ],
+    "descriptionB": "En sekundärkälla återger, tolkar eller sammanfattar uppgifter från andra källor.",
+    "examplesB": [
+      "Historieboken var en sekundärkälla som sammanfattade flera gamla brev.",
+      "Artikeln användes som sekundärkälla eftersom skribenten byggde på tidigare forskning."
+    ]
+  },
+  {
+    "a": "profan",
+    "b": "sakral",
+    "descriptionA": "Profan beskriver något världsligt som hör till vardagslivet och saknar religiös funktion i sammanhanget.",
+    "examplesA": [
+      "Utställningen visade profan konst med vardagliga motiv.",
+      "Den profana musiken spelades på fester utanför kyrkan."
+    ],
+    "descriptionB": "Sakral beskriver något som hör till det heliga, religionen eller gudstjänsten.",
+    "examplesB": [
+      "Kören framförde sakral musik i kyrkan.",
+      "Besökarna ombads visa respekt i den sakrala miljön."
+    ]
+  },
+  {
+    "a": "professionell",
+    "b": "oprofessionell",
+    "descriptionA": "Professionell beskriver här ett arbete eller uppträdande som håller den kvalitet och följer de krav man förväntar sig i yrket.",
+    "examplesA": [
+      "Personalen gav ett professionellt bemötande och tog klagomålet på allvar.",
+      "Hon skötte presentationen på ett professionellt sätt."
+    ],
+    "descriptionB": "Oprofessionell beskriver här ett arbete eller uppträdande som brister i den kvalitet eller hänsyn man förväntar sig i yrket.",
+    "examplesB": [
+      "Det var oprofessionellt att komma för sent utan att meddela kunden.",
+      "Vi fick ett oprofessionellt svar där våra frågor lämnades obesvarade."
+    ]
+  },
+  {
+    "a": "rekordhög",
+    "b": "rekordlåg",
+    "descriptionA": "Rekordhög beskriver en nivå som är högre än alla tidigare uppmätta eller jämförda nivåer.",
+    "examplesA": [
+      "Årets skörd blev rekordhög för gården.",
+      "Museet hade ett rekordhögt antal besökare under sommaren."
+    ],
+    "descriptionB": "Rekordlåg beskriver en nivå som är lägre än alla tidigare uppmätta eller jämförda nivåer.",
+    "examplesB": [
+      "Efter torkan var vattennivån rekordlåg.",
+      "Klubben noterade rekordlåga kostnader för el efter renoveringen."
+    ]
+  },
+  {
     "a": "ren",
     "b": "smutsig",
     "descriptionA": "Ren betyder att något är fritt från smuts eller har blivit tvättat.",
@@ -1244,6 +3750,20 @@ export const wordPairContent = [
     "examplesB": [
       "Skorna blev smutsiga på den leriga stigen.",
       "Lägg den smutsiga tröjan i tvättkorgen."
+    ]
+  },
+  {
+    "a": "reversibel",
+    "b": "irreversibel",
+    "descriptionA": "Reversibel beskriver en förändring som går att vända så att det tidigare tillståndet återställs.",
+    "examplesA": [
+      "Att frysa vatten till is är en reversibel förändring eftersom isen kan smälta igen.",
+      "Programmet gjorde en reversibel ändring som vi kunde ångra."
+    ],
+    "descriptionB": "Irreversibel beskriver en förändring som inte går att vända så att det tidigare tillståndet återställs.",
+    "examplesB": [
+      "Att bränna ett papper är en irreversibel förändring.",
+      "Den irreversibla raderingen gjorde att filen inte kunde återställas."
     ]
   },
   {
@@ -1303,6 +3823,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "samarbetsovillig",
+    "b": "samarbetsvillig",
+    "descriptionA": "Samarbetsovillig beskriver någon som inte vill hjälpa till eller arbeta tillsammans med andra.",
+    "examplesA": [
+      "Han var samarbetsovillig och vägrade dela den information gruppen behövde.",
+      "Den samarbetsovilliga deltagaren ville inte följa den gemensamma planen."
+    ],
+    "descriptionB": "Samarbetsvillig beskriver någon som gärna hjälper till och arbetar tillsammans med andra.",
+    "examplesB": [
+      "Gruppen var samarbetsvillig och fördelade uppgifterna utan bråk.",
+      "En samarbetsvillig granne hjälpte oss att ordna den gemensamma gården."
+    ]
+  },
+  {
     "a": "sams",
     "b": "osams",
     "descriptionA": "Sams betyder att personer kommer överens och har ett vänligt förhållande till varandra.",
@@ -1314,6 +3848,34 @@ export const wordPairContent = [
     "examplesB": [
       "De blev osams om vem som skulle få låna bilen.",
       "Syskonen var osams hela förmiddagen efter grälet."
+    ]
+  },
+  {
+    "a": "självisk",
+    "b": "osjälvisk",
+    "descriptionA": "Självisk beskriver någon som sätter sin egen nytta främst och tar liten hänsyn till andra.",
+    "examplesA": [
+      "Det var själviskt att ta alla bullar utan att fråga de andra.",
+      "Han märkte att hans själviska beslut hade gjort familjen besviken."
+    ],
+    "descriptionB": "Osjälvisk beskriver någon som tar hänsyn till andras behov utan att främst söka egen fördel.",
+    "examplesB": [
+      "Det var osjälviskt att ge bort sin plats till någon som behövde den mer.",
+      "Hennes osjälviska hjälp gjorde det möjligt för grannen att komma iväg."
+    ]
+  },
+  {
+    "a": "skattehöjning",
+    "b": "skattesänkning",
+    "descriptionA": "En skattehöjning är en förändring som innebär att en skatt blir högre.",
+    "examplesA": [
+      "Förslaget innehöll en skattehöjning för att finansiera fler bussavgångar.",
+      "Skattehöjningen diskuterades på kommunens möte."
+    ],
+    "descriptionB": "En skattesänkning är en förändring som innebär att en skatt blir lägre.",
+    "examplesB": [
+      "Partiet föreslog en skattesänkning för hushållen.",
+      "Efter skattesänkningen fick han lite mer kvar av lönen."
     ]
   },
   {
@@ -1342,6 +3904,34 @@ export const wordPairContent = [
     "examplesB": [
       "Hon grät när hon tog farväl av sin vän.",
       "Bebisen började gråta och ville bli upplyft."
+    ]
+  },
+  {
+    "a": "skriftlig",
+    "b": "muntlig",
+    "descriptionA": "Skriftlig beskriver något som uttrycks med skriven text.",
+    "examplesA": [
+      "Vi fick en skriftlig bekräftelse på bokningen.",
+      "Läraren bad om ett skriftligt svar på frågan."
+    ],
+    "descriptionB": "Muntlig beskriver något som uttrycks genom tal.",
+    "examplesB": [
+      "Hon gav en muntlig redovisning om sin hemstad.",
+      "Vi fick muntliga instruktioner innan övningen började."
+    ]
+  },
+  {
+    "a": "skriftspråk",
+    "b": "talspråk",
+    "descriptionA": "Skriftspråk är språk i skriven form och de uttryckssätt som brukar användas när man skriver.",
+    "examplesA": [
+      "I formellt skriftspråk skrev hon de i stället för dom.",
+      "Läraren visade hur skiljetecken hjälper läsaren i skriftspråk."
+    ],
+    "descriptionB": "Talspråk är språk i talad form och de uttryckssätt som brukar användas i samtal.",
+    "examplesB": [
+      "I vardagligt talspråk använder han ofta kortare meningar.",
+      "Intervjun behöll några drag av talspråk för att låta naturlig."
     ]
   },
   {
@@ -1443,6 +4033,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "svart",
+    "b": "vit",
+    "descriptionA": "Svart är den mörkaste färgen och en svart yta reflekterar mycket lite synligt ljus.",
+    "examplesA": [
+      "Hon skrev med en svart penna på det gula papperet.",
+      "Katten var svart med en liten fläck på tassen."
+    ],
+    "descriptionB": "Vit är en mycket ljus färg som en yta får när den reflekterar mycket av det synliga ljuset.",
+    "examplesB": [
+      "Vi målade taket vitt för att göra rummet ljusare.",
+      "Den vita snön täckte hela gården."
+    ]
+  },
+  {
     "a": "symmetrisk",
     "b": "osymmetrisk",
     "descriptionA": "Symmetrisk beskriver här en form vars delar speglar varandra på var sin sida om en linje.",
@@ -1454,6 +4058,20 @@ export const wordPairContent = [
     "examplesB": [
       "Skålen blev osymmetrisk när ena sidan sjönk ihop.",
       "Han ritade ett osymmetriskt ansikte med ett öga högre än det andra."
+    ]
+  },
+  {
+    "a": "synkron",
+    "b": "asynkron",
+    "descriptionA": "Synkron beskriver här sådant som sker samtidigt eller följer samma takt.",
+    "examplesA": [
+      "Dansarnas rörelser var synkrona och alla lyfte armarna samtidigt.",
+      "Vi höll en synkron lektion där läraren och eleverna deltog i samma videosamtal."
+    ],
+    "descriptionB": "Asynkron beskriver här sådant som sker vid olika tidpunkter eller utan krav på en gemensam takt.",
+    "examplesB": [
+      "Kursen hade asynkron undervisning där vi såg inspelningarna när det passade oss.",
+      "Den asynkrona diskussionen fortsatte i forumet under flera dagar."
     ]
   },
   {
@@ -1471,6 +4089,34 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "säljbar",
+    "b": "osäljbar",
+    "descriptionA": "Säljbar beskriver något som går att sälja eller som någon kan tänkas vilja köpa.",
+    "examplesA": [
+      "Cykeln blev säljbar när bromsarna hade lagats.",
+      "Bara de hela frukterna bedömdes vara säljbara."
+    ],
+    "descriptionB": "Osäljbar beskriver något som inte går att sälja eller som saknar köpare i den aktuella situationen.",
+    "examplesB": [
+      "De mögliga bären var osäljbara och fick sorteras bort.",
+      "Huset ansågs osäljbart innan den svåra fuktskadan hade åtgärdats."
+    ]
+  },
+  {
+    "a": "sällsynt",
+    "b": "vanlig",
+    "descriptionA": "Sällsynt beskriver något som förekommer mycket få gånger eller på få platser.",
+    "examplesA": [
+      "Vi såg en sällsynt fågel vid sjön.",
+      "Den gamla utgåvan är sällsynt och svår att hitta."
+    ],
+    "descriptionB": "Vanlig beskriver något som förekommer ofta eller finns på många platser.",
+    "examplesB": [
+      "Björken är ett vanligt träd i Sverige.",
+      "Det är vanligt att butiken har kö vid lunchtid."
+    ]
+  },
+  {
     "a": "tacksam",
     "b": "otacksam",
     "descriptionA": "Den som är tacksam uppskattar något gott som någon har gjort eller något som har hänt.",
@@ -1482,6 +4128,20 @@ export const wordPairContent = [
     "examplesB": [
       "Det var otacksamt att klaga på presenten utan att ens säga tack.",
       "Han uppfattades som otacksam när han tog all hjälp för given."
+    ]
+  },
+  {
+    "a": "tam",
+    "b": "vild",
+    "descriptionA": "Tam beskriver här ett djur som är vant vid människor och låter dem komma nära.",
+    "examplesA": [
+      "Den tama kaninen åt ur min hand.",
+      "Fågeln var så tam att den satte sig på hans axel."
+    ],
+    "descriptionB": "Vild beskriver här ett djur som lever fritt och inte är tämjt av människor.",
+    "examplesB": [
+      "Vi såg en vild räv vid skogskanten.",
+      "De vilda hästarna höll sig på avstånd från besökarna."
     ]
   },
   {
@@ -1569,6 +4229,20 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "transitiv",
+    "b": "intransitiv",
+    "descriptionA": "Transitiv beskriver här ett verb eller en användning av ett verb som tar ett direkt objekt, alltså det som handlingen riktas mot.",
+    "examplesA": [
+      "I meningen ”Hon öppnar dörren” används öppna som ett transitivt verb.",
+      "Läraren visade att läsa används transitivt i ”Jag läser en bok”."
+    ],
+    "descriptionB": "Intransitiv beskriver här ett verb eller en användning av ett verb utan direkt objekt.",
+    "examplesB": [
+      "Sova är ett intransitivt verb i meningen ”Barnet sover”.",
+      "I ”Vi skrattar” används skratta intransitivt utan något direkt objekt."
+    ]
+  },
+  {
     "a": "trygg",
     "b": "otrygg",
     "descriptionA": "Den som är trygg känner sig säker och litar på att få skydd eller hjälp om det behövs.",
@@ -1580,6 +4254,34 @@ export const wordPairContent = [
     "examplesB": [
       "Hon kände sig otrygg när gatubelysningen var trasig.",
       "De täta flyttarna gjorde barnet otryggt."
+    ]
+  },
+  {
+    "a": "trångsynt",
+    "b": "vidsynt",
+    "descriptionA": "Trångsynt beskriver någon som har svårt att acceptera andra perspektiv eller levnadssätt.",
+    "examplesA": [
+      "Det var trångsynt att avfärda idén utan att lyssna på förklaringen.",
+      "Hans trångsynta syn på musik gjorde att han vägrade prova något nytt."
+    ],
+    "descriptionB": "Vidsynt beskriver någon som är öppen för andra perspektiv och villig att förstå olikheter.",
+    "examplesB": [
+      "Hon var vidsynt och lyssnade nyfiket på deltagarnas olika erfarenheter.",
+      "Ett vidsynt bemötande gjorde att fler vågade komma med förslag."
+    ]
+  },
+  {
+    "a": "tur",
+    "b": "otur",
+    "descriptionA": "Tur betyder här att slumpen ger ett gynnsamt resultat eller låter någon undvika ett problem.",
+    "examplesA": [
+      "Vi hade tur och hann precis med sista bussen.",
+      "Vilken tur att nyckeln låg kvar där vi hade suttit."
+    ],
+    "descriptionB": "Otur betyder att slumpen leder till något besvärligt eller olyckligt.",
+    "examplesB": [
+      "Hon hade otur och fick punktering på vägen till jobbet.",
+      "Det var otur att regnet började precis när vi dukat ute."
     ]
   },
   {
@@ -1611,6 +4313,48 @@ export const wordPairContent = [
     ]
   },
   {
+    "a": "underdel",
+    "b": "överdel",
+    "descriptionA": "En underdel är den del av något som sitter eller ligger längst ner.",
+    "examplesA": [
+      "Skåpets underdel hade två stora lådor.",
+      "Baddräktens underdel var blå medan resten var vit."
+    ],
+    "descriptionB": "En överdel är den del av något som sitter eller ligger längst upp.",
+    "examplesB": [
+      "Bordets överdel gick att lyfta bort.",
+      "Hon valde en röd överdel till de svarta byxorna."
+    ]
+  },
+  {
+    "a": "underskatta",
+    "b": "överskatta",
+    "descriptionA": "Att underskatta är att bedöma något som mindre, lättare eller sämre än det faktiskt är.",
+    "examplesA": [
+      "Jag underskattade hur lång tid vandringen skulle ta.",
+      "Laget underskattade motståndarna och förlorade."
+    ],
+    "descriptionB": "Att överskatta är att bedöma något som större, bättre eller mer omfattande än det faktiskt är.",
+    "examplesB": [
+      "Vi överskattade hur många gäster som skulle komma.",
+      "Han överskattade sin ork och behövde vila innan toppen."
+    ]
+  },
+  {
+    "a": "underskott",
+    "b": "överskott",
+    "descriptionA": "Underskott betyder här att det saknas pengar eller resurser jämfört med det som behövs eller förbrukas.",
+    "examplesA": [
+      "Föreningen fick ett underskott när utgifterna blev större än inkomsterna.",
+      "Ett underskott på bostäder gjorde det svårt att hitta en lägenhet."
+    ],
+    "descriptionB": "Överskott betyder här att det finns mer pengar eller resurser än vad som behövs eller förbrukas.",
+    "examplesB": [
+      "Årets försäljning gav ett överskott som föreningen sparade.",
+      "Vi skänkte kökets överskott av mat till grannarna."
+    ]
+  },
+  {
     "a": "ung",
     "b": "gammal",
     "descriptionA": "Ung beskriver någon som har levt en förhållandevis kort tid och befinner sig tidigt i livet.",
@@ -1636,6 +4380,34 @@ export const wordPairContent = [
     "examplesB": [
       "Vi gick ner för trappan till källaren.",
       "Lövet föll ner på marken."
+    ]
+  },
+  {
+    "a": "uppladdning",
+    "b": "urladdning",
+    "descriptionA": "Uppladdning betyder här att energi tillförs ett batteri så att det kan användas igen.",
+    "examplesA": [
+      "Batteriets uppladdning tog två timmar.",
+      "Efter en full uppladdning kunde lampan lysa hela kvällen."
+    ],
+    "descriptionB": "Urladdning betyder här att lagrad elektrisk energi tas ut ur ett batteri eller annat elektriskt system.",
+    "examplesB": [
+      "Vi följde batteriets urladdning medan lampan lyste.",
+      "Efter en långsam urladdning var batteriet tomt."
+    ]
+  },
+  {
+    "a": "upplöslig",
+    "b": "oupplöslig",
+    "descriptionA": "Upplöslig beskriver här ett ämne som kan lösas i en viss vätska.",
+    "examplesA": [
+      "Salt är upplösligt i vatten.",
+      "Pulvret var upplösligt i den vätska som användes i försöket."
+    ],
+    "descriptionB": "Oupplöslig beskriver här ett ämne som inte löses i den vätska och under de förhållanden som avses.",
+    "examplesB": [
+      "Sanden var oupplöslig i vatten och låg kvar på botten.",
+      "Det oupplösliga materialet kunde skiljas från vätskan med ett filter."
     ]
   },
   {
@@ -1678,6 +4450,20 @@ export const wordPairContent = [
     "examplesB": [
       "Saften var kall direkt ur kylskåpet.",
       "Hon tvättade händerna i kallt vatten."
+    ]
+  },
+  {
+    "a": "vass",
+    "b": "trubbig",
+    "descriptionA": "Vass beskriver här en egg eller spets som lätt kan skära eller tränga igenom något.",
+    "examplesA": [
+      "Kniven var så vass att den skar tomaten utan tryck.",
+      "Akta dig för den vassa spiken i brädan."
+    ],
+    "descriptionB": "Trubbig beskriver en egg eller spets som är rundad eller sliten och därför skär eller sticker dåligt.",
+    "examplesB": [
+      "Den trubbiga kniven mosade tomaten.",
+      "Pennan var trubbig och behövde vässas."
     ]
   },
   {
@@ -1804,6 +4590,20 @@ export const wordPairContent = [
     "examplesB": [
       "Stäng grinden så att hunden stannar i trädgården.",
       "Hon stängde skåpluckan när hon hade tagit ut en kopp."
+    ]
+  },
+  {
+    "a": "öppning",
+    "b": "stängning",
+    "descriptionA": "Öppning betyder här att något öppnas eller börjar vara tillgängligt för användning eller besök.",
+    "examplesA": [
+      "Vid butikens öppning väntade tio personer utanför.",
+      "Vi hörde ett klick vid öppningen av det gamla låset."
+    ],
+    "descriptionB": "Stängning betyder här att något stängs eller slutar vara tillgängligt för användning eller besök.",
+    "examplesB": [
+      "Vi kom till biblioteket strax före stängning.",
+      "Efter stängningen av bron fick trafiken ledas en annan väg."
     ]
   },
   {
