@@ -4,6 +4,7 @@ import { additionalPairs } from './additional-pairs.js';
 import { expansionPairs } from './expansion-pairs.js';
 import { expansionPairs2 } from './expansion-pairs-2.js';
 import { wordPairContent } from './word-pair-content.js';
+import { excludedWordPairs } from './excluded-word-pairs.js';
 
 // This list is intentionally curated. Do not infer antonyms from word prefixes.
 const curatedPairs = [
@@ -9026,8 +9027,18 @@ for (const { a, b, ...content } of wordPairContent) {
   pairsByFirstWord.delete(a);
 }
 
+const excludedFirstWords = new Set();
+const allPairsByFirstWord = new Map(curatedPairs.map((pair) => [pair.a, pair]));
+for (const { a, b } of excludedWordPairs) {
+  if (allPairsByFirstWord.get(a)?.b !== b || excludedFirstWords.has(a)) {
+    throw new Error('Invalid or repeated excluded pair: ' + a + ' / ' + b);
+  }
+  excludedFirstWords.add(a);
+}
+const publishedPairs = curatedPairs.filter((pair) => !excludedFirstWords.has(pair.a));
+
 const seenWords = new Set();
-for (const pair of curatedPairs) {
+for (const pair of publishedPairs) {
   if (!pair.a || !pair.b || pair.a === pair.b) {
     throw new Error('Invalid antonym pair: ' + JSON.stringify(pair));
   }
@@ -9047,7 +9058,7 @@ for (const pair of curatedPairs) {
 }
 
 const words = {};
-for (const pair of curatedPairs) {
+for (const pair of publishedPairs) {
   words[pair.a] = {
     opposite: pair.b,
     description: pair.descriptionA ?? pair.description,
@@ -9065,4 +9076,5 @@ for (const pair of curatedPairs) {
 const outputPath = path.join(process.cwd(), 'src', 'data', 'words.ts');
 const wordEntryType = "export type WordEntry = Readonly<Record<'opposite' | 'description', string> & Record<'examples' | 'related', readonly string[]>>;\n\n";
 fs.writeFileSync(outputPath, wordEntryType + 'export const words: Record<string, WordEntry> = ' + JSON.stringify(words, null, 2) + ';\n', 'utf-8');
-console.log('Generated ' + Object.keys(words).length + ' curated word pages.');
+console.log('Generated ' + Object.keys(words).length + ' curated word pages; excluded '
+  + excludedFirstWords.size + ' non-antonym pairs.');
