@@ -71,6 +71,10 @@ indosfär|sinosfär
 indosfärisk|sinosfärisk
 jordbo|marsian
 nordostpassagen|nordvästpassagen
+occidenten|orienten
+occidental|orientalisk
+österländsk|västerländsk
+östeuropeisk|västeuropeisk
 `,
   'Olika typer, metoder eller fackbegrepp som kan samexistera': `
 dubbelsäng|enkelsäng
