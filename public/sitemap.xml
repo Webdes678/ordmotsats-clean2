@@ -24,7 +24,6 @@
   <url><loc>https://www.motsatsord.se/ordlista/t</loc></url>
   <url><loc>https://www.motsatsord.se/ordlista/u</loc></url>
   <url><loc>https://www.motsatsord.se/ordlista/v</loc></url>
-  <url><loc>https://www.motsatsord.se/ordlista/x</loc></url>
   <url><loc>https://www.motsatsord.se/ordlista/y</loc></url>
   <url><loc>https://www.motsatsord.se/ordlista/z</loc></url>
   <url><loc>https://www.motsatsord.se/ordlista/aa</loc></url>
@@ -440,10 +439,6 @@
   <url><loc>https://www.motsatsord.se/ord/heltidsanst%C3%A4lld</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gintensiv</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5gintensiv</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dubbels%C3%A4ng</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/enkels%C3%A4ng</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6delse%C3%A5r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/d%C3%B6ds%C3%A5r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/k%C3%B6ldv%C3%A5g</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4rmeb%C3%B6lja</loc></url>
   <url><loc>https://www.motsatsord.se/ord/lastning</loc></url>
@@ -456,12 +451,6 @@
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngfristig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kalluft</loc></url>
   <url><loc>https://www.motsatsord.se/ord/varmluft</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bakficka</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/framficka</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/prim%C3%A4rk%C3%A4lla</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sekund%C3%A4rk%C3%A4lla</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bruttol%C3%B6n</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nettol%C3%B6n</loc></url>
   <url><loc>https://www.motsatsord.se/ord/infl%C3%B6de</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utfl%C3%B6de</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nedtill</loc></url>
@@ -496,8 +485,6 @@
   <url><loc>https://www.motsatsord.se/ord/diktatur</loc></url>
   <url><loc>https://www.motsatsord.se/ord/svart</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vit</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/antonym</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/synonym</loc></url>
   <url><loc>https://www.motsatsord.se/ord/berg</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dal</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bakom</loc></url>
@@ -524,8 +511,6 @@
   <url><loc>https://www.motsatsord.se/ord/rationell</loc></url>
   <url><loc>https://www.motsatsord.se/ord/human</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inhuman</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/femininum</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/maskulinum</loc></url>
   <url><loc>https://www.motsatsord.se/ord/gemen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/versal</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gtryck</loc></url>
@@ -544,8 +529,6 @@
   <url><loc>https://www.motsatsord.se/ord/materia</loc></url>
   <url><loc>https://www.motsatsord.se/ord/icke-metall</loc></url>
   <url><loc>https://www.motsatsord.se/ord/metall</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hona</loc></url>
   <url><loc>https://www.motsatsord.se/ord/basisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sur</loc></url>
   <url><loc>https://www.motsatsord.se/ord/genv%C3%A4g</loc></url>
@@ -572,8 +555,6 @@
   <url><loc>https://www.motsatsord.se/ord/politisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/uppladdning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/urladdning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fysisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/psykisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bakgrund</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rgrund</loc></url>
   <url><loc>https://www.motsatsord.se/ord/betydelsefull</loc></url>
@@ -626,10 +607,6 @@
   <url><loc>https://www.motsatsord.se/ord/perihelium</loc></url>
   <url><loc>https://www.motsatsord.se/ord/apogeum</loc></url>
   <url><loc>https://www.motsatsord.se/ord/perigeum</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/feminin</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/maskulin</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kvinnlig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/manlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ordfattig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ordrik</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inom</loc></url>
@@ -638,12 +615,8 @@
   <url><loc>https://www.motsatsord.se/ord/is%C3%A4r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bakl%C3%A4nges</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fram%C3%A5t</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/skriftspr%C3%A5k</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/talspr%C3%A5k</loc></url>
   <url><loc>https://www.motsatsord.se/ord/excentrisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/koncentrisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6stdagj%C3%A4mning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A5rdagj%C3%A4mning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/impopularitet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/popularitet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/illegal</loc></url>
@@ -686,8 +659,6 @@
   <url><loc>https://www.motsatsord.se/ord/storskalig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sambo</loc></url>
   <url><loc>https://www.motsatsord.se/ord/s%C3%A4rbo</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/likstr%C3%B6m</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4xelstr%C3%B6m</loc></url>
   <url><loc>https://www.motsatsord.se/ord/barnf%C3%B6rbjuden</loc></url>
   <url><loc>https://www.motsatsord.se/ord/barntill%C3%A5ten</loc></url>
   <url><loc>https://www.motsatsord.se/ord/or%C3%A4knebar</loc></url>
@@ -700,14 +671,8 @@
   <url><loc>https://www.motsatsord.se/ord/avg%C3%A5ngstid</loc></url>
   <url><loc>https://www.motsatsord.se/ord/korth%C3%A5rig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngh%C3%A5rig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/intermolekyl%C3%A4r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/intramolekyl%C3%A4r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/enkelbiljett</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tur-och-retur-biljett</loc></url>
   <url><loc>https://www.motsatsord.se/ord/godk%C3%A4nna</loc></url>
   <url><loc>https://www.motsatsord.se/ord/underk%C3%A4nna</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/underk%C3%A4ke</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6verk%C3%A4ke</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ensidig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A5ngsidig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/insjukna</loc></url>
@@ -716,8 +681,6 @@
   <url><loc>https://www.motsatsord.se/ord/v%C3%A5gr%C3%A4t</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ovillkorad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/villkorad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mental</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/somatisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oxidationsmedel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/reduktionsmedel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/augmentativ</loc></url>
@@ -736,14 +699,10 @@
   <url><loc>https://www.motsatsord.se/ord/urban</loc></url>
   <url><loc>https://www.motsatsord.se/ord/antedatera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/postdatera</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/andlig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/jordisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oredlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/redlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/immateriell</loc></url>
   <url><loc>https://www.motsatsord.se/ord/materiell</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/instrumentalmusik</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vokalmusik</loc></url>
   <url><loc>https://www.motsatsord.se/ord/borgen%C3%A4r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/g%C3%A4lden%C3%A4r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inrikes</loc></url>
@@ -790,8 +749,6 @@
   <url><loc>https://www.motsatsord.se/ord/privat</loc></url>
   <url><loc>https://www.motsatsord.se/ord/prima</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sekunda</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/salt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/s%C3%B6t</loc></url>
   <url><loc>https://www.motsatsord.se/ord/antipartikel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/partikel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/derivera</loc></url>
@@ -800,8 +757,6 @@
   <url><loc>https://www.motsatsord.se/ord/hyponym</loc></url>
   <url><loc>https://www.motsatsord.se/ord/holonym</loc></url>
   <url><loc>https://www.motsatsord.se/ord/meronym</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/antonymi</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/synonymi</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fj%C3%A4rma</loc></url>
   <url><loc>https://www.motsatsord.se/ord/n%C3%A4rma</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avsl%C3%A5</loc></url>
@@ -850,8 +805,6 @@
   <url><loc>https://www.motsatsord.se/ord/skicklighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/g%C3%A4st</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4rd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/n%C3%A4mnare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/t%C3%A4ljare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/divergent</loc></url>
   <url><loc>https://www.motsatsord.se/ord/konvergent</loc></url>
   <url><loc>https://www.motsatsord.se/ord/allting</loc></url>
@@ -870,8 +823,6 @@
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verv%C3%A4rdera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avigsida</loc></url>
   <url><loc>https://www.motsatsord.se/ord/r%C3%A4tsida</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kvinnonamn</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mansnamn</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oumb%C3%A4rlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/umb%C3%A4rlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A5ttlig</loc></url>
@@ -884,8 +835,6 @@
   <url><loc>https://www.motsatsord.se/ord/l%C3%A4</loc></url>
   <url><loc>https://www.motsatsord.se/ord/monopol</loc></url>
   <url><loc>https://www.motsatsord.se/ord/polypol</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/efternamn</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rnamn</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bas</loc></url>
   <url><loc>https://www.motsatsord.se/ord/syra</loc></url>
   <url><loc>https://www.motsatsord.se/ord/klave</loc></url>
@@ -898,8 +847,6 @@
   <url><loc>https://www.motsatsord.se/ord/j%C3%A4ttestor</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4ster</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6st</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/produkt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/reaktant</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hyperonymi</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hyponymi</loc></url>
   <url><loc>https://www.motsatsord.se/ord/holonymi</loc></url>
@@ -912,14 +859,10 @@
   <url><loc>https://www.motsatsord.se/ord/intra-</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nordpolen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sydpolen</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/appellativ</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/egennamn</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inget</loc></url>
   <url><loc>https://www.motsatsord.se/ord/n%C3%A5got</loc></url>
   <url><loc>https://www.motsatsord.se/ord/infimum</loc></url>
   <url><loc>https://www.motsatsord.se/ord/supremum</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/b%C3%B6jningsform</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/grundform</loc></url>
   <url><loc>https://www.motsatsord.se/ord/humant</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inhumant</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ental</loc></url>
@@ -928,10 +871,6 @@
   <url><loc>https://www.motsatsord.se/ord/rusningstrafik</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hyresg%C3%A4st</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hyresv%C3%A4rd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/efterr%C3%A4tt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rr%C3%A4tt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/x-kromosom</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/y-kromosom</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nordan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sunnan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4stan</loc></url>
@@ -942,18 +881,12 @@
   <url><loc>https://www.motsatsord.se/ord/exoterm</loc></url>
   <url><loc>https://www.motsatsord.se/ord/postludium</loc></url>
   <url><loc>https://www.motsatsord.se/ord/preludium</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/arvinge</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/arvl%C3%A5tare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/debitor</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kreditor</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kvinnok%C3%B6n</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mank%C3%B6n</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gerled</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterled</loc></url>
   <url><loc>https://www.motsatsord.se/ord/monogen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/polygen</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6gmosse</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A5gmosse</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ingenst%C3%A4des</loc></url>
   <url><loc>https://www.motsatsord.se/ord/n%C3%A5gonst%C3%A4des</loc></url>
   <url><loc>https://www.motsatsord.se/ord/giltigf%C3%B6rklara</loc></url>
@@ -974,8 +907,6 @@
   <url><loc>https://www.motsatsord.se/ord/ol%C3%A4glig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/makrokosmos</loc></url>
   <url><loc>https://www.motsatsord.se/ord/mikrokosmos</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/exon</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/intron</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avslutningsvis</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inledningsvis</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fruktsamhet</loc></url>
@@ -988,8 +919,6 @@
   <url><loc>https://www.motsatsord.se/ord/kongruent</loc></url>
   <url><loc>https://www.motsatsord.se/ord/halal</loc></url>
   <url><loc>https://www.motsatsord.se/ord/haram</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/geocentrisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/heliocentrisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/input</loc></url>
   <url><loc>https://www.motsatsord.se/ord/output</loc></url>
   <url><loc>https://www.motsatsord.se/ord/illojalitet</loc></url>
@@ -1024,12 +953,8 @@
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5gklackad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gland</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5gland</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/saltvattensfisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/s%C3%B6tvattensfisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bl%C3%A5f%C3%B6rskjutning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/r%C3%B6df%C3%B6rskjutning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sommard%C3%A4ck</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vinterd%C3%A4ck</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A4tts%C3%A5ld</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sv%C3%A5rs%C3%A5ld</loc></url>
   <url><loc>https://www.motsatsord.se/ord/stilfull</loc></url>
@@ -1044,8 +969,6 @@
   <url><loc>https://www.motsatsord.se/ord/%C3%B6versida</loc></url>
   <url><loc>https://www.motsatsord.se/ord/skuggsida</loc></url>
   <url><loc>https://www.motsatsord.se/ord/solsida</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sommarsolst%C3%A5nd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vintersolst%C3%A5nd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/underskattning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verskattning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/minusgrad</loc></url>
@@ -1062,8 +985,6 @@
   <url><loc>https://www.motsatsord.se/ord/kondensera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/distal</loc></url>
   <url><loc>https://www.motsatsord.se/ord/proximal</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/k%C3%B6tt%C3%A4tande</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4xt%C3%A4tande</loc></url>
   <url><loc>https://www.motsatsord.se/ord/viktminskning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vikt%C3%B6kning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sk%C3%B6nm%C3%A5la</loc></url>
@@ -1080,16 +1001,12 @@
   <url><loc>https://www.motsatsord.se/ord/omedg%C3%B6rlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/likriktare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4xelriktare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dokument%C3%A4rfilm</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/spelfilm</loc></url>
   <url><loc>https://www.motsatsord.se/ord/finissage</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vernissage</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kortsiktighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngsiktighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/exhalera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inhalera</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bibetydelse</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/grundbetydelse</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A4ttl%C3%B6slig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sv%C3%A5rl%C3%B6slig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/anisotropi</loc></url>
@@ -1128,28 +1045,16 @@
   <url><loc>https://www.motsatsord.se/ord/kompressibel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/muntligen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/skriftligen</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/k%C3%A4nslosk%C3%A4l</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/saksk%C3%A4l</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/k%C3%A4nsloargument</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sakargument</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bakfot</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/framfot</loc></url>
   <url><loc>https://www.motsatsord.se/ord/imperfektiv</loc></url>
   <url><loc>https://www.motsatsord.se/ord/perfektiv</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hj%C3%A4lpsamhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ohj%C3%A4lpsamhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/arbetsf%C3%B6rm%C3%A5ga</loc></url>
   <url><loc>https://www.motsatsord.se/ord/arbetsof%C3%B6rm%C3%A5ga</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gammaltestamentlig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nytestamentlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inpendling</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utpendling</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kontaktbar</loc></url>
   <url><loc>https://www.motsatsord.se/ord/okontaktbar</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ing%C3%A5ngspsalm</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utg%C3%A5ngspsalm</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/arvmonarki</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/valmonarki</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gerparti</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterparti</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%B6nes%C3%A4nkning</loc></url>
@@ -1162,8 +1067,6 @@
   <url><loc>https://www.motsatsord.se/ord/smalsp%C3%A5rig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/akterskepp</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rskepp</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sm%C3%A5syskon</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/storasyskon</loc></url>
   <url><loc>https://www.motsatsord.se/ord/uddam%C3%A5lsf%C3%B6rlust</loc></url>
   <url><loc>https://www.motsatsord.se/ord/uddam%C3%A5lsvinst</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dubbelradig</loc></url>
@@ -1176,40 +1079,22 @@
   <url><loc>https://www.motsatsord.se/ord/hitf%C3%A4rd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/distansundervisning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/n%C3%A4rundervisning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nederhylla</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6verhylla</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gervriden</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4nstervriden</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kreditgivare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kredittagare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/d%C3%B6dsattest</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6delseattest</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6goddsare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5goddsare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/anfallskrig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rsvarskrig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inbuktning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utbuktning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/underhus</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6verhus</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inomhusv%C3%A4xt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utomhusv%C3%A4xt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gtrycksomr%C3%A5de</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5gtrycksomr%C3%A5de</loc></url>
   <url><loc>https://www.motsatsord.se/ord/smal%C3%A4nde</loc></url>
   <url><loc>https://www.motsatsord.se/ord/tjock%C3%A4nde</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A4ttflytande</loc></url>
   <url><loc>https://www.motsatsord.se/ord/tr%C3%B6gflytande</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rot%C3%A4nda</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/topp%C3%A4nda</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/parallellkoppling</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/seriekoppling</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rvinter</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/senvinter</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ljus%C3%B6gd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%B6rk%C3%B6gd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rh%C3%B6st</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/senh%C3%B6st</loc></url>
   <url><loc>https://www.motsatsord.se/ord/best%C3%A4ndighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/obest%C3%A4ndighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4stvart</loc></url>
@@ -1226,22 +1111,10 @@
   <url><loc>https://www.motsatsord.se/ord/r%C3%A4ntes%C3%A4nkning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/straffbar</loc></url>
   <url><loc>https://www.motsatsord.se/ord/straffri</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inomhuscykling</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utomhuscykling</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gammalstavning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nystavning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inflyttningskommun</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utflyttningskommun</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/innesko</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utesko</loc></url>
   <url><loc>https://www.motsatsord.se/ord/koffeinfri</loc></url>
   <url><loc>https://www.motsatsord.se/ord/koffeinhaltig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inomhustemperatur</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utomhustemperatur</loc></url>
   <url><loc>https://www.motsatsord.se/ord/demobilisering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/mobilisering</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6sts%C3%A5dd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A5rs%C3%A5dd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avkriminalisering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kriminalisering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oredighet</loc></url>
@@ -1270,8 +1143,6 @@
   <url><loc>https://www.motsatsord.se/ord/k%C3%B6psvag</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bokningsbar</loc></url>
   <url><loc>https://www.motsatsord.se/ord/obokningsbar</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inomhuslek</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utomhuslek</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oregelm%C3%A4ssighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/regelm%C3%A4ssighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fl%C3%A4rdfull</loc></url>
@@ -1316,42 +1187,24 @@
   <url><loc>https://www.motsatsord.se/ord/oantastbar</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fullg%C3%A5ngen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ofullg%C3%A5ngen</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/korthylsa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A5nghylsa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/temperaturh%C3%B6jning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/temperaturs%C3%A4nkning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/reall%C3%B6neh%C3%B6jning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/reall%C3%B6nes%C3%A4nkning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sittplatsl%C3%A4ktare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/st%C3%A5platsl%C3%A4ktare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utsl%C3%A4ppsminskning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utsl%C3%A4pps%C3%B6kning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kortskallig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngskallig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kulturlandskap</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/naturlandskap</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kostnadsminskning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kostnads%C3%B6kning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/maximistraff</loc></url>
   <url><loc>https://www.motsatsord.se/ord/minimistraff</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gruppspelsmatch</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/slutspelsmatch</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tr%C3%A4ningsmatch</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/t%C3%A4vlingsmatch</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lokalf%C3%B6rening</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/riksf%C3%B6rening</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inomhusm%C3%A4sterskap</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utomhusm%C3%A4sterskap</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gl%C3%B6neland</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5gl%C3%B6neland</loc></url>
   <url><loc>https://www.motsatsord.se/ord/eldgivningsorder</loc></url>
   <url><loc>https://www.motsatsord.se/ord/eldupph%C3%B6rorder</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inrikesreporter</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utrikesreporter</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avtrappa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/upptrappa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inomhusarena</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utomhusarena</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utgiftsminskning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utgifts%C3%B6kning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kursslut</loc></url>
@@ -1370,20 +1223,10 @@
   <url><loc>https://www.motsatsord.se/ord/m%C3%A5nuppg%C3%A5ng</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ourskiljbar</loc></url>
   <url><loc>https://www.motsatsord.se/ord/urskiljbar</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inomhusaktivitet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utomhusaktivitet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/underdomstol</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6verdomstol</loc></url>
   <url><loc>https://www.motsatsord.se/ord/denaturalisering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/naturalisering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/korkning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/uppkorkning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kortdistansare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngdistansare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/havslax</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/insj%C3%B6lax</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/g%C3%B6mfr%C3%B6ig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nakenfr%C3%B6ig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/mogen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/omogen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%B6blerad</loc></url>
@@ -1606,8 +1449,6 @@
   <url><loc>https://www.motsatsord.se/ord/vag</loc></url>
   <url><loc>https://www.motsatsord.se/ord/perifer</loc></url>
   <url><loc>https://www.motsatsord.se/ord/central</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/radiell</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tangentiell</loc></url>
   <url><loc>https://www.motsatsord.se/ord/upp%C3%A5triktad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ned%C3%A5triktad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inkommande</loc></url>
@@ -1630,8 +1471,6 @@
   <url><loc>https://www.motsatsord.se/ord/om%C3%A4nsklig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/industrialiserad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oindustrialiserad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/elektrisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mekanisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/b%C3%A4rbar</loc></url>
   <url><loc>https://www.motsatsord.se/ord/station%C3%A4r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/mobil</loc></url>
@@ -1668,16 +1507,12 @@
   <url><loc>https://www.motsatsord.se/ord/demonterad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hopf%C3%A4lld</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utf%C3%A4lld</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/uppbl%C3%A5st</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/t%C3%B6md</loc></url>
   <url><loc>https://www.motsatsord.se/ord/p%C3%A5slagen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avst%C3%A4ngd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/laddad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/urladdad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inkopplad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/urkopplad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/parkerad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rullande</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inzoomad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utzoomad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rstorad</loc></url>
@@ -1738,8 +1573,6 @@
   <url><loc>https://www.motsatsord.se/ord/f%C3%A4rgl%C3%B6s</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vindstilla</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bl%C3%A5sig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/regnig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/solig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/stillast%C3%A5ende</loc></url>
   <url><loc>https://www.motsatsord.se/ord/rinnande</loc></url>
   <url><loc>https://www.motsatsord.se/ord/frusen</loc></url>
@@ -1760,8 +1593,6 @@
   <url><loc>https://www.motsatsord.se/ord/olevererad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/best%C3%A4lld</loc></url>
   <url><loc>https://www.motsatsord.se/ord/obest%C3%A4lld</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/betrodd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/misst%C3%A4nkt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inramad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oramad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inplastad</loc></url>
@@ -1832,8 +1663,6 @@
   <url><loc>https://www.motsatsord.se/ord/denaturalisera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/skapa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rst%C3%B6ra</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konstruera</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dekonstruera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rena</loc></url>
   <url><loc>https://www.motsatsord.se/ord/separera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/binda</loc></url>
@@ -1888,12 +1717,6 @@
   <url><loc>https://www.motsatsord.se/ord/skymning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/soluppg%C3%A5ng</loc></url>
   <url><loc>https://www.motsatsord.se/ord/solnedg%C3%A5ng</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/orsak</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/verkan</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fr%C3%A5ga</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/svar</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/problem</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%B6sning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/framg%C3%A5ng</loc></url>
   <url><loc>https://www.motsatsord.se/ord/motg%C3%A5ng</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hopp</loc></url>
@@ -1956,8 +1779,6 @@
   <url><loc>https://www.motsatsord.se/ord/landsbygd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/centrum</loc></url>
   <url><loc>https://www.motsatsord.se/ord/periferi</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tillg%C3%A5ng</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/skuld</loc></url>
   <url><loc>https://www.motsatsord.se/ord/debet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kredit</loc></url>
   <url><loc>https://www.motsatsord.se/ord/k%C3%B6p</loc></url>
@@ -1974,16 +1795,12 @@
   <url><loc>https://www.motsatsord.se/ord/mottagning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inflyttning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utflyttning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vardag</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/helg</loc></url>
   <url><loc>https://www.motsatsord.se/ord/arbete</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vila</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nytta</loc></url>
   <url><loc>https://www.motsatsord.se/ord/skada</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bel%C3%B6ning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/straff</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ber%C3%B6m</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kritik</loc></url>
   <url><loc>https://www.motsatsord.se/ord/p%C3%A5slag</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avslag</loc></url>
   <url><loc>https://www.motsatsord.se/ord/medvind</loc></url>
@@ -1992,8 +1809,6 @@
   <url><loc>https://www.motsatsord.se/ord/utresa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/uppg%C3%A5ng</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nedg%C3%A5ng</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utdelning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/indragning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verfl%C3%B6d</loc></url>
   <url><loc>https://www.motsatsord.se/ord/brist</loc></url>
   <url><loc>https://www.motsatsord.se/ord/rikedom</loc></url>
@@ -2092,8 +1907,6 @@
   <url><loc>https://www.motsatsord.se/ord/botten</loc></url>
   <url><loc>https://www.motsatsord.se/ord/babord</loc></url>
   <url><loc>https://www.motsatsord.se/ord/styrbord</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kust</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inland</loc></url>
   <url><loc>https://www.motsatsord.se/ord/norrg%C3%A5ende</loc></url>
   <url><loc>https://www.motsatsord.se/ord/s%C3%B6derg%C3%A5ende</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6stg%C3%A5ende</loc></url>
@@ -2102,8 +1915,6 @@
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterh%C3%A4nt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/upp%C3%A5tg%C3%A5ende</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ned%C3%A5tg%C3%A5ende</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngivare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A5ntagare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/registrering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avregistrering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inkludering</loc></url>
@@ -2240,10 +2051,6 @@
   <url><loc>https://www.motsatsord.se/ord/glansl%C3%B6s</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%A4lsosam</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oh%C3%A4lsosam</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/handstickad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/maskinstickad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/handsydd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/maskinsydd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hederlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ohederlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gavl%C3%B6nad</loc></url>
@@ -2290,8 +2097,6 @@
   <url><loc>https://www.motsatsord.se/ord/olycklig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/medelbar</loc></url>
   <url><loc>https://www.motsatsord.se/ord/omedelbar</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/milj%C3%B6farlig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/milj%C3%B6v%C3%A4nlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/missn%C3%B6jd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/n%C3%B6jd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/morgonpigg</loc></url>
@@ -2412,26 +2217,12 @@
   <url><loc>https://www.motsatsord.se/ord/s%C3%A4rintresse</loc></url>
   <url><loc>https://www.motsatsord.se/ord/anabolism</loc></url>
   <url><loc>https://www.motsatsord.se/ord/katabolism</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/analfabetism</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A4skunnighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/andhane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/andhona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/andrahandskontrakt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rstahandskontrakt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/anod</loc></url>
   <url><loc>https://www.motsatsord.se/ord/katod</loc></url>
   <url><loc>https://www.motsatsord.se/ord/anst%C3%A4ndighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oanst%C3%A4ndighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/antagonist</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/protagonist</loc></url>
   <url><loc>https://www.motsatsord.se/ord/appreciering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/depreciering</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/art%C3%A4r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ven</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/autotrof</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/heterotrof</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/autotrofi</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/heterotrofi</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avh%C3%A4ngighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oavh%C3%A4ngighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/babordssida</loc></url>
@@ -2442,140 +2233,58 @@
   <url><loc>https://www.motsatsord.se/ord/hausse</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bak</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fram</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bakaxel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/framaxel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bakben</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/framben</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bakhjul</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/framhjul</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/baks%C3%A4te</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/frams%C3%A4te</loc></url>
   <url><loc>https://www.motsatsord.se/ord/baktung</loc></url>
   <url><loc>https://www.motsatsord.se/ord/framtung</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bakvagn</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/framvagn</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/barrskog</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%B6vskog</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/barrtr%C3%A4d</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%B6vtr%C3%A4d</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/barndop</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vuxendop</loc></url>
   <url><loc>https://www.motsatsord.se/ord/befintlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/obefintlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/begriplighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/obegriplighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/benfisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/broskfisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bet%C3%A4nksamhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/obet%C3%A4nksamhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/b%C3%B6rjan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/slut</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bortaf%C3%B6rlust</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bortaseger</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bortamatch</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hemmamatch</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bortaplan</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hemmaplan</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bortast%C3%A4ll</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hemmast%C3%A4ll</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bortasupporter</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hemmasupporter</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bortkommen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hemmastadd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bortre</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hitre</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/boson</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fermion</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bottenredning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/toppredning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bottenskikt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/toppskikt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/boxplay</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/powerplay</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/br%C3%A5kform</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/decimalform</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/breddgrad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A4ngdgrad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/br%C3%B6llop</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/skilsm%C3%A4ssa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bror</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/syster</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/brottm%C3%A5l</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tvistem%C3%A5l</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bruttobelopp</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nettobelopp</loc></url>
   <url><loc>https://www.motsatsord.se/ord/budget%C3%B6verskott</loc></url>
   <url><loc>https://www.motsatsord.se/ord/budgetunderskott</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bukl%C3%A4ge</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ryggl%C3%A4ge</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dagligvara</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/s%C3%A4llank%C3%B6psvara</loc></url>
   <url><loc>https://www.motsatsord.se/ord/d%C3%A4r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%A4r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/d%C3%A4r%C3%A5t</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%A4r%C3%A5t</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/decemberdag</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/decembernatt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/deduktion</loc></url>
   <url><loc>https://www.motsatsord.se/ord/induktion</loc></url>
   <url><loc>https://www.motsatsord.se/ord/deltidsanst%C3%A4llning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/heltidsanst%C3%A4llning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/denotation</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konnotation</loc></url>
   <url><loc>https://www.motsatsord.se/ord/desegregation</loc></url>
   <url><loc>https://www.motsatsord.se/ord/segregation</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dessb%C3%A4ttre</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dessv%C3%A4rre</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/detaljhandel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/grosshandel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/detaljhandlare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/grossist</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dit</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hit</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dotter</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/son</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dotterbolag</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/moderbolag</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dotterspr%C3%A5k</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/moderspr%C3%A5k</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/drottning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kung</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dubbelkommando</loc></url>
   <url><loc>https://www.motsatsord.se/ord/enkelkommando</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/efterfr%C3%A5gan</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utbud</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/eftersnack</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rsnack</loc></url>
   <url><loc>https://www.motsatsord.se/ord/eftertrupp</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rtrupp</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/elbil</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fossilbil</loc></url>
   <url><loc>https://www.motsatsord.se/ord/emigrant</loc></url>
   <url><loc>https://www.motsatsord.se/ord/immigrant</loc></url>
   <url><loc>https://www.motsatsord.se/ord/emigration</loc></url>
   <url><loc>https://www.motsatsord.se/ord/immigration</loc></url>
   <url><loc>https://www.motsatsord.se/ord/encellighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/flercellighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/eng%C3%A5ngskasse</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/flerg%C3%A5ngskasse</loc></url>
   <url><loc>https://www.motsatsord.se/ord/engifte</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A5nggifte</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/eukaryot</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/prokaryot</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/eukromatin</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/heterokromatin</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fader</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/moder</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%A4derne</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/m%C3%B6derne</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/femininitet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/maskulinitet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fission</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fusion</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/flicka</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/pojke</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/flickv%C3%A4n</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/pojkv%C3%A4n</loc></url>
   <url><loc>https://www.motsatsord.se/ord/flyt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oflyt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6r%C3%A4nderlighet</loc></url>
@@ -2586,18 +2295,12 @@
   <url><loc>https://www.motsatsord.se/ord/vinst</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rm%C3%A5ga</loc></url>
   <url><loc>https://www.motsatsord.se/ord/of%C3%B6rm%C3%A5ga</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/formord</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inneh%C3%A5llsord</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rnuftighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/of%C3%B6rnuftighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rstad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/innerstad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rtroendevotum</loc></url>
   <url><loc>https://www.motsatsord.se/ord/misstroendevotum</loc></url>
   <url><loc>https://www.motsatsord.se/ord/framkomlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oframkomlighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fr%C3%B6v%C3%A4xt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sporv%C3%A4xt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fullkomlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ofullkomlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/g%C3%A5rdag</loc></url>
@@ -2606,30 +2309,12 @@
   <url><loc>https://www.motsatsord.se/ord/ogenomtr%C3%A4nglighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/gl%C3%A4djefull</loc></url>
   <url><loc>https://www.motsatsord.se/ord/gl%C3%A4djel%C3%B6s</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gubbe</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gumma</loc></url>
   <url><loc>https://www.motsatsord.se/ord/gynnsamhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ogynnsamhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/halvsyskon</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/helsyskon</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/han</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hon</loc></url>
   <url><loc>https://www.motsatsord.se/ord/handels%C3%B6verskott</loc></url>
   <url><loc>https://www.motsatsord.se/ord/handelsunderskott</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/handflata</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/handrygg</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/handtv%C3%A4tt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/maskintv%C3%A4tt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hank%C3%B6n</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/honk%C3%B6n</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hanterlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ohanterlighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%A5rdbr%C3%B6d</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mjukbr%C3%B6d</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%A5rddata</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mjukdata</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hemf%C3%B6dsel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sjukhusf%C3%B6dsel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/heml%C3%A4ngtan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utl%C3%A4ngtan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/heterodoxi</loc></url>
@@ -2638,16 +2323,10 @@
   <url><loc>https://www.motsatsord.se/ord/homogenitet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hjulbent</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kobent</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6gerbiflod</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterbiflod</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6ginkomstgrupp</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5ginkomstgrupp</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gniv%C3%A5spr%C3%A5k</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5gniv%C3%A5spr%C3%A5k</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6gvilt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sm%C3%A5vilt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6jdritning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/planritning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/horisontellt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vertikalt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6rsamhet</loc></url>
@@ -2664,20 +2343,14 @@
   <url><loc>https://www.motsatsord.se/ord/hyreskostnad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/icke-r%C3%B6kare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/r%C3%B6kare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/id%C3%A9v%C3%A4rld</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sinnev%C3%A4rld</loc></url>
   <url><loc>https://www.motsatsord.se/ord/impotens</loc></url>
   <url><loc>https://www.motsatsord.se/ord/potens</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/in%C3%A4ga</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utmark</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inandningsluft</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utandningsluft</loc></url>
   <url><loc>https://www.motsatsord.se/ord/in%C3%A5tv%C3%A4ndhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ut%C3%A5tv%C3%A4ndhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/incheckning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utcheckning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/industriland</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utvecklingsland</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ingenstans</loc></url>
   <url><loc>https://www.motsatsord.se/ord/n%C3%A5gonstans</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inkompatibilitet</loc></url>
@@ -2690,22 +2363,14 @@
   <url><loc>https://www.motsatsord.se/ord/utanf%C3%B6r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inne</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ute</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/innertak</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/yttertak</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/innerv%C3%A4gg</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ytterv%C3%A4gg</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inombords</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utombords</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inomhussko</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utomhussko</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inre</loc></url>
   <url><loc>https://www.motsatsord.se/ord/yttre</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inresef%C3%B6rbud</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utresef%C3%B6rbud</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inrikeshandel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utrikeshandel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inrikespolitik</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utrikespolitik</loc></url>
   <url><loc>https://www.motsatsord.se/ord/insocknes</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utsocknes</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inuti</loc></url>
@@ -2716,88 +2381,50 @@
   <url><loc>https://www.motsatsord.se/ord/oj%C3%A4mnhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/j%C3%A4vighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oj%C3%A4vighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/julfrid</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/julhets</loc></url>
   <url><loc>https://www.motsatsord.se/ord/junior</loc></url>
   <url><loc>https://www.motsatsord.se/ord/senior</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kallfront</loc></url>
   <url><loc>https://www.motsatsord.se/ord/varmfront</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kallhyra</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/varmhyra</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kallvatten</loc></url>
   <url><loc>https://www.motsatsord.se/ord/varmvatten</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kallvattenkran</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/varmvattenkran</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kalorifattig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kaloririk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kapitalf%C3%B6rlust</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kapitalvinst</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kapitalvara</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konsumtionsvara</loc></url>
   <url><loc>https://www.motsatsord.se/ord/k%C3%A4rleksl%C3%B6s</loc></url>
   <url><loc>https://www.motsatsord.se/ord/k%C3%A4rleksrik</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kastvapen</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/skjutvapen</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kille</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tjej</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/klient</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/server</loc></url>
   <url><loc>https://www.motsatsord.se/ord/klerikalism</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sekularism</loc></url>
   <url><loc>https://www.motsatsord.se/ord/klimatf%C3%B6rb%C3%A4ttring</loc></url>
   <url><loc>https://www.motsatsord.se/ord/klimatf%C3%B6rs%C3%A4mring</loc></url>
   <url><loc>https://www.motsatsord.se/ord/klokhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oklokhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konsonant</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vokal</loc></url>
   <url><loc>https://www.motsatsord.se/ord/konsumtionsminskning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/konsumtions%C3%B6kning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kortbyxor</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngbyxor</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kortsida</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngsida</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kortvarighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngvarighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kostnadsh%C3%B6jning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kostnadss%C3%A4nkning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kristlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/okristlighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kultur</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/natur</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kv%C3%A4llsm%C3%A4nniska</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/morgonm%C3%A4nniska</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kvinna</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/man</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kyrklighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/okyrklighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/lagtima</loc></url>
   <url><loc>https://www.motsatsord.se/ord/urtima</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A4mplighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ol%C3%A4mplighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A4ngd%C3%A5kning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utf%C3%B6rs%C3%A5kning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngsynt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/n%C3%A4rsynt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lillasyster</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/storasyster</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lillebror</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/storebror</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lillt%C3%A5</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/stort%C3%A5</loc></url>
   <url><loc>https://www.motsatsord.se/ord/lite</loc></url>
   <url><loc>https://www.motsatsord.se/ord/mycket</loc></url>
   <url><loc>https://www.motsatsord.se/ord/lodr%C3%A4tt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A5gr%C3%A4tt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lomh%C3%B6rd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lyh%C3%B6rd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%B6slighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ol%C3%B6slighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%B6vl%C3%B6s</loc></url>
   <url><loc>https://www.motsatsord.se/ord/l%C3%B6vrik</loc></url>
   <url><loc>https://www.motsatsord.se/ord/lust</loc></url>
   <url><loc>https://www.motsatsord.se/ord/olust</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lyrik</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/prosa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/majorant</loc></url>
   <url><loc>https://www.motsatsord.se/ord/minorant</loc></url>
   <url><loc>https://www.motsatsord.se/ord/majoritetsbefolkning</loc></url>
@@ -2808,16 +2435,12 @@
   <url><loc>https://www.motsatsord.se/ord/minoritetsspr%C3%A5k</loc></url>
   <url><loc>https://www.motsatsord.se/ord/majoritetsstyre</loc></url>
   <url><loc>https://www.motsatsord.se/ord/minoritetsstyre</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/maka</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/make</loc></url>
   <url><loc>https://www.motsatsord.se/ord/makrokosm</loc></url>
   <url><loc>https://www.motsatsord.se/ord/mikrokosm</loc></url>
   <url><loc>https://www.motsatsord.se/ord/maktf%C3%B6rdelning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/maktkoncentration</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A5lfattig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A5lrik</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mamma</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/pappa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/monogami</loc></url>
   <url><loc>https://www.motsatsord.se/ord/polygami</loc></url>
   <url><loc>https://www.motsatsord.se/ord/maxbelopp</loc></url>
@@ -2830,10 +2453,6 @@
   <url><loc>https://www.motsatsord.se/ord/utan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/medstr%C3%B6ms</loc></url>
   <url><loc>https://www.motsatsord.se/ord/motstr%C3%B6ms</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/minuend</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/subtrahend</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/minuthandel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/partihandel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/moral</loc></url>
   <url><loc>https://www.motsatsord.se/ord/omoral</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%B6jlighet</loc></url>
@@ -2854,48 +2473,30 @@
   <url><loc>https://www.motsatsord.se/ord/positivitet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nere</loc></url>
   <url><loc>https://www.motsatsord.se/ord/uppe</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/n%C3%B6jesfiske</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/yrkesfiske</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nordstat</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sydstat</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nordv%C3%A4st</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sydost</loc></url>
   <url><loc>https://www.motsatsord.se/ord/norr%C3%B6ver</loc></url>
   <url><loc>https://www.motsatsord.se/ord/s%C3%B6der%C3%B6ver</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/novemberdag</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/novembernatt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nykterhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/onykterhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/objektivitet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/subjektivitet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/occidenten</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/orienten</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6knamn</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/smeknamn</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oppositionsparti</loc></url>
   <url><loc>https://www.motsatsord.se/ord/regeringsparti</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ortogonalt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/parallellt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verbemanning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/underbemanning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verljudshastighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/underljudshastighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verrepresenterad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/underrepresenterad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6verslaf</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/underslaf</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verst</loc></url>
   <url><loc>https://www.motsatsord.se/ord/underst</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verv%C3%A4rdering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/underv%C3%A4rdering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6vervikt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/undervikt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/parallell</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vinkelr%C3%A4t</loc></url>
   <url><loc>https://www.motsatsord.se/ord/partiskhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/opartiskhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/platt-tv</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tjock-tv</loc></url>
   <url><loc>https://www.motsatsord.se/ord/praktiker</loc></url>
   <url><loc>https://www.motsatsord.se/ord/teoretiker</loc></url>
   <url><loc>https://www.motsatsord.se/ord/prefix</loc></url>
@@ -2910,18 +2511,12 @@
   <url><loc>https://www.motsatsord.se/ord/or%C3%B6rlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/r%C3%A4nteinkomst</loc></url>
   <url><loc>https://www.motsatsord.se/ord/r%C3%A4nteutgift</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/r%C3%A4ttighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/skyldighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/regnperiod</loc></url>
   <url><loc>https://www.motsatsord.se/ord/torrperiod</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ris</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ros</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rot%C3%A4nde</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/topp%C3%A4nde</loc></url>
   <url><loc>https://www.motsatsord.se/ord/s%C3%A4mja</loc></url>
   <url><loc>https://www.motsatsord.se/ord/os%C3%A4mja</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/samlingsutst%C3%A4llning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/separatutst%C3%A4llning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sannf%C3%A4rdighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/osannf%C3%A4rdighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/skuggfri</loc></url>
@@ -2942,12 +2537,8 @@
   <url><loc>https://www.motsatsord.se/ord/vinter</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sommarhalv%C3%A5r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vinterhalv%C3%A5r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sommarsport</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vintersport</loc></url>
   <url><loc>https://www.motsatsord.se/ord/s%C3%B6mn</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vakenhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/spinnsida</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sv%C3%A4rdssida</loc></url>
   <url><loc>https://www.motsatsord.se/ord/stadighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ostadighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/storf%C3%B6rlust</loc></url>
@@ -2978,8 +2569,6 @@
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4rldstillv%C3%A4nd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/viktnedg%C3%A5ng</loc></url>
   <url><loc>https://www.motsatsord.se/ord/viktuppg%C3%A5ng</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vingrot</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vingspets</loc></url>
   <url><loc>https://www.motsatsord.se/ord/addera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/subtrahera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/appreciera</loc></url>
@@ -2996,8 +2585,6 @@
   <url><loc>https://www.motsatsord.se/ord/tillstyrka</loc></url>
   <url><loc>https://www.motsatsord.se/ord/behaga</loc></url>
   <url><loc>https://www.motsatsord.se/ord/misshaga</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/breds%C3%A5</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rads%C3%A5</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dagas</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kv%C3%A4llas</loc></url>
   <url><loc>https://www.motsatsord.se/ord/desegregera</loc></url>
@@ -3022,8 +2609,6 @@
   <url><loc>https://www.motsatsord.se/ord/underprestera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verstiga</loc></url>
   <url><loc>https://www.motsatsord.se/ord/understiga</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/parallellkoppla</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/seriekoppla</loc></url>
   <url><loc>https://www.motsatsord.se/ord/risa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/rosa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/skrika</loc></url>
@@ -3066,8 +2651,6 @@
   <url><loc>https://www.motsatsord.se/ord/oavsiktligen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bakanf%C3%B6r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/framanf%C3%B6r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bakhov</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/framhov</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bakifr%C3%A5n</loc></url>
   <url><loc>https://www.motsatsord.se/ord/framifr%C3%A5n</loc></url>
   <url><loc>https://www.motsatsord.se/ord/baktill</loc></url>
@@ -3160,12 +2743,8 @@
   <url><loc>https://www.motsatsord.se/ord/odelbarhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/deltid</loc></url>
   <url><loc>https://www.motsatsord.se/ord/heltid</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/deltidare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/heltidare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/deltidsanst%C3%A4lla</loc></url>
   <url><loc>https://www.motsatsord.se/ord/heltidsanst%C3%A4lla</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/deltidspolitiker</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/heltidspolitiker</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dr%C3%A4glig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/odr%C3%A4glig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/dr%C3%A4glighet</loc></url>
@@ -3272,12 +2851,6 @@
   <url><loc>https://www.motsatsord.se/ord/oh%C3%A5gad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%A5llbarhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oh%C3%A5llbarhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/handjur</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hondjur</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hankatt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/honkatt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hankontakt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/honkontakt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/helig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ohelig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/historisk</loc></url>
@@ -3320,8 +2893,6 @@
   <url><loc>https://www.motsatsord.se/ord/utomv%C3%A4rldslig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inopportun</loc></url>
   <url><loc>https://www.motsatsord.se/ord/opportun</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/inrikesflyg</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utrikesflyg</loc></url>
   <url><loc>https://www.motsatsord.se/ord/inrymningsplan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/utrymningsplan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ins%C3%B6ndring</loc></url>
@@ -3438,10 +3009,6 @@
   <url><loc>https://www.motsatsord.se/ord/on%C3%B6jaktighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nord</loc></url>
   <url><loc>https://www.motsatsord.se/ord/syd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nordamerika</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sydamerika</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nordossetisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sydossetisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/nyanserad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/onyanserad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ombett</loc></url>
@@ -3460,8 +3027,6 @@
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verv%C3%A4gd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/op%C3%A5litlighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/p%C3%A5litlighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/opasslig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/passlig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/op%C3%A5verkad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/p%C3%A5verkad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/opretenti%C3%B6s</loc></url>
@@ -3550,16 +3115,8 @@
   <url><loc>https://www.motsatsord.se/ord/stadig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6stanvind</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4stanvind</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6sterl%C3%A4ndsk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4sterl%C3%A4ndsk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/%C3%B6ster%C3%B6ver</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4ster%C3%B6ver</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6steuropeisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4steuropeisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6stg%C3%B6te</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4stg%C3%B6te</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%B6stg%C3%B6tsk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4stg%C3%B6tsk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ostruken</loc></url>
   <url><loc>https://www.motsatsord.se/ord/struken</loc></url>
   <url><loc>https://www.motsatsord.se/ord/osugen</loc></url>
@@ -3686,30 +3243,14 @@
   <url><loc>https://www.motsatsord.se/ord/visshet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/adj%C3%B6</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hej</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/aftonskola</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dagskola</loc></url>
   <url><loc>https://www.motsatsord.se/ord/akter%C3%B6ver</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6r%C3%B6ver</loc></url>
   <url><loc>https://www.motsatsord.se/ord/akterut</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rut</loc></url>
   <url><loc>https://www.motsatsord.se/ord/aktiva</loc></url>
   <url><loc>https://www.motsatsord.se/ord/passiva</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/aktivsida</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/passivsida</loc></url>
   <url><loc>https://www.motsatsord.se/ord/aktivt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/passivt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%A4lgko</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%A4lgtjur</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/%C3%A4lvmynning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/k%C3%A4llfl%C3%B6de</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/andrahandsalternativ</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rstahandsalternativ</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/andrahandshyresg%C3%A4st</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rstahandshyresg%C3%A4st</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/andrahandsinformation</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/f%C3%B6rstahandsinformation</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/angiosperm</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gymnosperm</loc></url>
   <url><loc>https://www.motsatsord.se/ord/anglofil</loc></url>
   <url><loc>https://www.motsatsord.se/ord/anglofob</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ansvarsfullhet</loc></url>
@@ -3728,90 +3269,30 @@
   <url><loc>https://www.motsatsord.se/ord/%C3%B6verdramatisering</loc></url>
   <url><loc>https://www.motsatsord.se/ord/avig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/r%C3%A4t</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/avst%C3%A5ndskraft</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kontaktkraft</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bakerst</loc></url>
   <url><loc>https://www.motsatsord.se/ord/fr%C3%A4mst</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bakomvarande</loc></url>
   <url><loc>https://www.motsatsord.se/ord/framf%C3%B6rvarande</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/barnpsykiatri</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vuxenpsykiatri</loc></url>
   <url><loc>https://www.motsatsord.se/ord/benefik</loc></url>
   <url><loc>https://www.motsatsord.se/ord/oner%C3%B6s</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bergandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bergandshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bergfinkshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bergfinkshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/berguvshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/berguvshona</loc></url>
   <url><loc>https://www.motsatsord.se/ord/besinningsfull</loc></url>
   <url><loc>https://www.motsatsord.se/ord/besinningsl%C3%B6s</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/betalapp</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gratisapp</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/betalprogram</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gratisprogram</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bevingad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/vingl%C3%B6s</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bivr%C3%A5kshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bivr%C3%A5kshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bj%C3%B6rktrasthane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bj%C3%B6rktrasthona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bl%C3%A5meshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bl%C3%A5meshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bl%C3%A4sandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bl%C3%A4sandshona</loc></url>
   <url><loc>https://www.motsatsord.se/ord/blodfull</loc></url>
   <url><loc>https://www.motsatsord.se/ord/blodl%C3%B6s</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/borrad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gr%C3%A4vd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/bortanf%C3%B6r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hitanf%C3%B6r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/breds%C3%A5dd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rads%C3%A5dd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/brorsa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/syrra</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/brunandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/brunandshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/bygglov</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rivningslov</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/cedent</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/cessionarie</loc></url>
   <url><loc>https://www.motsatsord.se/ord/chosefri</loc></url>
   <url><loc>https://www.motsatsord.se/ord/chosig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/d%C3%A4dan</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%A4dan</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dagis</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nattis</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/daglega</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nattlega</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dambandy</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/herrbandy</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/damfotboll</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/herrfotboll</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/damtoalett</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/herrtoalett</loc></url>
   <url><loc>https://www.motsatsord.se/ord/denaturalisation</loc></url>
   <url><loc>https://www.motsatsord.se/ord/naturalisation</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/denotativ</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konnotativ</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/denotera</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konnotera</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/detaljist</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/grosshandlare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/diskursiv</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/intuitiv</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/duvh%C3%B6kshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/duvh%C3%B6kshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/dysterkvist</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/munterg%C3%B6k</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ejderhane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ejderhona</loc></url>
   <url><loc>https://www.motsatsord.se/ord/eng%C3%A5ngsint%C3%A4kt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/eng%C3%A5ngskostnad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/esoterisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/exoterisk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/eu-medborgare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tredjelandsmedborgare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/exacerbera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/mitigera</loc></url>
   <url><loc>https://www.motsatsord.se/ord/extracellul%C3%A4r</loc></url>
@@ -3820,18 +3301,8 @@
   <url><loc>https://www.motsatsord.se/ord/extrautgift</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%A5talig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A5ngtalig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/feminisera</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/maskulinisera</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/finkem</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/grovkem</loc></url>
   <url><loc>https://www.motsatsord.se/ord/finkornighet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/grovkornighet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fj%C3%A4dervilt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%A5rvilt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/flickbok</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/pojkbok</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/flickebarn</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gossebarn</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rmildrande</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rsv%C3%A5rande</loc></url>
   <url><loc>https://www.motsatsord.se/ord/f%C3%B6rrf%C3%B6rra</loc></url>
@@ -3844,191 +3315,72 @@
   <url><loc>https://www.motsatsord.se/ord/frankofob</loc></url>
   <url><loc>https://www.motsatsord.se/ord/frihandlare</loc></url>
   <url><loc>https://www.motsatsord.se/ord/tullv%C3%A4n</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fullmaktsgivare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fullmaktstagare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/fytobiot</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/zoobiot</loc></url>
   <url><loc>https://www.motsatsord.se/ord/gelotofili</loc></url>
   <url><loc>https://www.motsatsord.se/ord/gelotofobi</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gr%C3%A4sandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gr%C3%A4sandshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gravandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/gravandshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/grynpipig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rundpipig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%A4nsynsfullhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%A4nsynsl%C3%B6shet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%A5rding</loc></url>
   <url><loc>https://www.motsatsord.se/ord/mjukis</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%A5rdmacka</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mjukmacka</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hemf%C3%B6rlossning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sjukhusf%C3%B6rlossning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/hemnummer</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/jobbnummer</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hjulbenthet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kobenthet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6gerdebatt%C3%B6r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterdebatt%C3%B6r</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gerextremism</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterextremism</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6gerpopulist</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterpopulist</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6gerstyrd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterstyrd</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/h%C3%B6gerv%C3%A5g</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/v%C3%A4nsterv%C3%A5g</loc></url>
   <url><loc>https://www.motsatsord.se/ord/h%C3%B6jningstecken</loc></url>
   <url><loc>https://www.motsatsord.se/ord/s%C3%A4nkningstecken</loc></url>
   <url><loc>https://www.motsatsord.se/ord/humorfri</loc></url>
   <url><loc>https://www.motsatsord.se/ord/humorfylld</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hush%C3%A5llsinkomst</loc></url>
   <url><loc>https://www.motsatsord.se/ord/hush%C3%A5llsutgift</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ibak</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ifram</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/id%C3%A9politik</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sakpolitik</loc></url>
   <url><loc>https://www.motsatsord.se/ord/illiberalitet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/liberalitet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/indosf%C3%A4r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sinosf%C3%A4r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/indosf%C3%A4risk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sinosf%C3%A4risk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/innerr%C3%A4l</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ytterr%C3%A4l</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/innerr%C3%A4ls</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ytterr%C3%A4ls</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/instrumentflygning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/visuellflygning</loc></url>
   <url><loc>https://www.motsatsord.se/ord/irrl%C3%A4rig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/renl%C3%A4rig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/jad%C3%A5</loc></url>
   <url><loc>https://www.motsatsord.se/ord/n%C3%A4d%C3%A5</loc></url>
   <url><loc>https://www.motsatsord.se/ord/j%C3%A4ttegammal</loc></url>
   <url><loc>https://www.motsatsord.se/ord/j%C3%A4tteny</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/jordbo</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/marsian</loc></url>
   <url><loc>https://www.motsatsord.se/ord/k%C3%A4nslofull</loc></url>
   <url><loc>https://www.motsatsord.se/ord/k%C3%A4nslol%C3%B6s</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kniphane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kniphona</loc></url>
   <url><loc>https://www.motsatsord.se/ord/k%C3%B6nskonform</loc></url>
   <url><loc>https://www.motsatsord.se/ord/k%C3%B6nskontr%C3%A4r</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konstg%C3%B6dsel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/stallg%C3%B6dsel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konstsilke</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/natursilke</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/konstsn%C3%B6</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/natursn%C3%B6</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/korrespondensschack</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/n%C3%A4rschack</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kortbyxa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A5ngbyxa</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kortv%C3%A4xt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/storvuxen</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kostnadsreduktion</loc></url>
   <url><loc>https://www.motsatsord.se/ord/kostnadsstegring</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kroppsarbete</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tankearbete</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/kulturfolk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/naturfolk</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%A4ngslutning</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tv%C3%A4rfall</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lantis</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/stadsbo</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/latitud</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/longitud</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/likhetsfeminism</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/s%C3%A4rartsfeminism</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lillasyrra</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/storasyrra</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lillebrorsa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/storebrorsa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lillt%C3%A5nagel</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/stort%C3%A5nagel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/lindrigt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sv%C3%A5rt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ljushyad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%B6rkhyad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lomh%C3%B6rdhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lyh%C3%B6rdhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/l%C3%B6ssnus</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/portionssnus</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lyckodag</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/olycksdag</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/lyckost</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/olycksf%C3%A5gel</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A4rgfull</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A4rgl%C3%B6s</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A4rgfullhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/m%C3%A4rgl%C3%B6shet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/maximistorlek</loc></url>
   <url><loc>https://www.motsatsord.se/ord/minimistorlek</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/medljud</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sj%C3%A4lvljud</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/mildvinter</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vargavinter</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/milissoldat</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/yrkessoldat</loc></url>
   <url><loc>https://www.motsatsord.se/ord/morot</loc></url>
   <url><loc>https://www.motsatsord.se/ord/piska</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/neutrum</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/utrum</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nordostpassagen</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/nordv%C3%A4stpassagen</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/occidental</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/orientalisk</loc></url>
   <url><loc>https://www.motsatsord.se/ord/ouppfostrad</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4luppfostrad</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/part%C3%A5ig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/uddat%C3%A5ig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/pionj%C3%A4rtr%C3%A4d</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sekund%C3%A4rtr%C3%A4d</loc></url>
   <url><loc>https://www.motsatsord.se/ord/pliktf%C3%B6rg%C3%A4tenhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/plikttrogenhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/pojktokig</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/tjejtokig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/principfasthet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/principl%C3%B6shet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/proximat</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ultimat</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ringandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/ringandshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rostandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/rostandshona</loc></url>
   <url><loc>https://www.motsatsord.se/ord/russofili</loc></url>
   <url><loc>https://www.motsatsord.se/ord/russofobi</loc></url>
   <url><loc>https://www.motsatsord.se/ord/samh%C3%A4llsfr%C3%A5nv%C3%A4nd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/samh%C3%A4llstillv%C3%A4nd</loc></url>
   <url><loc>https://www.motsatsord.se/ord/samh%C3%A4llsfr%C3%A5nv%C3%A4ndhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/samh%C3%A4llstillv%C3%A4ndhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sittkissa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/st%C3%A5kissa</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sittkissare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/st%C3%A5kissare</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/skedandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/skedandshona</loc></url>
   <url><loc>https://www.motsatsord.se/ord/sm%C3%A5v%C3%A4xt</loc></url>
   <url><loc>https://www.motsatsord.se/ord/storv%C3%A4xt</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/snatterandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/snatterandshona</loc></url>
   <url><loc>https://www.motsatsord.se/ord/solo</loc></url>
   <url><loc>https://www.motsatsord.se/ord/tutti</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sparvh%C3%B6kshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sparvh%C3%B6kshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/stj%C3%A4rtandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/stj%C3%A4rtandshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/str%C3%B6mandshane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/str%C3%B6mandshona</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sv%C3%A4rdotter</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/sv%C3%A4rson</loc></url>
   <url><loc>https://www.motsatsord.se/ord/teorikongruent</loc></url>
   <url><loc>https://www.motsatsord.se/ord/teorividrig</loc></url>
   <url><loc>https://www.motsatsord.se/ord/traditionsfattigdom</loc></url>
   <url><loc>https://www.motsatsord.se/ord/traditionsrikedom</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4rldsfr%C3%A5nv%C3%A4ndhet</loc></url>
   <url><loc>https://www.motsatsord.se/ord/v%C3%A4rldstillv%C3%A4ndhet</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vigghane</loc></url>
-  <url><loc>https://www.motsatsord.se/ord/vigghona</loc></url>
 </urlset>
-

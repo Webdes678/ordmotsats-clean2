@@ -3,82 +3,82 @@ export const directoryLetters = [
   {
     "letter": "a",
     "slug": "a",
-    "count": 195
+    "count": 173
   },
   {
     "letter": "b",
     "slug": "b",
-    "count": 218
+    "count": 164
   },
   {
     "letter": "c",
     "slug": "c",
-    "count": 15
+    "count": 13
   },
   {
     "letter": "d",
     "slug": "d",
-    "count": 128
+    "count": 97
   },
   {
     "letter": "e",
     "slug": "e",
-    "count": 102
+    "count": 86
   },
   {
     "letter": "f",
     "slug": "f",
-    "count": 269
+    "count": 227
   },
   {
     "letter": "g",
     "slug": "g",
-    "count": 82
+    "count": 59
   },
   {
     "letter": "h",
     "slug": "h",
-    "count": 175
+    "count": 125
   },
   {
     "letter": "i",
     "slug": "i",
-    "count": 220
+    "count": 183
   },
   {
     "letter": "j",
     "slug": "j",
-    "count": 27
+    "count": 22
   },
   {
     "letter": "k",
     "slug": "k",
-    "count": 199
+    "count": 157
   },
   {
     "letter": "l",
     "slug": "l",
-    "count": 171
+    "count": 136
   },
   {
     "letter": "m",
     "slug": "m",
-    "count": 194
+    "count": 160
   },
   {
     "letter": "n",
     "slug": "n",
-    "count": 108
+    "count": 84
   },
   {
     "letter": "o",
     "slug": "o",
-    "count": 711
+    "count": 702
   },
   {
     "letter": "p",
     "slug": "p",
-    "count": 128
+    "count": 101
   },
   {
     "letter": "q",
@@ -88,27 +88,27 @@ export const directoryLetters = [
   {
     "letter": "r",
     "slug": "r",
-    "count": 129
+    "count": 113
   },
   {
     "letter": "s",
     "slug": "s",
-    "count": 349
+    "count": 270
   },
   {
     "letter": "t",
     "slug": "t",
-    "count": 136
+    "count": 119
   },
   {
     "letter": "u",
     "slug": "u",
-    "count": 175
+    "count": 148
   },
   {
     "letter": "v",
     "slug": "v",
-    "count": 168
+    "count": 136
   },
   {
     "letter": "w",
@@ -118,17 +118,17 @@ export const directoryLetters = [
   {
     "letter": "x",
     "slug": "x",
-    "count": 1
+    "count": 0
   },
   {
     "letter": "y",
     "slug": "y",
-    "count": 11
+    "count": 4
   },
   {
     "letter": "z",
     "slug": "z",
-    "count": 2
+    "count": 1
   },
   {
     "letter": "å",
@@ -138,11 +138,11 @@ export const directoryLetters = [
   {
     "letter": "ä",
     "slug": "ae",
-    "count": 14
+    "count": 11
   },
   {
     "letter": "ö",
     "slug": "oe",
-    "count": 67
+    "count": 57
   }
 ]
