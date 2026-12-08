@@ -1,6 +1,8 @@
-import { useEffect, useState } from "react"
-import { Link, Routes, Route, useNavigate, useParams } from "react-router-dom"
+import { createContext, useContext, useEffect, useState } from "react"
+import { Link, Routes, Route, useLocation, useNavigate, useParams } from "react-router-dom"
 import "./App.css"
+import { readAnalyticsConsent, saveAnalyticsConsent, stopAnalytics, trackPageView } from "./analytics"
+import type { AnalyticsConsent } from "./analytics"
 import { featuredOpposites, pairCount, wordCount } from "./data/site-summary"
 import { homeStructuredData, wordStructuredData, serializeStructuredData } from "./structured-data.js"
 import { directoryLetters } from "./data/directory-summary"
@@ -41,6 +43,7 @@ declare global {
 
 const popularWords = ["stor", "snabb", "varm", "glad", "ljus", "hög", "ung", "full", "öppen", "lätt"] as const
 const homepageWords = [...popularWords, "tidig", "rätt", "rik", "dag"] as const
+const AnalyticsSettingsContext = createContext<() => void>(() => {})
 
 let searchIndexRequest: Promise<readonly string[]> | undefined
 const wordShardRequests = new Map<string, Promise<Record<string, WordEntry>>>()
@@ -223,10 +226,12 @@ function SiteHeader({ showNavigation = true }: { showNavigation?: boolean }) {
 }
 
 function SiteFooter() {
+  const openAnalyticsSettings = useContext(AnalyticsSettingsContext)
   return (
     <footer className="footer">
       <span>© 2026 motsatsord.se · Svenska motsatsord · </span>
       <a href="/integritetspolicy">Integritetspolicy</a>
+      <span> · </span><button className="footer-settings" type="button" onClick={openAnalyticsSettings}>Statistikinställningar</button>
       <span> · Ordpar med stöd av </span>
       <a href="https://sv.wiktionary.org/">Wiktionary</a>
       <span> (</span><a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a><span>)</span>
@@ -459,7 +464,7 @@ function PrivacyPage() {
         <article className="legal-card">
           <span className="hero-eyebrow">Din integritet</span>
           <h1>Integritetspolicy</h1>
-          <p className="legal-updated">Senast uppdaterad: 12 november 2026</p>
+          <p className="legal-updated">Senast uppdaterad: 8 december 2026</p>
           <p>Den här policyn förklarar hur motsatsord.se hanterar information när du använder webbplatsen.</p>
 
           <h2>Personuppgiftsansvarig och kontakt</h2>
@@ -471,15 +476,16 @@ function PrivacyPage() {
           <h2>Varför uppgifterna behandlas</h2>
           <p>Tekniska loggar används för att leverera webbplatsen, upptäcka fel, skydda tjänsten och förbättra driftsäkerheten. Behandlingen grundas på vårt berättigade intresse av att erbjuda en säker och fungerande webbplats. Kontaktuppgifter används endast för att hantera och besvara din förfrågan.</p>
 
-          <h2>Cookies och annonser</h2>
-          <p>motsatsord.se använder inte cookies för besöksstatistik eller användarkonton. Webbplatsen använder Vercel Web Analytics för anonym och sammanställd statistik om exempelvis besökare och sidvisningar. Tjänsten använder inte cookies och är inte avsedd att identifiera enskilda besökare.</p>
+          <h2>Cookies, statistik och annonser</h2>
+          <p>Vi använder Google Analytics 4 för att förstå hur webbplatsen används. Google Analytics laddas först om du väljer att tillåta statistik. Då kan Google sätta statistikcookies och behandla uppgifter om besökta sidor, webbläsare och enhet. Om du nekar skickar webbplatsen inga sidvisningar till Google Analytics.</p>
+          <p>Ditt statistikval sparas lokalt i din webbläsare. Du kan när som helst ändra det via ”Statistikinställningar” längst ned på sidan. Läs mer om <a href="https://policies.google.com/technologies/partner-sites?hl=sv" rel="noreferrer">hur Google använder uppgifter från webbplatser</a>.</p>
           <p>Om Google AdSense aktiveras kan Google och dess annonspartners använda cookies eller liknande identifierare för att visa, mäta och anpassa annonser. Där samtycke krävs kommer du att kunna välja innan icke nödvändiga cookies används. Du kan läsa mer och hantera personanpassade annonser i <a href="https://adssettings.google.com/" rel="noreferrer">Googles annonsinställningar</a>.</p>
 
           <h2>Tjänsteleverantörer och överföringar</h2>
-          <p>Webbplatsen driftas av Vercel, som kan behandla tekniska uppgifter för att leverera och skydda tjänsten samt tillhandahålla anonym besöksstatistik. Vid framtida annonsering kan Google behandla uppgifter enligt sina villkor och integritetsregler. Leverantörer kan behandla uppgifter utanför EU/EES med de skyddsåtgärder som krävs enligt tillämplig dataskyddslagstiftning.</p>
+          <p>Webbplatsen driftas av Vercel, som kan behandla tekniska uppgifter för att leverera och skydda tjänsten. Om du tillåter statistik kan Google behandla uppgifter via Google Analytics. Vid framtida annonsering kan Google behandla uppgifter enligt sina villkor och integritetsregler. Leverantörer kan behandla uppgifter utanför EU/EES med de skyddsåtgärder som krävs enligt tillämplig dataskyddslagstiftning.</p>
 
           <h2>Hur länge uppgifterna sparas</h2>
-          <p>Tekniska loggar sparas endast så länge de behövs för drift, säkerhet och felsökning enligt tjänsteleverantörens inställningar. E-postmeddelanden sparas så länge det behövs för att hantera ärendet och eventuella uppföljningar.</p>
+          <p>Tekniska loggar sparas endast så länge de behövs för drift, säkerhet och felsökning enligt tjänsteleverantörens inställningar. Om du tillåter statistik sparas uppgifter i Google Analytics enligt inställningarna för tjänsten. Du kan ta bort statistikcookies i din webbläsare. E-postmeddelanden sparas så länge det behövs för att hantera ärendet och eventuella uppföljningar.</p>
 
           <h2>Dina rättigheter</h2>
           <p>Du kan ha rätt att begära tillgång till, rättelse eller radering av dina personuppgifter samt att invända mot eller begränsa viss behandling. Om behandling grundas på samtycke kan du återkalla samtycket. Kontakta oss på adressen ovan. Du kan också lämna klagomål till <a href="https://www.imy.se/" rel="noreferrer">Integritetsskyddsmyndigheten (IMY)</a>.</p>
@@ -594,15 +600,49 @@ function NotFoundPage() {
 }
 
 function App() {
+  const location = useLocation()
+  const [analyticsConsent, setAnalyticsConsent] = useState<AnalyticsConsent | undefined>(readAnalyticsConsent)
+  const [settingsOpen, setSettingsOpen] = useState(false)
+
+  useEffect(() => {
+    if (analyticsConsent === "granted") trackPageView(location.pathname)
+  }, [analyticsConsent, location.pathname])
+
+  function chooseAnalytics(choice: AnalyticsConsent) {
+    const wasGranted = analyticsConsent === "granted"
+    saveAnalyticsConsent(choice)
+    setAnalyticsConsent(choice)
+    setSettingsOpen(false)
+    if (choice === "denied" && wasGranted) {
+      stopAnalytics()
+      window.location.reload()
+    }
+  }
+
   return (
-    <Routes>
-      <Route path="/" element={<HomePage />} />
-      <Route path="/ord/:word" element={<WordPageRoute />} />
-      <Route path="/ordlista" element={<DirectoryRoute />} />
-      <Route path="/ordlista/:letter" element={<DirectoryRoute />} />
-      <Route path="/integritetspolicy" element={<PrivacyPage />} />
-      <Route path="*" element={<NotFoundPage />} />
-    </Routes>
+    <AnalyticsSettingsContext.Provider value={() => setSettingsOpen(true)}>
+      <Routes>
+        <Route path="/" element={<HomePage />} />
+        <Route path="/ord/:word" element={<WordPageRoute />} />
+        <Route path="/ordlista" element={<DirectoryRoute />} />
+        <Route path="/ordlista/:letter" element={<DirectoryRoute />} />
+        <Route path="/integritetspolicy" element={<PrivacyPage />} />
+        <Route path="*" element={<NotFoundPage />} />
+      </Routes>
+      {(analyticsConsent === undefined || settingsOpen) && (
+        <section className="analytics-consent" aria-labelledby="analytics-consent-title">
+          <div>
+            <h2 id="analytics-consent-title">Vill du tillåta besöksstatistik?</h2>
+            <p>Vi använder Google Analytics för att se vilka sidor som används. Statistikcookies sätts bara om du tillåter det. <Link to="/integritetspolicy">Läs integritetspolicyn</Link>.</p>
+          </div>
+          <div className="analytics-consent-actions">
+            <button type="button" className="analytics-consent-accept" onClick={() => chooseAnalytics("granted")}>Tillåt statistik</button>
+            <button type="button" className="analytics-consent-deny" onClick={() => chooseAnalytics("denied")}>Neka</button>
+            {analyticsConsent !== undefined && <button type="button" className="analytics-consent-close" onClick={() => setSettingsOpen(false)}>Stäng</button>}
+          </div>
+        </section>
+      )}
+    </AnalyticsSettingsContext.Provider>
   )
 }
 
